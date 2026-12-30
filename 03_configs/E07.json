@@ -1,0 +1,384 @@
+{
+ "id": "E07",
+ "frozen_on": "2026-12-23",
+ "question": "How does a link measured in flight change destinations, lateness and the service of critical tasks?",
+ "measured": [
+  "receiver goodput of the drone-to-base iperf3 tests (uplink), each a TCP transfer of about 1 s",
+  "radio-link failures and reconnections logged by the UE",
+  "their time order"
+ ],
+ "modelled": [
+  "task sizes, work, releases, priorities and deadlines",
+  "onboard and edge processors",
+  "backhaul and cloud",
+  "transmit power and energy"
+ ],
+ "window_rule": "consecutive 150-s windows, at most two per flight, from the first second in which the UAV is airborne (above 1 m) and a valid test exists; a block without any valid test ends the flight; no scheduling result is used",
+ "system": {
+  "dt_s": 1.0,
+  "slots": 150,
+  "uav_ghz": 2.0,
+  "uav_units": 2,
+  "kappa": 1e-27,
+  "edges": [
+   {
+    "ghz": 5.0,
+    "units": 2,
+    "cores": 4
+   }
+  ],
+  "cloud_ghz": 20.0,
+  "backhaul_mbps": 20.0,
+  "backhaul_delay_s": 0.2,
+  "tx_power_w": 0.2,
+  "uplink_units": 1,
+  "unit_fraction": 1.0,
+  "weights": {
+   "latency": 1,
+   "wait": 1,
+   "energy": 1,
+   "server_energy": 0,
+   "comm": 1,
+   "late": 1
+  },
+  "refs": {
+   "latency_s": 2.33,
+   "energy_j": 20.0,
+   "server_j": 7.8125,
+   "comm_s": 1.33,
+   "late_s": 0.5
+  }
+ },
+ "refs_rule": "nominal task of 20 Mbit and 250 cycles/bit, 15 Mbit/s link, 5 GHz server, 2 GHz onboard; 0.5 s of lateness, as in E04",
+ "uplink_semantics": "one upload at a time over the whole measured link; an upload keeps the link during an outage it spans",
+ "nominal": {
+  "upload_bps": 15000000.0,
+  "edge_hz": 5000000000.0
+ },
+ "tasks": {
+  "uavs": 1,
+  "size_mb": [
+   1.0,
+   4.0
+  ],
+  "cycles_per_bit": [
+   200,
+   300
+  ],
+  "ordinary_window": [
+   0,
+   130
+  ],
+  "burst_start": [
+   20,
+   120
+  ],
+  "bursts": 2,
+  "burst_slots": 5,
+  "order": "adversarial",
+  "slack": {
+   "critical": 2.0,
+   "ordinary": 4.0
+  }
+ },
+ "order_note": "ordinary arrivals cover the whole window and the two critical bursts fall at random times, so there is no ordinary-before-critical ordering",
+ "conditions": [
+  {
+   "name": "2022-01-13_w1-n30-measured",
+   "window": "2022-01-13/w1",
+   "link": "measured",
+   "tasks": {
+    "tasks": 30,
+    "critical": 6
+   }
+  },
+  {
+   "name": "2022-01-13_w1-n50-measured",
+   "window": "2022-01-13/w1",
+   "link": "measured",
+   "tasks": {
+    "tasks": 50,
+    "critical": 10
+   }
+  },
+  {
+   "name": "2022-01-13_w1-n70-measured",
+   "window": "2022-01-13/w1",
+   "link": "measured",
+   "tasks": {
+    "tasks": 70,
+    "critical": 14
+   }
+  },
+  {
+   "name": "2022-01-13_w1-n30-constant_mean",
+   "window": "2022-01-13/w1",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 30,
+    "critical": 6
+   }
+  },
+  {
+   "name": "2022-01-13_w1-n50-constant_mean",
+   "window": "2022-01-13/w1",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 50,
+    "critical": 10
+   }
+  },
+  {
+   "name": "2022-01-13_w1-n70-constant_mean",
+   "window": "2022-01-13/w1",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 70,
+    "critical": 14
+   }
+  },
+  {
+   "name": "2022-03-11_w1-n30-measured",
+   "window": "2022-03-11/w1",
+   "link": "measured",
+   "tasks": {
+    "tasks": 30,
+    "critical": 6
+   }
+  },
+  {
+   "name": "2022-03-11_w1-n50-measured",
+   "window": "2022-03-11/w1",
+   "link": "measured",
+   "tasks": {
+    "tasks": 50,
+    "critical": 10
+   }
+  },
+  {
+   "name": "2022-03-11_w1-n70-measured",
+   "window": "2022-03-11/w1",
+   "link": "measured",
+   "tasks": {
+    "tasks": 70,
+    "critical": 14
+   }
+  },
+  {
+   "name": "2022-03-11_w1-n30-constant_mean",
+   "window": "2022-03-11/w1",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 30,
+    "critical": 6
+   }
+  },
+  {
+   "name": "2022-03-11_w1-n50-constant_mean",
+   "window": "2022-03-11/w1",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 50,
+    "critical": 10
+   }
+  },
+  {
+   "name": "2022-03-11_w1-n70-constant_mean",
+   "window": "2022-03-11/w1",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 70,
+    "critical": 14
+   }
+  },
+  {
+   "name": "2022-03-11_w2-n30-measured",
+   "window": "2022-03-11/w2",
+   "link": "measured",
+   "tasks": {
+    "tasks": 30,
+    "critical": 6
+   }
+  },
+  {
+   "name": "2022-03-11_w2-n50-measured",
+   "window": "2022-03-11/w2",
+   "link": "measured",
+   "tasks": {
+    "tasks": 50,
+    "critical": 10
+   }
+  },
+  {
+   "name": "2022-03-11_w2-n70-measured",
+   "window": "2022-03-11/w2",
+   "link": "measured",
+   "tasks": {
+    "tasks": 70,
+    "critical": 14
+   }
+  },
+  {
+   "name": "2022-03-11_w2-n30-constant_mean",
+   "window": "2022-03-11/w2",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 30,
+    "critical": 6
+   }
+  },
+  {
+   "name": "2022-03-11_w2-n50-constant_mean",
+   "window": "2022-03-11/w2",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 50,
+    "critical": 10
+   }
+  },
+  {
+   "name": "2022-03-11_w2-n70-constant_mean",
+   "window": "2022-03-11/w2",
+   "link": "constant_mean",
+   "tasks": {
+    "tasks": 70,
+    "critical": 14
+   }
+  }
+ ],
+ "seeds": 50,
+ "seed_base": 70000,
+ "solver": {
+  "proposals_per_task": 1000,
+  "restarts": 3,
+  "milp_time_limit_s": 300,
+  "pressure_windows": [
+   1,
+   8,
+   16
+  ],
+  "equal_time_arm": "SA_time = SA with (time per proposal of QFA / time per proposal of SA) x the proposals; the ratio is measured per condition on 3 calibration instances with nothing else running and stored in <battery>.time_ratio.json, for the draw by rejection that the batteries use and, for information, for the listing of all fitting options"
+ },
+ "calibration": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature; if none qualifies, the grid is extended before any evaluation"
+ },
+ "information": "full horizon: releases and the whole link series are known; 'mean rate only': the plan sees a constant link with the window mean and is then executed on the measured link; an upload that could not finish inside the window is replaced by onboard execution from the planned start, as if the controller recognised it at once",
+ "replication": "3 windows from 2 flights. The 50 seeds vary the generated tasks only; they are not 50 flights.",
+ "statistics": {
+  "family": [
+   "link",
+   "information"
+  ],
+  "unit_and_gaps": "Paired unit: the seed (50 per condition). Gaps use certified optima only; the number of uncertified instances is reported. Service levels and components are averaged over feasible schedules.",
+  "tested": "QFA against SA on cost with the same number of proposals, and QFA against SA with the same run time (SA_time): mean difference, 95% bootstrap interval, paired Wilcoxon, rank-biserial effect.",
+  "not_tested": "QFA, SA and the certified optimum cannot be worse than the best greedy schedule, which is the start of both annealers: these pairs are described by the mean difference and the share of improved instances, without a p-value.",
+  "holm": "Holm within each information case, 9 conditions each: measured link known (primary), constant mean link, and plan made with the mean rate executed on the measured link. In the last case every comparison is a test, and the best greedy rule is chosen by its planned cost. The two comparisons (same proposals, same time) are separate families.",
+  "declared_on": "2026-12-23, before the evaluation run of this battery"
+ },
+ "changes_before_evaluation": [
+  {
+   "date": "2026-12-23",
+   "change": "solver.milp_time_limit_s 60 -> 300",
+   "reason": "code review timed evaluation-size instances at up to 16 s alone; parallel workers could push a few of them over 60 s. Set before any evaluation row existed; the calibration does not use this solver."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "communication term = time reserved on the radio channel; the backhaul counts in latency and is reported separately",
+   "reason": "backhaul seconds had been added to radio-channel seconds and priced twice (also in latency). Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "tasks of an instance are listed in random order",
+   "reason": "critical tasks had the highest indices, so arrival order always served ordinary tasks first in ties. Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "windows start when the UAV is airborne; January window 13:57:29 -> 13:58:34; the second January block has no valid test and is excluded by the rule (24 -> 18 conditions, 4 -> 3 windows)",
+   "reason": "37% of the first January window was recorded on the ground and the second one had a link for 15 of 150 s. Found by an independent review of the data import; no evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "link loss = from a logged radio-link failure to the next connection, counted by fraction of a second",
+   "reason": "the UE prints 'disconnected' also after a normal release for inactivity (112 of 120 such seconds in March, plus one before the first connection), and 5 s of a real failure in January had been counted as connected."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "no transmission energy or airtime while the link is down",
+   "reason": "the upload keeps the channel reserved during an outage, but the radio does not transmit; the time reserved, which is what the objective prices as communication, is unchanged."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "penalty grid extended from 16 to 128; the fallback for a grid without a qualifying scale was removed from the code",
+   "reason": "in the archived calibration of the earlier model SA was still infeasible in some runs at 16."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "start temperature chosen on calibration seeds (one value for both annealers) before the penalty scale; it was fixed at the published 30",
+   "reason": "physical costs are about 100 times larger than the normalized ones, and at 30 the annealers often returned the greedy schedule unchanged. Found by an independent code review on calibration seeds; no evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "SA with the run time of QFA added as a second comparison",
+   "reason": "in the published implementation a QFA proposal takes about 8 to 24 times as long as an SA proposal in these instances, so equal proposals are not equal effort (the later change of the draw removes most of this difference)."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "incremental scoring of the candidates",
+   "reason": "same final schedules at a fraction of the time; the published full rescoring is kept where results of the first submission are reproduced."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "second executor for the plans made with the mean rate (executor_sensitivity); executed pairs keep only certified MILP plans and feasible plans",
+   "reason": "the rule of the battery recognises at once a task that cannot finish, which needs knowledge of the future. Found by an independent review of the data import; no evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "QFA draws its proposal by rejection (uniform draws among the other options until one fits, at most 64, then the published listing); SA_time is measured with this draw and the time ratio of the listing is recorded next to it",
+   "reason": "an independent code review showed that the listing of all fitting options, and not the proposal rule, made a QFA proposal 6 to 50 times as slow as an SA proposal in these instances. Both draws have the same law (tests/test_engine.py), so calibration rows obtained with the listing remain valid. No evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "the MILP leaves out options that no schedule at least as cheap as the best greedy one can use",
+   "reason": "exact reduction: every other task costs at least its cheapest option. Tested against the complete model and against enumeration (batteries/e00_physical.py)."
+  }
+ ],
+ "series_rule": "one value per second = most recent valid test (at most 30 s old) x part of the second with a radio link; the link is lost from a logged radio-link failure to the next connection; idle seconds after a normal release keep the held sample",
+ "executor_sensitivity": {
+  "methods": [
+   "QFA",
+   "SA",
+   "MILP",
+   "EDF",
+   "Priority",
+   "Arrival"
+  ],
+  "patience_s": [
+   5,
+   10
+  ],
+  "what": "the stored plans are carried out again by a controller that knows only the past: an upload is abandoned after the given time without progress and the task then runs onboard; no solver is run again (analysis/e07_executor.py)"
+ }
+}

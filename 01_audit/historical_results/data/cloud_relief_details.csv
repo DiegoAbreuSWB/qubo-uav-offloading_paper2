@@ -1,0 +1,1051 @@
+scenario,seed,method,total_cost,deadline_success_all,deadline_success_critical,priority_weighted_tardiness,edge_tasks,local_tasks,cloud_tasks,edge_task_share,local_task_share,cloud_task_share,critical_edge_assignment_rate,critical_local_assignment_rate,critical_cloud_assignment_rate
+cloud_relief_small,1100000,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100000,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100000,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100000,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100000,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100000,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100000,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100001,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100001,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100001,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100001,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100001,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100001,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100001,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100002,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100002,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100002,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100002,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100002,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100002,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100002,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100003,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100003,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100003,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100003,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100003,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100003,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100003,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100004,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100004,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100004,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100004,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100004,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100004,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100004,QUBO feasible annealing,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100005,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100005,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100005,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100005,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100005,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100005,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100005,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100006,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100006,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100006,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100006,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100006,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100006,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100006,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100007,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100007,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100007,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100007,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100007,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100007,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100007,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100008,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100008,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100008,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100008,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100008,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100008,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100008,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100009,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100009,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100009,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100009,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100009,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100009,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100009,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100010,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100010,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100010,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100010,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100010,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100010,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100010,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100011,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100011,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100011,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100011,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100011,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100011,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100011,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100012,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100012,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100012,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100012,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100012,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100012,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100012,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100013,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100013,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100013,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100013,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100013,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100013,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100013,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100014,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100014,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100014,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100014,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100014,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100014,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100014,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100015,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100015,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100015,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100015,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100015,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100015,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100015,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100016,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100016,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100016,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100016,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100016,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100016,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100016,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100017,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100017,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100017,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100017,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100017,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100017,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100017,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100018,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100018,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100018,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100018,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100018,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100018,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100018,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100019,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100019,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100019,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100019,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100019,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100019,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100019,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100020,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100020,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100020,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100020,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100020,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100020,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100020,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100021,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100021,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100021,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100021,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100021,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100021,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100021,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100022,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100022,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100022,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100022,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100022,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100022,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100022,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100023,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100023,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100023,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100023,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100023,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100023,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100023,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100024,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100024,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100024,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100024,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100024,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100024,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100024,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100025,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100025,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100025,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100025,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100025,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100025,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100025,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100026,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100026,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100026,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100026,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100026,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100026,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100026,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100027,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100027,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100027,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100027,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100027,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100027,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100027,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100028,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100028,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100028,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100028,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100028,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100028,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100028,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100029,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100029,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100029,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100029,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100029,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100029,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100029,QUBO feasible annealing,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100030,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100030,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100030,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100030,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100030,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100030,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100030,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100031,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100031,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100031,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100031,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100031,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100031,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100031,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100032,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100032,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100032,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100032,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100032,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100032,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100032,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100033,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100033,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100033,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100033,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100033,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100033,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100033,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100034,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100034,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100034,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100034,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100034,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100034,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100034,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100035,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100035,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100035,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100035,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100035,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100035,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100035,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100036,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100036,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100036,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100036,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100036,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100036,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100036,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100037,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100037,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100037,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100037,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100037,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100037,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100037,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100038,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100038,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100038,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100038,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100038,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100038,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100038,QUBO feasible annealing,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100039,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100039,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100039,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100039,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100039,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100039,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100039,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100040,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100040,Greedy cost,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100040,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100040,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100040,Local search,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100040,Classical SA unrestricted,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100040,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100041,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100041,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100041,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100041,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100041,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100041,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100041,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100042,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100042,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100042,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100042,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100042,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100042,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100042,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100043,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100043,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100043,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100043,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100043,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100043,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100043,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100044,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100044,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100044,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100044,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100044,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100044,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100044,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100045,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100045,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100045,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100045,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100045,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100045,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100045,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100046,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100046,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100046,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100046,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100046,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100046,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100046,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100047,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100047,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100047,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100047,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100047,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100047,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100047,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100048,Greedy arrival,459.0,1.0,1.0,0.0,3,1,6,0.3,0.1,0.6,0.0,0.0,1.0
+cloud_relief_small,1100048,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100048,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100048,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100048,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100048,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100048,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100049,Greedy arrival,462.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,0.0,0.0,1.0
+cloud_relief_small,1100049,Greedy cost,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100049,EDF,454.0,1.0,1.0,0.0,2,1,7,0.2,0.1,0.7,0.6666666666666666,0.0,0.3333333333333333
+cloud_relief_small,1100049,Priority-aware,315.0,1.0,1.0,0.0,3,2,5,0.3,0.2,0.5,1.0,0.0,0.0
+cloud_relief_small,1100049,Local search,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100049,Classical SA unrestricted,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_small,1100049,QUBO feasible annealing,313.0,1.0,1.0,0.0,4,2,4,0.4,0.2,0.4,1.0,0.0,0.0
+cloud_relief_medium,1110000,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110000,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110000,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110000,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110000,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110000,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110000,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110001,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110001,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110001,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110001,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110001,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110001,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110001,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110002,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110002,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110002,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110002,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110002,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110002,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110002,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110003,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110003,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110003,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110003,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110003,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110003,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110003,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110004,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110004,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110004,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110004,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110004,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110004,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110004,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110005,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110005,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110005,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110005,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110005,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110005,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110005,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110006,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110006,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110006,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110006,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110006,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110006,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110006,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110007,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110007,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110007,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110007,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110007,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110007,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110007,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110008,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110008,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110008,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110008,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110008,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110008,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110008,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110009,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110009,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110009,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110009,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110009,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110009,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110009,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110010,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110010,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110010,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110010,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110010,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110010,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110010,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110011,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110011,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110011,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110011,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110011,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110011,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110011,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110012,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110012,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110012,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110012,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110012,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110012,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110012,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110013,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110013,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110013,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110013,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110013,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110013,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110013,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110014,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110014,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110014,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110014,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110014,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110014,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110014,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110015,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110015,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110015,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110015,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110015,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110015,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110015,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110016,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110016,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110016,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110016,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110016,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110016,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110016,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110017,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110017,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110017,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110017,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110017,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110017,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110017,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110018,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110018,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110018,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110018,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110018,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110018,Classical SA unrestricted,526.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.6,0.0,0.4
+cloud_relief_medium,1110018,QUBO feasible annealing,521.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.6,0.0,0.4
+cloud_relief_medium,1110019,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110019,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110019,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110019,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110019,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110019,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110019,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110020,Greedy arrival,681.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.2,0.0,0.8
+cloud_relief_medium,1110020,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110020,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110020,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110020,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110020,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110020,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110021,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110021,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110021,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110021,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110021,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110021,Classical SA unrestricted,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110021,QUBO feasible annealing,521.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.6,0.0,0.4
+cloud_relief_medium,1110022,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110022,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110022,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110022,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110022,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110022,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110022,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110023,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110023,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110023,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110023,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110023,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110023,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110023,QUBO feasible annealing,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110024,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110024,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110024,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110024,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110024,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110024,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110024,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110025,Greedy arrival,681.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.2,0.0,0.8
+cloud_relief_medium,1110025,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110025,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110025,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110025,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110025,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110025,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110026,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110026,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110026,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110026,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110026,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110026,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110026,QUBO feasible annealing,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110027,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110027,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110027,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110027,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110027,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110027,Classical SA unrestricted,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110027,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110028,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110028,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110028,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110028,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110028,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110028,Classical SA unrestricted,521.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.6,0.0,0.4
+cloud_relief_medium,1110028,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110029,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110029,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110029,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110029,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110029,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110029,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110029,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110030,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110030,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110030,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110030,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110030,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110030,Classical SA unrestricted,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110030,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110031,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110031,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110031,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110031,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110031,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110031,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110031,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110032,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110032,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110032,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110032,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110032,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110032,Classical SA unrestricted,528.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.6,0.0,0.4
+cloud_relief_medium,1110032,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110033,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110033,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110033,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110033,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110033,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110033,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110033,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110034,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110034,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110034,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110034,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110034,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110034,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110034,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110035,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110035,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110035,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110035,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110035,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110035,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110035,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110036,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110036,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110036,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110036,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110036,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110036,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110036,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110037,Greedy arrival,681.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.2,0.0,0.8
+cloud_relief_medium,1110037,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110037,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110037,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110037,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110037,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110037,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110038,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110038,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110038,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110038,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110038,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110038,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110038,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110039,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110039,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110039,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110039,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110039,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110039,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110039,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110040,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110040,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110040,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110040,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110040,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110040,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110040,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110041,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110041,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110041,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110041,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110041,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110041,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110041,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110042,Greedy arrival,681.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.2,0.0,0.8
+cloud_relief_medium,1110042,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110042,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110042,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110042,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110042,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110042,QUBO feasible annealing,526.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.6,0.0,0.4
+cloud_relief_medium,1110043,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110043,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110043,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110043,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110043,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110043,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110043,QUBO feasible annealing,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110044,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110044,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110044,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110044,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110044,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110044,Classical SA unrestricted,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110044,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110045,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110045,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110045,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110045,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110045,Local search,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110045,Classical SA unrestricted,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110045,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110046,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110046,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110046,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110046,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110046,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110046,Classical SA unrestricted,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110046,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110047,Greedy arrival,742.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.0,0.0,1.0
+cloud_relief_medium,1110047,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110047,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110047,Priority-aware,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110047,Local search,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110047,Classical SA unrestricted,526.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.6,0.0,0.4
+cloud_relief_medium,1110047,QUBO feasible annealing,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110048,Greedy arrival,676.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110048,Greedy cost,534.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110048,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110048,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110048,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110048,Classical SA unrestricted,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110048,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_medium,1110049,Greedy arrival,683.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.2,0.0,0.8
+cloud_relief_medium,1110049,Greedy cost,536.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110049,EDF,675.0,1.0,1.0,0.0,3,1,10,0.21428571428571427,0.07142857142857142,0.7142857142857143,0.6,0.0,0.4
+cloud_relief_medium,1110049,Priority-aware,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110049,Local search,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110049,Classical SA unrestricted,499.0,1.0,1.0,0.0,4,2,8,0.2857142857142857,0.14285714285714285,0.5714285714285714,0.8,0.0,0.2
+cloud_relief_medium,1110049,QUBO feasible annealing,497.0,1.0,1.0,0.0,5,2,7,0.35714285714285715,0.14285714285714285,0.5,0.8,0.0,0.2
+cloud_relief_multiedge,1120000,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120000,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120000,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120000,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120000,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120000,Classical SA unrestricted,388.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120000,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120001,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120001,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120001,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120001,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120001,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120001,Classical SA unrestricted,387.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120001,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120002,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120002,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120002,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120002,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120002,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120002,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120002,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120003,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120003,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120003,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120003,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120003,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120003,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120003,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120004,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120004,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120004,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120004,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120004,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120004,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120004,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120005,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120005,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120005,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120005,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120005,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120005,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120005,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120006,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120006,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120006,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120006,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120006,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120006,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120006,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120007,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120007,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120007,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120007,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120007,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120007,Classical SA unrestricted,387.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120007,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120008,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120008,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120008,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120008,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120008,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120008,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120008,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120009,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120009,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120009,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120009,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120009,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120009,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120009,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120010,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120010,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120010,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120010,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120010,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120010,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120010,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120011,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120011,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120011,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120011,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120011,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120011,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120011,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120012,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120012,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120012,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120012,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120012,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120012,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120012,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120013,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120013,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120013,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120013,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120013,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120013,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120013,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120014,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120014,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120014,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120014,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120014,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120014,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120014,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120015,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120015,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120015,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120015,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120015,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120015,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120015,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120016,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120016,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120016,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120016,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120016,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120016,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120016,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120017,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120017,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120017,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120017,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120017,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120017,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120017,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120018,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120018,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120018,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120018,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120018,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120018,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120018,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120019,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120019,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120019,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120019,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120019,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120019,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120019,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120020,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120020,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120020,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120020,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120020,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120020,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120020,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120021,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120021,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120021,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120021,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120021,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120021,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120021,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120022,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120022,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120022,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120022,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120022,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120022,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120022,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120023,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120023,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120023,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120023,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120023,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120023,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120023,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120024,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120024,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120024,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120024,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120024,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120024,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120024,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120025,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120025,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120025,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120025,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120025,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120025,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120025,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120026,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120026,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120026,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120026,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120026,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120026,Classical SA unrestricted,391.0,1.0,1.0,0.0,8,3,7,0.4444444444444444,0.16666666666666666,0.3888888888888889,1.0,0.0,0.0
+cloud_relief_multiedge,1120026,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120027,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120027,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120027,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120027,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120027,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120027,Classical SA unrestricted,387.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120027,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120028,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120028,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120028,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120028,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120028,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120028,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120028,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120029,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120029,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120029,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120029,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120029,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120029,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120029,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120030,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120030,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120030,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120030,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120030,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120030,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120030,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120031,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120031,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120031,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120031,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120031,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120031,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120031,QUBO feasible annealing,396.0,1.0,1.0,0.0,9,4,5,0.5,0.2222222222222222,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120032,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120032,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120032,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120032,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120032,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120032,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120032,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120033,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120033,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120033,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120033,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120033,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120033,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120033,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120034,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120034,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120034,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120034,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120034,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120034,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120034,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120035,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120035,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120035,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120035,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120035,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120035,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120035,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120036,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120036,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120036,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120036,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120036,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120036,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120036,QUBO feasible annealing,388.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120037,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120037,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120037,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120037,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120037,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120037,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120037,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120038,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120038,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120038,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120038,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120038,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120038,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120038,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120039,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120039,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120039,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120039,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120039,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120039,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120039,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120040,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120040,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120040,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120040,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120040,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120040,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120040,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120041,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120041,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120041,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120041,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120041,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120041,Classical SA unrestricted,392.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120041,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120042,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120042,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120042,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120042,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120042,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120042,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120042,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120043,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120043,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120043,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120043,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120043,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120043,Classical SA unrestricted,392.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120043,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120044,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120044,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120044,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120044,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120044,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120044,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120044,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120045,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120045,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120045,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120045,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120045,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120045,Classical SA unrestricted,387.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120045,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120046,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120046,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120046,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120046,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120046,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120046,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120046,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120047,Greedy arrival,793.0,1.0,1.0,0.0,8,0,10,0.4444444444444444,0.0,0.5555555555555556,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120047,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120047,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120047,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120047,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120047,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120047,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120048,Greedy arrival,767.0,1.0,1.0,0.0,8,1,9,0.4444444444444444,0.05555555555555555,0.5,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120048,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120048,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120048,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120048,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120048,Classical SA unrestricted,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120048,QUBO feasible annealing,383.0,1.0,1.0,0.0,8,5,5,0.4444444444444444,0.2777777777777778,0.2777777777777778,1.0,0.0,0.0
+cloud_relief_multiedge,1120049,Greedy arrival,789.0,1.0,1.0,0.0,8,2,8,0.4444444444444444,0.1111111111111111,0.4444444444444444,0.3333333333333333,0.0,0.6666666666666666
+cloud_relief_multiedge,1120049,Greedy cost,409.0,1.0,1.0,0.0,8,4,6,0.4444444444444444,0.2222222222222222,0.3333333333333333,1.0,0.0,0.0
+cloud_relief_multiedge,1120049,EDF,682.0,1.0,1.0,0.0,7,3,8,0.3888888888888889,0.16666666666666666,0.4444444444444444,1.0,0.0,0.0
+cloud_relief_multiedge,1120049,Priority-aware,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120049,Local search,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120049,Classical SA unrestricted,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0
+cloud_relief_multiedge,1120049,QUBO feasible annealing,405.0,1.0,1.0,0.0,8,6,4,0.4444444444444444,0.3333333333333333,0.2222222222222222,1.0,0.0,0.0

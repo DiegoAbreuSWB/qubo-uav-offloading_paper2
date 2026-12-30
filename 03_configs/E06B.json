@@ -1,0 +1,439 @@
+{
+ "id": "E06B",
+ "frozen_on": "2026-12-23",
+ "question": "Does heterogeneity of tasks and servers change the comparison when total computing supply is held constant?",
+ "design": "2 x 2 (cycles per bit fixed or varied x servers of equal or different speed) with equal mean demand and equal total supply (20 GHz: 4 x 5, or 3 + 4 + 6 + 7), plus a scarcity control with half of the supply (two 5 GHz servers). Input sizes vary in every condition.",
+ "system": {
+  "dt_s": 0.25,
+  "slots": 80,
+  "uav_ghz": 1.0,
+  "kappa": 1e-27,
+  "edges": [
+   {
+    "ghz": 5.0,
+    "units": 1,
+    "cores": 4
+   },
+   {
+    "ghz": 5.0,
+    "units": 1,
+    "cores": 4
+   },
+   {
+    "ghz": 5.0,
+    "units": 1,
+    "cores": 4
+   },
+   {
+    "ghz": 5.0,
+    "units": 1,
+    "cores": 4
+   }
+  ],
+  "cloud_ghz": 20.0,
+  "backhaul_mbps": 10.0,
+  "backhaul_delay_s": 0.2,
+  "tx_power_w": 0.2,
+  "uplink_units": 48,
+  "unit_fraction": 0.25,
+  "weights": {
+   "latency": 1,
+   "wait": 1,
+   "energy": 1,
+   "server_energy": 0,
+   "comm": 1,
+   "late": 1
+  },
+  "refs": {
+   "latency_s": 1.7,
+   "energy_j": 2.5,
+   "server_j": 3.90625,
+   "comm_s": 0.3,
+   "late_s": 0.5
+  }
+ },
+ "refs_rule": "as E04; server energy is recorded with weight 0",
+ "radio": {
+  "bandwidth_hz": 10000000.0,
+  "tx_power_w": 0.2,
+  "carrier_hz": 3500000000.0,
+  "noise_figure_db": 7.0,
+  "efficiency": 0.5
+ },
+ "access_points_m": [
+  [
+   750.0,
+   750.0,
+   10.0
+  ]
+ ],
+ "trajectory": {
+  "area_m": 1500.0,
+  "altitude_m": 100.0,
+  "speed_mps": [
+   5.0,
+   15.0
+  ],
+  "hover_s": [
+   2.0,
+   6.0
+  ]
+ },
+ "nominal": {
+  "upload_bps": 8500000.0,
+  "edge_hz": 5000000000.0
+ },
+ "tasks": {
+  "tasks": 48,
+  "critical": 16,
+  "uavs": 8,
+  "size_mb": [
+   0.5,
+   2.0
+  ],
+  "cycles_per_bit": [
+   200,
+   300
+  ],
+  "ordinary_window": [
+   0,
+   20
+  ],
+  "burst_start": [
+   20,
+   30
+  ],
+  "bursts": 1,
+  "burst_slots": 8,
+  "order": "adversarial",
+  "slack": {
+   "critical": 2.0,
+   "ordinary": 4.0
+  }
+ },
+ "conditions": [
+  {
+   "name": "homtasks-homservers",
+   "group": "heterogeneity",
+   "factors": {
+    "task_demand": "homtasks",
+    "servers": "homservers"
+   },
+   "system": {
+    "edges": [
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     }
+    ]
+   },
+   "tasks": {
+    "cycles_per_bit": [
+     250,
+     250
+    ]
+   }
+  },
+  {
+   "name": "homtasks-hetservers",
+   "group": "heterogeneity",
+   "factors": {
+    "task_demand": "homtasks",
+    "servers": "hetservers"
+   },
+   "system": {
+    "edges": [
+     {
+      "ghz": 3.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 4.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 6.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 7.0,
+      "units": 1,
+      "cores": 4
+     }
+    ]
+   },
+   "tasks": {
+    "cycles_per_bit": [
+     250,
+     250
+    ]
+   }
+  },
+  {
+   "name": "homtasks-halfsupply",
+   "group": "heterogeneity",
+   "factors": {
+    "task_demand": "homtasks",
+    "servers": "halfsupply"
+   },
+   "system": {
+    "edges": [
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     }
+    ]
+   },
+   "tasks": {
+    "cycles_per_bit": [
+     250,
+     250
+    ]
+   }
+  },
+  {
+   "name": "hettasks-homservers",
+   "group": "heterogeneity",
+   "factors": {
+    "task_demand": "hettasks",
+    "servers": "homservers"
+   },
+   "system": {
+    "edges": [
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     }
+    ]
+   },
+   "tasks": {
+    "cycles_per_bit": [
+     25,
+     475
+    ]
+   }
+  },
+  {
+   "name": "hettasks-hetservers",
+   "group": "heterogeneity",
+   "factors": {
+    "task_demand": "hettasks",
+    "servers": "hetservers"
+   },
+   "system": {
+    "edges": [
+     {
+      "ghz": 3.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 4.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 6.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 7.0,
+      "units": 1,
+      "cores": 4
+     }
+    ]
+   },
+   "tasks": {
+    "cycles_per_bit": [
+     25,
+     475
+    ]
+   }
+  },
+  {
+   "name": "hettasks-halfsupply",
+   "group": "heterogeneity",
+   "factors": {
+    "task_demand": "hettasks",
+    "servers": "halfsupply"
+   },
+   "system": {
+    "edges": [
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     },
+     {
+      "ghz": 5.0,
+      "units": 1,
+      "cores": 4
+     }
+    ]
+   },
+   "tasks": {
+    "cycles_per_bit": [
+     25,
+     475
+    ]
+   }
+  }
+ ],
+ "seeds": 50,
+ "seed_base": 60000,
+ "solver": {
+  "proposals_per_task": 1000,
+  "restarts": 3,
+  "milp_time_limit_s": 300,
+  "pressure_windows": [
+   1,
+   8,
+   16
+  ],
+  "equal_time_arm": "SA_time = SA with (time per proposal of QFA / time per proposal of SA) x the proposals; the ratio is measured per condition on 3 calibration instances with nothing else running and stored in <battery>.time_ratio.json, for the draw by rejection that the batteries use and, for information, for the listing of all fitting options"
+ },
+ "calibration": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   1,
+   3,
+   10,
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature; if none qualifies, the grid is extended before any evaluation"
+ },
+ "uplink": "never limiting (one unit per task), so that the comparison isolates computation",
+ "relation_to_literature": "conditions similar to heterogeneous multiprocessor scheduling (independent tasks, processors of different speed, energy recorded); parameters are our own because those of the related papers could not be read",
+ "information": "releases, sizes, trajectories and link rates of the whole horizon are known to every method",
+ "statistics": {
+  "family": [],
+  "unit_and_gaps": "Paired unit: the seed (50 per condition). Gaps use certified optima only; the number of uncertified instances is reported. Service levels and components are averaged over feasible schedules.",
+  "tested": "QFA against SA on cost with the same number of proposals, and QFA against SA with the same run time (SA_time): mean difference, 95% bootstrap interval, paired Wilcoxon, rank-biserial effect.",
+  "not_tested": "QFA, SA and the certified optimum cannot be worse than the best greedy schedule, which is the start of both annealers: these pairs are described by the mean difference and the share of improved instances, without a p-value.",
+  "holm": "Holm over the 6 conditions of the battery. The two comparisons (same proposals, same time) are separate families.",
+  "declared_on": "2026-12-23, before the evaluation run of this battery"
+ },
+ "changes_before_evaluation": [
+  {
+   "date": "2026-12-23",
+   "change": "solver.milp_time_limit_s 60 -> 300",
+   "reason": "code review timed evaluation-size instances at up to 16 s alone; parallel workers could push a few of them over 60 s. Set before any evaluation row existed; the calibration does not use this solver."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "communication term = time reserved on the radio channel; the backhaul counts in latency and is reported separately",
+   "reason": "backhaul seconds had been added to radio-channel seconds and priced twice (also in latency). Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "tasks of an instance are listed in random order",
+   "reason": "critical tasks had the highest indices, so arrival order always served ordinary tasks first in ties. Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "one random stream per UAV trajectory",
+   "reason": "hovering and moving conditions did not start at the same places. Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "server energy weight 1 -> 0 (recorded, as in E04)",
+   "reason": "with weight 1 the 8 GHz server cost more than the cloud for almost every task and stayed idle, so equal nominal supply was not equal usable supply. Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "start temperature chosen on calibration seeds (one value for both annealers) before the penalty scale; it was fixed at the published 30",
+   "reason": "physical costs are about 100 times larger than the normalized ones, and at 30 the annealers often returned the greedy schedule unchanged. Found by an independent code review on calibration seeds; no evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "SA with the run time of QFA added as a second comparison",
+   "reason": "in the published implementation a QFA proposal takes about 8 to 24 times as long as an SA proposal in these instances, so equal proposals are not equal effort (the later change of the draw removes most of this difference)."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "incremental scoring of the candidates",
+   "reason": "same final schedules at a fraction of the time; the published full rescoring is kept where results of the first submission are reproduced."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "server speeds of the heterogeneous set 2, 4, 6, 8 -> 3, 4, 6, 7 GHz (same total); backhaul 20 -> 10 Mbit/s in this battery",
+   "reason": "after the backhaul had been removed from the communication term, the cloud, which has no capacity limit, was cheaper than the 2 GHz server for about 90% of the tasks with fixed cycles per bit. That server stayed idle and halving the supply raised the optimum by only 1-2%, so neither equal supply nor the scarcity control did what the design needs. Found by an independent code review from LP bounds and server use on calibration seeds; decided on these two criteria before any calibration or evaluation run of this version."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "QFA draws its proposal by rejection (uniform draws among the other options until one fits, at most 64, then the published listing); SA_time is measured with this draw and the time ratio of the listing is recorded next to it",
+   "reason": "an independent code review showed that the listing of all fitting options, and not the proposal rule, made a QFA proposal 6 to 50 times as slow as an SA proposal in these instances. Both draws have the same law (tests/test_engine.py), so calibration rows obtained with the listing remain valid. No evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "the MILP leaves out options that no schedule at least as cheap as the best greedy one can use",
+   "reason": "exact reduction: every other task costs at least its cheapest option. Tested against the complete model and against enumeration (batteries/e00_physical.py)."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "temperatures 1, 3 and 10 added to the calibration grid; calibration repeated",
+   "reason": "the first grid (30 to 10000) selected its lowest value, so the best value could lie below it. The other batteries selected interior values."
+  }
+ ]
+}

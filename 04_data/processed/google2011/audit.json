@@ -1,0 +1,150 @@
+{
+ "rows": 2211842,
+ "events": {
+  "SUBMIT": 800357,
+  "SCHEDULE": 762872,
+  "EVICT": 179647,
+  "FAIL": 14844,
+  "FINISH": 286392,
+  "KILL": 167609,
+  "UPDATE_PENDING": 2,
+  "UPDATE_RUNNING": 119
+ },
+ "rows_with_missing_info": {
+  "2.0": 291,
+  "0.0": 17
+ },
+ "duplicate_rows": 0,
+ "last_event_s": 60733.665699,
+ "distinct_tasks_with_submit": 541186,
+ "submitted_before_trace_start": 144339,
+ "tasks_resubmitted": 75871,
+ "tasks_evicted_at_least_once": 55068,
+ "tasks_without_terminal_event_in_shards": 108397,
+ "tasks_without_cpu_request": 195,
+ "tasks_with_zero_cpu_request": 2479,
+ "tasks_seen_only_through_other_events": 0,
+ "windows": 16,
+ "median_cv": 2.0555766050099074,
+ "selected": [
+  {
+   "window": 0,
+   "class": "fluctuating"
+  },
+  {
+   "window": 5,
+   "class": "stable"
+  },
+  {
+   "window": 6,
+   "class": "stable"
+  },
+  {
+   "window": 8,
+   "class": "burst"
+  },
+  {
+   "window": 10,
+   "class": "burst"
+  },
+  {
+   "window": 12,
+   "class": "fluctuating"
+  }
+ ],
+ "pools": {
+  "0": {
+   "production": {
+    "submitted": 68,
+    "without_cpu_request": 30,
+    "kept": 38,
+    "mean_cpu_of_kept": 0.05390015789473685
+   },
+   "other": {
+    "submitted": 37434,
+    "without_cpu_request": 96,
+    "kept": 37338,
+    "mean_cpu_of_kept": 0.02555657326316353
+   }
+  },
+  "5": {
+   "production": {
+    "submitted": 318,
+    "without_cpu_request": 31,
+    "kept": 287,
+    "mean_cpu_of_kept": 0.014238592334494773
+   },
+   "other": {
+    "submitted": 22629,
+    "without_cpu_request": 66,
+    "kept": 22563,
+    "mean_cpu_of_kept": 0.04003269570535833
+   }
+  },
+  "6": {
+   "production": {
+    "submitted": 65,
+    "without_cpu_request": 30,
+    "kept": 35,
+    "mean_cpu_of_kept": 0.055502420000000004
+   },
+   "other": {
+    "submitted": 20978,
+    "without_cpu_request": 97,
+    "kept": 20881,
+    "mean_cpu_of_kept": 0.0309698549159523
+   }
+  },
+  "8": {
+   "production": {
+    "submitted": 179,
+    "without_cpu_request": 31,
+    "kept": 148,
+    "mean_cpu_of_kept": 0.024122229729729733
+   },
+   "other": {
+    "submitted": 19552,
+    "without_cpu_request": 96,
+    "kept": 19456,
+    "mean_cpu_of_kept": 0.044287102256373355
+   }
+  },
+  "10": {
+   "production": {
+    "submitted": 204,
+    "without_cpu_request": 29,
+    "kept": 175,
+    "mean_cpu_of_kept": 0.025300216000000004
+   },
+   "other": {
+    "submitted": 23573,
+    "without_cpu_request": 109,
+    "kept": 23464,
+    "mean_cpu_of_kept": 0.04331231109359017
+   }
+  },
+  "12": {
+   "production": {
+    "submitted": 56,
+    "without_cpu_request": 30,
+    "kept": 26,
+    "mean_cpu_of_kept": 0.048568180769230765
+   },
+   "other": {
+    "submitted": 13121,
+    "without_cpu_request": 98,
+    "kept": 13023,
+    "mean_cpu_of_kept": 0.02749320350917607
+   }
+  }
+ },
+ "kept_tasks": 137434,
+ "last_event_of_kept_tasks": {
+  "EVICT": 1245,
+  "FAIL": 87,
+  "FINISH": 110788,
+  "KILL": 24283,
+  "none in the shards read": 1031
+ },
+ "rule": "burst = 2 highest peak-to-mean ratios of arrivals per minute; stable = 2 lowest CV among the rest; fluctuating = 2 CVs closest to the median among the rest; ties by earlier window"
+}

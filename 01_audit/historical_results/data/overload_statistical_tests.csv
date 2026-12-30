@@ -1,0 +1,7 @@
+scenario,comparison,metric,baseline_method,n,mean_qubo,mean_baseline,mean_diff_qubo_minus_baseline,ci95_low,ci95_high,shapiro_p,wilcoxon_p_raw,paired_t_p_raw,wilcoxon_p_corrected,effect_size,winner
+overload_small,QUBO vs Classical SA unrestricted,priority_weighted_tardiness,Classical SA unrestricted,30,10.741501119586225,10.695524580462452,0.04597653912377423,0.0,0.1379296173713227,7.766376725845856e-12,1.0,0.32558198801619365,1.0,1.0,No statistically significant difference
+overload_small,QUBO vs Local search,priority_weighted_tardiness,Local search,30,10.741501119586225,10.762897507671342,-0.02139638808511683,-0.06418916425535048,0.0,7.766376725845856e-12,1.0,0.3255819880161937,1.0,-1.0,No statistically significant difference
+overload_medium,QUBO vs Classical SA unrestricted,priority_weighted_tardiness,Classical SA unrestricted,30,24.308768591543767,24.226489843471786,0.08227874807198177,0.0,0.2468362442159453,7.766376725845856e-12,1.0,0.3255819880161937,1.0,1.0,No statistically significant difference
+overload_medium,QUBO vs Local search,priority_weighted_tardiness,Local search,30,24.308768591543767,24.308768591543767,0.0,0.0,0.0,,1.0,1.0,1.0,0.0,Tie/near-tie
+overload_multiedge,QUBO vs Classical SA unrestricted,priority_weighted_tardiness,Classical SA unrestricted,30,0.0,0.0,0.0,0.0,0.0,,1.0,1.0,1.0,0.0,Tie/near-tie
+overload_multiedge,QUBO vs Local search,priority_weighted_tardiness,Local search,30,0.0,0.0,0.0,0.0,0.0,,1.0,1.0,1.0,0.0,Tie/near-tie

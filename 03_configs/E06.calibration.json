@@ -1,0 +1,110 @@
+{
+ "battery": "E06",
+ "t_start": 300.0,
+ "t_end": 0.3,
+ "penalty_scale": 1,
+ "rule": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature; if none qualifies, the grid is extended before any evaluation"
+ },
+ "mean_cost_relative_to_start": {
+  "30": {
+   "QFA": 0.9896663009061702,
+   "SA": 0.9840387202288834,
+   "both": 0.9868525105675268,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.325
+  },
+  "100": {
+   "QFA": 0.9777103369775217,
+   "SA": 0.9819260074943261,
+   "both": 0.9798181722359238,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.39166666666666666
+  },
+  "300": {
+   "QFA": 0.9799814807812257,
+   "SA": 0.9779936241438804,
+   "both": 0.978987552462553,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.5
+  },
+  "1000": {
+   "QFA": 0.9794051065859936,
+   "SA": 0.9809309927933101,
+   "both": 0.9801680496896519,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.6833333333333333
+  },
+  "3000": {
+   "QFA": 0.9826898779180611,
+   "SA": 0.9835731060096026,
+   "both": 0.9831314919638319,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.7416666666666667
+  },
+  "10000": {
+   "QFA": 0.9901722962245125,
+   "SA": 0.989428387921409,
+   "both": 0.9898003420729607,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.8583333333333333
+  }
+ },
+ "feasible_share_by_scale": {
+  "1": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "2": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "4": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "8": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "16": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "32": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "64": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "128": {
+   "QFA": 1.0,
+   "SA": 1.0
+  }
+ }
+}

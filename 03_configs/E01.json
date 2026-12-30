@@ -1,0 +1,85 @@
+{
+ "id": "E01",
+ "frozen_on": "2026-12-23",
+ "question": "Does the feasibility-biased proposal, and nothing else, change solution quality?",
+ "design": "One compiled annealer; the only switched argument is the proposal policy (SA = uniform, QFA = feasibility-biased). Same instance, penalised objective, weights, start schedule, temperature schedule, restarts, stopping rule and proposal budget. Both policies receive the same seed (common random numbers).",
+ "scenarios": [
+  "tiny_exact",
+  "small_medium",
+  "small_high",
+  "medium_high",
+  "larger_high",
+  "multi_edge_medium",
+  "multi_edge_high",
+  "het_small",
+  "het_medium",
+  "het_high",
+  "overload_small",
+  "overload_medium",
+  "overload_multiedge"
+ ],
+ "instances_per_scenario": 50,
+ "instance_seeds": "published seed_start + 0..49 (overload: 30 published seeds plus the next 20 of the same sequence)",
+ "chains_per_instance": 20,
+ "chain_seed": "40_000_000 + 1_000*instance_index_global + chain",
+ "restarts": 3,
+ "t_start": 30.0,
+ "t_end": 0.03,
+ "proposals_per_task": [
+  "published",
+  30,
+  100,
+  300,
+  1000,
+  3000
+ ],
+ "starts": [
+  "best",
+  "Arrival"
+ ],
+ "penalty_scale": "published value of each scenario (1 main/HET, 8 overload)",
+ "primary_endpoint": "per-instance mean cost over chains, QFA minus SA, published budget and published start (best greedy)",
+ "statistics": "paired over the 50 instances: mean difference, 95% bootstrap CI, Wilcoxon signed-rank, rank-biserial effect, Holm within the 13 scenarios of each (budget, start) family",
+ "equal_time": {
+  "scenarios": [
+   "medium_high",
+   "larger_high",
+   "multi_edge_high",
+   "het_medium",
+   "het_high",
+   "overload_medium",
+   "uniform_medium",
+   "mixed_small"
+  ],
+  "budgets_ms": [
+   0.5,
+   1,
+   2,
+   5,
+   10,
+   20
+  ],
+  "chains": 10,
+  "method": "nanoseconds per proposal measured for each method on every instance, interleaved, in a single process without concurrent load, incremental scoring for both; QFA draws its proposal by rejection (same law as the listing used at equal proposals), and the listing is timed for information; iterations = budget / (restarts * ns); achieved time re-measured",
+  "calibration_repeats": 7,
+  "probe_proposals": 50000,
+  "changes_before_the_run": [
+   {
+    "date": "2026-12-23",
+    "change": "time per proposal measured on every instance instead of only on the first of each scenario",
+    "reason": "precaution: a code review saw spreads of 10-37% between instances; a second check attributed them to other load on the machine and not to the instances, whose option lists are the same in most scenarios"
+   },
+   {
+    "date": "2026-12-23",
+    "change": "het_medium, uniform_medium and mixed_small added",
+    "reason": "the list now contains the five scenarios in which QFA was significantly better at equal proposals and three others"
+   },
+   {
+    "date": "2026-12-23",
+    "change": "QFA draws its proposal by rejection (uniform draws among the other options until one fits, at most 64, then the published listing); SA_time is measured with this draw and the time ratio of the listing is recorded next to it",
+    "reason": "an independent code review showed that the listing of all fitting options, and not the proposal rule, made a QFA proposal 6 to 50 times as slow as an SA proposal in these instances. Both draws have the same law (tests/test_engine.py), so calibration rows obtained with the listing remain valid. No evaluation run existed."
+   }
+  ],
+  "statistics": "unit: the instance (50 per scenario), mean cost of its feasible chains; QFA against SA at the same nominal time: paired Wilcoxon, Holm over the 8 scenarios for each time budget; achieved times are reported. Declared on 2026-12-23, before the run."
+ }
+}

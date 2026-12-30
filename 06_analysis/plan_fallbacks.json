@@ -1,0 +1,48 @@
+{
+ "E07": {
+  "exact plans not found again (moved tasks, rule unknown)": {},
+  "plans executed": 4050,
+  "tasks placed": 202500,
+  "tasks moved onboard after the planned start (rule 1)": 1782,
+  "tasks placed by rule 2": 0,
+  "tasks without room (rule 3)": 52,
+  "plans with rule 2": 0,
+  "of these feasible": 0,
+  "plans with rule 3": 26,
+  "rule 2: tasks started before the planned slot": 0,
+  "rule 2: tasks sent to another offloading destination": 0,
+  "plans with rule 2 by condition": {},
+  "feasible plans with rule 2": []
+ },
+ "E08": {
+  "exact plans not found again (moved tasks, rule unknown)": {},
+  "plans executed": 3600,
+  "tasks placed": 117000,
+  "tasks moved onboard after the planned start (rule 1)": 102,
+  "tasks placed by rule 2": 41,
+  "tasks without room (rule 3)": 168,
+  "plans with rule 2": 27,
+  "of these feasible": 2,
+  "plans with rule 3": 98,
+  "rule 2: tasks started before the planned slot": 32,
+  "rule 2: tasks sent to another offloading destination": 20,
+  "plans with rule 2 by condition": {
+   "yaw45-data-n40-other_flight": 18,
+   "yaw315-data-n40-other_flight": 9
+  },
+  "feasible plans with rule 2": [
+   "yaw315-data-n40-other_flight seed 80000 Priority",
+   "yaw45-data-n40-other_flight seed 80020 QFA"
+  ],
+  "mean gap (%) that changes when the plans with rule 2 are left out": {
+   "yaw315-data-n40-other_flight Priority": [
+    74.4,
+    73.8
+   ],
+   "yaw45-data-n40-other_flight QFA": [
+    85.4,
+    82.5
+   ]
+  }
+ }
+}

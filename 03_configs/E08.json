@@ -1,0 +1,479 @@
+{
+ "id": "E08",
+ "frozen_on": "2026-12-24",
+ "question": "With the link of two 5G flights, how do destinations, lateness and the value of planning depend on whether the uplink or the edge processor is scarce, and what is a plan worth that uses the link recorded on an earlier flight?",
+ "data_source": "Dryad 10.5061/dryad.wh70rxx06, version of 2025-05-21, CC0. The two files came from a public copy on GitHub (Crataeg/UAV_GA_GAN, commit b84cb5a9d8676464d1ae23f19b6dee2115ed02a5), because the official download needs a login; size and SHA-256 equal those published by Dryad.",
+ "measured": [
+  "received power of the 5G reference signals (NR RSRP) and the interruptions of the 5G leg, about every 0.28 s",
+  "downlink goodput of a TCP stream, one value per second",
+  "their time order and the positions of both flights"
+ ],
+ "derived": [
+  "uplink rate, from the received power by channel reciprocity (uplink_model)"
+ ],
+ "modelled": [
+  "task sizes, work, releases, priorities and deadlines",
+  "onboard, edge and cloud processors",
+  "backhaul",
+  "energy"
+ ],
+ "traffic_direction": "The iperf3 client on the UAV ran in reverse mode, so the measured goodput is downlink. The data set contains no uplink throughput. The goodput is used as if it were uplink only in the conditions named '-downlink', which are a control with a link that is never scarce, not a measurement of the uplink.",
+ "uplink_model": {
+  "station_power_w": 5.0,
+  "subcarriers": 3276,
+  "modem_power_w": 0.2,
+  "noise_figure_db": 7.0,
+  "bandwidth_hz": 100000000.0,
+  "efficiency": 0.5,
+  "uplink_time_share": 0.2,
+  "origin": {
+   "station_power_w": "5 W per antenna port (AERPAW user manual 6.1.6; arXiv:2604.04452)",
+   "subcarriers": "273 resource blocks of 12 subcarriers, 100 MHz at 30 kHz (3GPP TS 38.101-1); power per subcarrier as in arXiv:2604.04452, Eq. (1)",
+   "modem_power_w": "assumption: 23 dBm, as in the other batteries",
+   "noise_figure_db": "assumption, as in the modelled link of the other batteries",
+   "efficiency": "assumption, as in the modelled link of the other batteries",
+   "uplink_time_share": "assumption: one slot in five; the pattern of the network is not published",
+   "bandwidth_hz": "AERPAW user manual 6.1.6"
+  },
+  "not_modelled": "receive combining at the station, uplink power control, interference at the station, the 5 MHz LTE anchor that remains while the 5G leg is down"
+ },
+ "series_rule": "slots of 0.25 s; each holds the most recent radio record (at most 0.41 s old); rate 0 while the modem reports no 5G cell",
+ "window_rule": "ten consecutive windows of 72 s from the first throughput record at 29 m or more; together they cover the cruise at 30 m (731 and 732 s) of each flight; seed k uses window k mod 10, so that every condition averages over the whole flight; no scheduling result is used",
+ "system": {
+  "dt_s": 0.25,
+  "slots": 288,
+  "uav_ghz": 1.0,
+  "uav_units": 1,
+  "kappa": 1e-27,
+  "edges": [
+   {
+    "ghz": 5.0,
+    "units": 1,
+    "cores": 4
+   }
+  ],
+  "cloud_ghz": 20.0,
+  "backhaul_mbps": 2.0,
+  "backhaul_delay_s": 0.6,
+  "tx_power_w": 0.04,
+  "uplink_units": 1,
+  "unit_fraction": 1.0,
+  "weights": {
+   "latency": 1,
+   "wait": 1,
+   "energy": 1,
+   "server_energy": 0,
+   "comm": 1,
+   "late": 1
+  },
+  "refs": {
+   "latency_s": 1.2,
+   "energy_j": 4.0,
+   "server_j": 6.25,
+   "comm_s": 0.4,
+   "late_s": 0.5
+  }
+ },
+ "tx_power_rule": "mean radiated power during an upload: 0.2 W in one slot out of five",
+ "refs_rule": "nominal task of 11.3 Mbit (geometric mean of the two regimes) and 4 Gcycles at 30 Mbit/s, 5 GHz at the edge and 1 GHz onboard, rounded; 0.5 s of lateness, as in E04",
+ "uplink_semantics": "one upload at a time over the whole link; an upload keeps the link during an interruption that it spans",
+ "nominal": {
+  "upload_bps": 30000000.0,
+  "edge_hz": 5000000000.0
+ },
+ "tasks": {
+  "uavs": 1,
+  "ordinary_window": [
+   0,
+   240
+  ],
+  "burst_start": [
+   20,
+   216
+  ],
+  "bursts": 2,
+  "burst_slots": 8,
+  "order": "adversarial",
+  "slack": {
+   "critical": 2.0,
+   "ordinary": 4.0
+  }
+ },
+ "order_note": "ordinary arrivals cover the first 60 s and the two critical bursts of 2 s fall at random times, so there is no ordinary-before-critical ordering",
+ "regimes": {
+  "communication-limited": "2-6 MB at 100-150 cycles/bit",
+  "processor-limited": "0.25-0.75 MB at 800-1200 cycles/bit",
+  "one_factor": "same seeds, releases, priorities, order and cycles per task in both; only the input size changes, by a factor of 8 (and with it the deadline, a multiple of the unloaded edge completion time)",
+  "check": "every instance is also solved to optimality without the uplink limit and without the limit of the edge processor; the regime is named after the limit whose removal lowers the optimal cost more"
+ },
+ "design_record": {
+  "seeds": "calibration seeds 700000-700005 only",
+  "looked_at": "optimal costs with and without each limit, destinations of the optimal schedules and solver time; no heuristic was run and no method was compared",
+  "rejected": [
+   "the backhaul of the measured-link battery (20 Mbit/s, 0.2 s) and one of 5 Mbit/s and 0.5 s: the unlimited cloud then takes 53-100% of the small-input tasks and the edge processor is not scarce",
+   "3-9 MB inputs: optimum not always certified within 20 s",
+   "different work in the two regimes"
+  ],
+  "chosen": "backhaul of 2 Mbit/s and 0.6 s, as over a satellite link of a remote site"
+ },
+ "conditions": [
+  {
+   "name": "yaw315-data-n25",
+   "flight": "yaw315",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "plans": true
+  },
+  {
+   "name": "yaw315-data-n40",
+   "flight": "yaw315",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 40,
+    "critical": 8,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "plans": true
+  },
+  {
+   "name": "yaw45-data-n25",
+   "flight": "yaw45",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "plans": true
+  },
+  {
+   "name": "yaw45-data-n40",
+   "flight": "yaw45",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 40,
+    "critical": 8,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "plans": true
+  },
+  {
+   "name": "yaw315-work-n25",
+   "flight": "yaw315",
+   "regime": "processor-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     0.25,
+     0.75
+    ],
+    "cycles_per_bit": [
+     800,
+     1200
+    ]
+   }
+  },
+  {
+   "name": "yaw315-work-n40",
+   "flight": "yaw315",
+   "regime": "processor-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 40,
+    "critical": 8,
+    "size_mb": [
+     0.25,
+     0.75
+    ],
+    "cycles_per_bit": [
+     800,
+     1200
+    ]
+   }
+  },
+  {
+   "name": "yaw45-work-n25",
+   "flight": "yaw45",
+   "regime": "processor-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     0.25,
+     0.75
+    ],
+    "cycles_per_bit": [
+     800,
+     1200
+    ]
+   }
+  },
+  {
+   "name": "yaw45-work-n40",
+   "flight": "yaw45",
+   "regime": "processor-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 40,
+    "critical": 8,
+    "size_mb": [
+     0.25,
+     0.75
+    ],
+    "cycles_per_bit": [
+     800,
+     1200
+    ]
+   }
+  },
+  {
+   "name": "yaw315-data-n25-downlink",
+   "flight": "yaw315",
+   "regime": "communication-limited",
+   "link": "downlink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   }
+  },
+  {
+   "name": "yaw315-data-n40-downlink",
+   "flight": "yaw315",
+   "regime": "communication-limited",
+   "link": "downlink",
+   "tasks": {
+    "tasks": 40,
+    "critical": 8,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   }
+  },
+  {
+   "name": "yaw45-data-n25-downlink",
+   "flight": "yaw45",
+   "regime": "communication-limited",
+   "link": "downlink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   }
+  },
+  {
+   "name": "yaw45-data-n40-downlink",
+   "flight": "yaw45",
+   "regime": "communication-limited",
+   "link": "downlink",
+   "tasks": {
+    "tasks": 40,
+    "critical": 8,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   }
+  },
+  {
+   "name": "yaw315-data-n25-x0.5",
+   "flight": "yaw315",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "rate_factor": 0.5
+  },
+  {
+   "name": "yaw315-data-n25-x2",
+   "flight": "yaw315",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "rate_factor": 2.0
+  },
+  {
+   "name": "yaw45-data-n25-x0.5",
+   "flight": "yaw45",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "rate_factor": 0.5
+  },
+  {
+   "name": "yaw45-data-n25-x2",
+   "flight": "yaw45",
+   "regime": "communication-limited",
+   "link": "uplink",
+   "tasks": {
+    "tasks": 25,
+    "critical": 5,
+    "size_mb": [
+     2.0,
+     6.0
+    ],
+    "cycles_per_bit": [
+     100,
+     150
+    ]
+   },
+   "rate_factor": 2.0
+  }
+ ],
+ "seeds": 50,
+ "seed_base": 80000,
+ "solver": {
+  "proposals_per_task": 1000,
+  "restarts": 3,
+  "milp_time_limit_s": 300,
+  "pressure_windows": [
+   1,
+   8,
+   16
+  ],
+  "equal_time_arm": "SA_time = SA with (time per proposal of QFA / time per proposal of SA) x the proposals; the ratio is measured per condition on 3 calibration instances with nothing else running and stored in <battery>.time_ratio.json, for the draw by rejection that the batteries use and, for information, for the listing of all fitting options"
+ },
+ "calibration": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature, among the calibration instances that have a feasible schedule; if none qualifies, the grid is extended before any evaluation"
+ },
+ "information": "full horizon: releases and the whole link series are known. Two controls (conditions with 'plans'): the plan is made with the mean rate of the window, or with the series of the other flight at the same elapsed time, and is then executed on the link of the flight with the rule of E07 (batteries/e07_flypaw.py, execute).",
+ "earlier_flight_note": "yaw315 was flown on 2023-09-15 and yaw45 on 2023-10-26, so only the plan for yaw45 made with yaw315 follows the calendar; the opposite direction is a second test of the same idea",
+ "replication": "2 flights over one route and one testbed. The 50 seeds of a condition are 5 task sets in each of 10 windows of one flight; they are not 50 flights.",
+ "not_a_replica_of": "E07: another campaign, network, radio, route and year; the two data sets are analysed separately and never pooled",
+ "statistics": {
+  "family": [
+   "link",
+   "information"
+  ],
+  "unit_and_gaps": "Paired unit: the seed (50 per condition). Gaps use certified optima only; the number of uncertified instances is reported. Service levels and components are averaged over feasible schedules.",
+  "tested": "QFA against SA on cost with the same number of proposals, and QFA against SA with the same run time (SA_time): mean difference, 95% bootstrap interval, paired Wilcoxon, rank-biserial effect.",
+  "not_tested": "QFA, SA and the certified optimum cannot be worse than the best greedy schedule, which is the start of both annealers: these pairs are described by the mean difference and the share of improved instances, without a p-value.",
+  "holm": "Holm within each family: derived uplink known (primary, 8 conditions), downlink goodput used as uplink (4), derived rate halved (2) and doubled (2), and plans made with the window mean (4) and with the other flight (4), both executed on the link of the flight. In the last two every comparison is a test, and the best greedy rule is chosen by its planned cost. The two comparisons (same proposals, same time) are separate families.",
+  "declared_on": "2026-12-24, before the evaluation run of this battery"
+ },
+ "written_after": "This battery was designed after the results of the other batteries were known, because its data became available later. Solver settings, calibration rule and statistics are those of E07.",
+ "changes_before_evaluation": [
+  {
+   "date": "2026-12-24",
+   "change": "calibration instances without any feasible schedule, as proved by the MILP, do not count in the rule for the penalty scale",
+   "reason": "one of the 480 calibration instances (yaw315-data-n40, seed 700017) has no feasible schedule, so no penalty can make an output feasible; the rule could not be met by any grid. Found on calibration seeds; no evaluation run existed."
+  }
+ ]
+}

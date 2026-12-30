@@ -1,0 +1,686 @@
+{
+ "id": "controlled_scenarios",
+ "what": "Every parameter of the generators of the controlled scenarios (normalized units), transcribed from the unchanged programs in 02_code/legacy. tests/test_controlled.py recomputes releases, deadlines, durations, demands and the cost of every option from this file and compares them with those programs.",
+ "written_on": "2026-12-23. The programs are those of the first submission; the first version of the paper did not state these values, in particular the preferred slot and server.",
+ "symbols": {
+  "N": "tasks",
+  "K": "slots",
+  "E": "servers",
+  "i": "index of the task inside its class (ordinary or critical), before the tasks are renumbered at random",
+  "k": "start slot",
+  "e": "server",
+  "r": "release slot",
+  "k*": "preferred edge slot",
+  "e*": "preferred server",
+  "p": "duration",
+  "c": "demand",
+  "rho": "priority weight",
+  "tau": "deadline (last admissible completion slot)"
+ },
+ "scenarios": {
+  "Tiny": {
+   "program_name": "tiny_exact",
+   "battery": "main",
+   "tasks": 4,
+   "critical": 2,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "proposals_per_restart": 700,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 50000
+  },
+  "Small-M": {
+   "program_name": "small_medium",
+   "battery": "main",
+   "tasks": 6,
+   "critical": 2,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "proposals_per_restart": 900,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 60000
+  },
+  "Small-H": {
+   "program_name": "small_high",
+   "battery": "main",
+   "tasks": 7,
+   "critical": 3,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "high",
+   "proposals_per_restart": 1000,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 70000
+  },
+  "Medium-H": {
+   "program_name": "medium_high",
+   "battery": "main",
+   "tasks": 10,
+   "critical": 4,
+   "slots": 5,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "high",
+   "proposals_per_restart": 1300,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 80000
+  },
+  "Large-H": {
+   "program_name": "larger_high",
+   "battery": "main",
+   "tasks": 15,
+   "critical": 5,
+   "slots": 6,
+   "servers": 1,
+   "edge_capacity": 2,
+   "local_capacity": 1,
+   "setting": "high",
+   "proposals_per_restart": 1600,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 90000
+  },
+  "ME-M": {
+   "program_name": "multi_edge_medium",
+   "battery": "main",
+   "tasks": 12,
+   "critical": 4,
+   "slots": 5,
+   "servers": 2,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "proposals_per_restart": 1400,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 100000
+  },
+  "ME-H": {
+   "program_name": "multi_edge_high",
+   "battery": "main",
+   "tasks": 18,
+   "critical": 6,
+   "slots": 6,
+   "servers": 3,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "high",
+   "proposals_per_restart": 1800,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 110000
+  },
+  "HET-S": {
+   "program_name": "het_small",
+   "battery": "heterogeneous",
+   "tasks": 8,
+   "critical": 3,
+   "slots": 6,
+   "servers": 1,
+   "edge_capacity": 2,
+   "local_capacity": 2,
+   "setting": "medium",
+   "proposals_per_restart": 1200,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 2000000
+  },
+  "HET-M": {
+   "program_name": "het_medium",
+   "battery": "heterogeneous",
+   "tasks": 12,
+   "critical": 4,
+   "slots": 7,
+   "servers": 2,
+   "edge_capacity": 2,
+   "local_capacity": 2,
+   "setting": "medium",
+   "proposals_per_restart": 1500,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 2010000
+  },
+  "HET-H": {
+   "program_name": "het_high",
+   "battery": "heterogeneous",
+   "tasks": 16,
+   "critical": 6,
+   "slots": 8,
+   "servers": 2,
+   "edge_capacity": 2,
+   "local_capacity": 2,
+   "setting": "high",
+   "proposals_per_restart": 1800,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 2020000
+  },
+  "RANDOM-S": {
+   "program_name": "nonadv_small",
+   "battery": "non_adversarial",
+   "tasks": 7,
+   "critical": 3,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "variant": "random",
+   "proposals_per_restart": 1000,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 3000000
+  },
+  "RANDOM-M": {
+   "program_name": "nonadv_medium",
+   "battery": "non_adversarial",
+   "tasks": 12,
+   "critical": 4,
+   "slots": 5,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "variant": "random",
+   "proposals_per_restart": 1400,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 3010000
+  },
+  "UNIFORM-S": {
+   "program_name": "uniform_small",
+   "battery": "non_adversarial",
+   "tasks": 7,
+   "critical": 3,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "variant": "uniform",
+   "proposals_per_restart": 1000,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 3020000
+  },
+  "UNIFORM-M": {
+   "program_name": "uniform_medium",
+   "battery": "non_adversarial",
+   "tasks": 12,
+   "critical": 4,
+   "slots": 5,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "variant": "uniform",
+   "proposals_per_restart": 1400,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 3030000
+  },
+  "MIXED-S": {
+   "program_name": "mixed_small",
+   "battery": "non_adversarial",
+   "tasks": 7,
+   "critical": 3,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "variant": "mixed",
+   "proposals_per_restart": 1000,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 3040000
+  },
+  "MIXED-M": {
+   "program_name": "mixed_medium",
+   "battery": "non_adversarial",
+   "tasks": 12,
+   "critical": 4,
+   "slots": 5,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "medium",
+   "variant": "mixed",
+   "proposals_per_restart": 1400,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 3050000
+  },
+  "Overload-S": {
+   "program_name": "overload_small",
+   "battery": "overload",
+   "tasks": 8,
+   "critical": 4,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "high",
+   "proposals_per_restart": 1000,
+   "restarts": 3,
+   "penalty_scale": 8.0,
+   "seeds": 30,
+   "first_seed": 900000
+  },
+  "Overload-M": {
+   "program_name": "overload_medium",
+   "battery": "overload",
+   "tasks": 12,
+   "critical": 6,
+   "slots": 5,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "high",
+   "proposals_per_restart": 1300,
+   "restarts": 3,
+   "penalty_scale": 8.0,
+   "seeds": 30,
+   "first_seed": 910000
+  },
+  "Overload-ME": {
+   "program_name": "overload_multiedge",
+   "battery": "overload",
+   "tasks": 14,
+   "critical": 7,
+   "slots": 5,
+   "servers": 2,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "high",
+   "proposals_per_restart": 1400,
+   "restarts": 3,
+   "penalty_scale": 8.0,
+   "seeds": 30,
+   "first_seed": 920000
+  },
+  "Cloud-S": {
+   "program_name": "cloud_relief_small",
+   "battery": "cloud_relief",
+   "tasks": 10,
+   "critical": 3,
+   "slots": 4,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "cloud_relief",
+   "proposals_per_restart": 1200,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 1100000
+  },
+  "Cloud-M": {
+   "program_name": "cloud_relief_medium",
+   "battery": "cloud_relief",
+   "tasks": 14,
+   "critical": 5,
+   "slots": 5,
+   "servers": 1,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "cloud_relief",
+   "proposals_per_restart": 1500,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 1110000
+  },
+  "Cloud-ME": {
+   "program_name": "cloud_relief_multiedge",
+   "battery": "cloud_relief",
+   "tasks": 18,
+   "critical": 6,
+   "slots": 5,
+   "servers": 2,
+   "edge_capacity": 1,
+   "local_capacity": 1,
+   "setting": "cloud_relief",
+   "proposals_per_restart": 1600,
+   "restarts": 3,
+   "penalty_scale": 1.0,
+   "seeds": 50,
+   "first_seed": 1120000
+  }
+ },
+ "tasks": {
+  "common": {
+   "classes": "ordinary tasks alternate between low priority (rho = 1) and normal priority (rho = 2); the others are critical; under RANDOM and UNIFORM the three classes are shuffled over the tasks",
+   "critical_priority": [
+    8.0,
+    11.0
+   ],
+   "preferred_server": "i mod E; j mod E under RANDOM and UNIFORM",
+   "source_uav": "running index mod max(3, ceil(N/2))",
+   "order": "the task number decides ties in the release order; the tasks are renumbered at random, except under RANDOM, UNIFORM, and MIXED, where the number is the position j in the list"
+  },
+  "main": {
+   "used_by": [
+    "main",
+    "first scalability sweep",
+    "pressure-controlled sweep (adversarial releases)",
+    "half of the tasks of the MIXED variant, on average"
+   ],
+   "ordinary": {
+    "k*": "i mod (K-1)",
+    "r": "0",
+    "tau": "K; in the setting 'high': max(k*+2, K-1), at most K"
+   },
+   "critical": {
+    "k*": "min(K-1, s + i mod (K-s)) with s = max(1, floor(K/3))",
+    "r": "k*-1",
+    "tau": "min(K, k*+1)"
+   }
+  },
+  "random": {
+   "used_by": [
+    "RANDOM variant",
+    "pressure-controlled sweep (independent priorities)",
+    "half of the tasks of the MIXED variant, on average"
+   ],
+   "all": {
+    "r": "uniform in {0,...,K-2}",
+    "tau": "min(K, r + uniform in {1,...,K-r})",
+    "k*": "uniform in {r,...,K-1}"
+   },
+   "classes": "assigned to the tasks at random"
+  },
+  "uniform": {
+   "used_by": [
+    "UNIFORM variant"
+   ],
+   "all": {
+    "r": "floor(j (K-1)/(N-1)) for task number j",
+    "tau": "K",
+    "k*": "r + uniform in {0,...,K-1-r}"
+   },
+   "classes": "assigned to the tasks at random"
+  },
+  "mixed": {
+   "used_by": [
+    "MIXED variant"
+   ],
+   "all": "for each position of the task list, the task of the RANDOM construction with probability 1/2 and that of the main one otherwise; the number of critical tasks therefore varies between instances around the value of the scenario table"
+  },
+  "heterogeneous": {
+   "used_by": [
+    "heterogeneous",
+    "pressure-controlled sweep (heterogeneous tasks)"
+   ],
+   "releases and deadlines": "as main",
+   "p": {
+    "local": [
+     1,
+     2,
+     3
+    ],
+    "edge": [
+     1,
+     2
+    ],
+    "cloud": [
+     1,
+     2,
+     3
+    ]
+   },
+   "c": [
+    1,
+    1,
+    2
+   ],
+   "draw": "independent and uniform per task over the listed values"
+  },
+  "overload": {
+   "used_by": [
+    "overload"
+   ],
+   "releases": "as main (setting 'high')",
+   "tau": "critical: r+1; ordinary: r+2; at most K"
+  },
+  "cloud_relief": {
+   "used_by": [
+    "cloud_relief"
+   ],
+   "s": "max(1, floor(K/2))",
+   "ordinary": {
+    "k*": "s, s-1, s+1 for i mod 3 = 0, 1, 2",
+    "r": "0 for even i, k*-1 for odd i",
+    "tau": "min(K+1, k*+3)"
+   },
+   "critical": {
+    "k*": "min(K-1, s + i mod (K-s))",
+    "r": "k*-1",
+    "tau": "min(K+1, k*+2)"
+   },
+   "critical_priority": [
+    9.0,
+    12.0
+   ],
+   "uavs": {
+    "Cloud-S": 2,
+    "Cloud-M": 2,
+    "Cloud-ME": 3
+   }
+  }
+ },
+ "cost_rule": {
+  "formula": "edge: c [base + S(e) + T(k)] + late; local, cloud: c [base + w (k-r)] + late; S(e) = 0 if e = e*, else S0 + S1 |e-e*|; T(k) = 0 if k = k*, else T0 + T1 |k-k*|; late = m rho max(0, k+p-tau)",
+  "note": "Edge options are not charged for waiting but for leaving the preferred slot and server. Demand multiplies only the first part. Options that would end after the horizon do not exist."
+ },
+ "costs": {
+  "main": {
+   "edge": {
+    "low": 2,
+    "normal": 4,
+    "critical": 2
+   },
+   "local": {
+    "low": 18,
+    "normal": 28,
+    "critical": 125
+   },
+   "local_high": {
+    "low": 18,
+    "normal": 28,
+    "critical": 155
+   },
+   "cloud": {
+    "low": 55,
+    "normal": 65,
+    "critical": 170
+   },
+   "server": [
+    8,
+    4
+   ],
+   "slot": [
+    12,
+    7
+   ],
+   "wait": {
+    "local": 2.5,
+    "cloud": 5
+   },
+   "late": {
+    "ordinary": 95,
+    "critical": 140
+   },
+   "duration": {
+    "edge": 1,
+    "local": 1,
+    "cloud": 1
+   }
+  },
+  "heterogeneous": {
+   "edge": {
+    "low": 3,
+    "normal": 5,
+    "critical": 2
+   },
+   "local": {
+    "low": 20,
+    "normal": 32,
+    "critical": 140
+   },
+   "cloud": {
+    "low": 60,
+    "normal": 75,
+    "critical": 190
+   },
+   "server": [
+    10,
+    0
+   ],
+   "slot": [
+    15,
+    8
+   ],
+   "wait": {
+    "local": 3,
+    "cloud": 6
+   },
+   "late": {
+    "ordinary": 115,
+    "critical": 165
+   },
+   "duration": "drawn per task"
+  },
+  "overload": {
+   "edge": {
+    "low": 3,
+    "normal": 6,
+    "critical": 2
+   },
+   "local": {
+    "low": 22,
+    "normal": 36,
+    "critical": 165
+   },
+   "cloud": {
+    "low": 70,
+    "normal": 85,
+    "critical": 220
+   },
+   "server": [
+    12,
+    0
+   ],
+   "slot": [
+    18,
+    9
+   ],
+   "wait": {
+    "local": 4,
+    "cloud": 8
+   },
+   "late": {
+    "ordinary": 120,
+    "critical": 175
+   },
+   "duration": {
+    "edge": 1,
+    "local": 2,
+    "cloud": 3
+   }
+  },
+  "cloud_relief": {
+   "edge": {
+    "low": 5,
+    "normal": 6,
+    "critical": 2
+   },
+   "local": {
+    "low": 30,
+    "normal": 95,
+    "critical": 210
+   },
+   "cloud": {
+    "low": 44,
+    "normal": 38,
+    "critical": 100
+   },
+   "server": [
+    14,
+    5
+   ],
+   "slot": [
+    25,
+    12
+   ],
+   "wait": {
+    "local": 5,
+    "cloud": 4
+   },
+   "late": {
+    "ordinary": 110,
+    "critical": 155
+   },
+   "duration": {
+    "edge": 1,
+    "local": 2,
+    "cloud": 2
+   }
+  }
+ },
+ "cost_rule_of": {
+  "main": "main",
+  "non_adversarial": "main",
+  "heterogeneous": "heterogeneous",
+  "overload": "overload",
+  "cloud_relief": "cloud_relief"
+ },
+ "first_scalability_sweep": {
+  "slots": "min(24, max(6, ceil(N/15)))",
+  "servers": "ceil(N/40)",
+  "edge_capacity": "max(2, ceil(N/(15 E)))",
+  "critical": "ceil(N/6)",
+  "setting": "medium",
+  "proposals_per_restart": "min(3000, 800+3N)",
+  "restarts": 3,
+  "start": "arrival order",
+  "seeds": {
+   "25": 50,
+   "50": 50,
+   "100": 30,
+   "250": 15,
+   "500": 8,
+   "1000": 5
+  },
+  "first_seed": "10_000_000 + 1000 N"
+ }
+}

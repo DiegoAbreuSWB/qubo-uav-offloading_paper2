@@ -1,0 +1,14 @@
+{
+ "id": "E05_preference",
+ "declared_on": "2026-12-23, after all other results were known. An independent review of the manuscript found that the edge cost of the controlled scenarios contains a preferred slot and a preferred server that the first submission had not described. This design was written before any instance of the control had been solved.",
+ "question": "Do the disadvantage of arrival order and the comparison between the methods depend on the preferred slot and server?",
+ "change": "In the arm no_preference the edge options lose the charges for leaving the preferred slot and server and are charged for waiting at the rate of onboard execution (uavsched/controlled.py). Tasks, releases, deadlines, priorities, durations, demands, capacities and all other costs are those of the arm published.",
+ "arms": ["published", "no_preference"],
+ "scenarios": "the 22 scenarios of the five normalized batteries with all their seeds",
+ "sweep": {"group": "core", "tasks": [100, 1000], "pressure": [1.25, 2.5], "policies": "both growth policies, seeds of E03", "proposals_per_task": 1000},
+ "solvers": "as in E00 and E03: four greedy rules; local search, SA and QFA from the best greedy schedule; temperature 30 to 0.03; proposals, restarts and penalty scale of each scenario; random streams offset by 20,000 (SA) and 10,000 (QFA). The MILP certifies the optimum.",
+ "restarts": 3,
+ "milp_time_limit_s": 120,
+ "statistics": "Mean gap to the certified optimum of each method; mean cost reduction of QFA against arrival order; slack and edge share of the critical tasks. QFA against SA: paired Wilcoxon test, Holm over the scenarios of each battery. QFA against its start: share of improved instances, no test.",
+ "reading_fixed_beforehand": "If arrival order stays far from the optimum without the preference, the benefit of planning is not produced by the preference. Every scenario is reported, also those in which the gap of arrival order shrinks. The costs of the two arms are different objectives and are never compared with each other."
+}

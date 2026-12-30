@@ -1,0 +1,16 @@
+scenario,milp_solver,n,n_optimal,n_unavailable_or_failed,mean_runtime_milp_s,max_runtime_milp_s,branch_bound_agreement_rate,max_milp_branch_abs_gap,mean_gap_to_milp_pct,median_gap_to_milp_pct,max_gap_to_milp_pct,optimal_match_rate
+small_high,SciPy HiGHS MILP,50,50,0,0.016616798001341523,0.03820049995556474,1.0,0.0,,,,
+small_high,QUBO feasible annealing,50,50,,,,,,0.35135135135135137,0.0,10.81081081081081,0.96
+small_high,Classical SA unrestricted,50,50,,,,,,0.9324324324324325,0.0,25.675675675675677,0.94
+small_high,Local search,50,50,,,,,,9.243243243243244,0.0,25.675675675675677,0.64
+small_high,Priority-aware,50,50,,,,,,9.243243243243244,0.0,25.675675675675677,0.64
+small_medium,SciPy HiGHS MILP,50,50,0,0.016984177997801452,0.03226750006433576,1.0,0.0,,,,
+small_medium,QUBO feasible annealing,50,50,,,,,,1.3888888888888888,0.0,11.11111111111111,0.84
+small_medium,Classical SA unrestricted,50,50,,,,,,2.375,0.0,29.86111111111111,0.82
+small_medium,Local search,50,50,,,,,,14.930555555555554,14.930555555555555,29.86111111111111,0.5
+small_medium,Priority-aware,50,50,,,,,,14.930555555555554,14.930555555555555,29.86111111111111,0.5
+tiny_exact,SciPy HiGHS MILP,50,50,0,0.022118060002103448,0.06103040010202676,1.0,0.0,,,,
+tiny_exact,QUBO feasible annealing,50,50,,,,,,0.0,0.0,0.0,1.0
+tiny_exact,Classical SA unrestricted,50,50,,,,,,0.0,0.0,0.0,1.0
+tiny_exact,Local search,50,50,,,,,,0.0,0.0,0.0,1.0
+tiny_exact,Priority-aware,50,50,,,,,,32.35294117647059,32.35294117647059,32.35294117647059,0.0

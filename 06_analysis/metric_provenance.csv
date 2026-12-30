@@ -1,0 +1,34 @@
+indicator,definition,battery,subset,cases,value,in the article,source
+QFA over Arrival,mean paired gain (%),controlled,seven main scenarios,7,61.3332 to 81.6810,61-82,"05_runs/E05_preference, arm published"
+QFA over Arrival,gain in mean cost (%),controlled,seven main scenarios,7,69.5897 to 81.6810,69.6-81.7,"05_runs/E05_preference, arm published"
+Priority over Arrival,mean paired gain (%),controlled,seven main scenarios,7,48.8233 to 81.1350,49-81,"05_runs/E05_preference, arm published"
+Priority over Arrival,gain in mean cost (%),controlled,seven main scenarios,7,60.4152 to 81.1350,not used,"05_runs/E05_preference, arm published"
+Best over Arrival,mean paired gain (%),controlled,seven main scenarios,7,61.3332 to 81.1350,61.3-81.1,"05_runs/E05_preference, arm published"
+Best over Arrival,gain in mean cost (%),controlled,seven main scenarios,7,65.5280 to 81.1350,not used,"05_runs/E05_preference, arm published"
+QFA over Best,mean paired gain (%),controlled,seven main scenarios,7,0.0000 to 10.4278,0-10.43,"05_runs/E05_preference, arm published"
+QFA over Best,gain in mean cost (%),controlled,seven main scenarios,7,0.0000 to 11.7825,not used,"05_runs/E05_preference, arm published"
+share of the gain of QFA obtained by the best greedy rule,"ratio of mean costs, (A-G)/(A-Q) (%); threshold and share from the mean paired gain",controlled,seven main scenarios,7,94.0721 to 100.0000; at least 50% in 7,not used,"05_runs/E05_preference, arm published"
+share of the gain of QFA obtained by the best greedy rule,"ratio of mean costs, (A-G)/(A-Q) (%); threshold and share from the gain in mean cost",controlled,seven main scenarios,7,94.1634 to 100.0000; at least 50% in 7,94-100,"05_runs/E05_preference, arm published"
+QFA over Arrival,mean paired gain (%),controlled,six non-adversarial scenarios,6,36.2049 to 51.3987,36-51,"05_runs/E05_preference, arm published"
+QFA over Arrival,gain in mean cost (%),controlled,six non-adversarial scenarios,6,37.2153 to 55.9556,not used,"05_runs/E05_preference, arm published"
+Priority over Arrival,mean paired gain (%),controlled,six non-adversarial scenarios,6,30.2928 to 43.8985,30-44,"05_runs/E05_preference, arm published"
+Priority over Arrival,gain in mean cost (%),controlled,six non-adversarial scenarios,6,33.0025 to 47.3879,not used,"05_runs/E05_preference, arm published"
+share of the gain of QFA obtained by the best greedy rule,"ratio of mean costs, (A-G)/(A-Q) (%); threshold and share from the mean paired gain",controlled,22 controlled scenarios,22,86.5876 to 100.0000; at least 50% in 22,not used,"05_runs/E05_preference, arm published"
+share of the gain of QFA obtained by the best greedy rule,"ratio of mean costs, (A-G)/(A-Q) (%); threshold and share from the gain in mean cost",controlled,22 controlled scenarios,22,86.6979 to 100.0000; at least 50% in 22,87-100,"05_runs/E05_preference, arm published"
+"best greedy rule, gap to the optimum without preferred slots and servers",mean over the instances of the gap (%),scalability control,"8 configurations, 240 instances",8,0.0623 to 0.5903; single instance at most 1.0638,on average within 0.6,"05_runs/E05_preference, arm no_preference"
+QFA over Arrival,mean paired gain (%),physical and trace-driven,"main conditions, both schedules feasible",69,0.2555 to 68.5417,not used,"05_runs/E04, E06, E06B, E07, E08, E09"
+QFA over Arrival,gain in mean cost (%),physical and trace-driven,"main conditions, both schedules feasible",69,0.2634 to 81.4014,not used,"05_runs/E04, E06, E06B, E07, E08, E09"
+Priority over Arrival,mean paired gain (%),physical and trace-driven,"main conditions, both schedules feasible",69,-17.1353 to 62.2863,from -17 to 62,"05_runs/E04, E06, E06B, E07, E08, E09"
+Priority over Arrival,gain in mean cost (%),physical and trace-driven,"main conditions, both schedules feasible",69,-10.1095 to 75.5348,not used,"05_runs/E04, E06, E06B, E07, E08, E09"
+QFA over Best,mean paired gain (%),physical and trace-driven,"main conditions, both schedules feasible",69,0.0017 to 19.2940,up to 19,"05_runs/E04, E06, E06B, E07, E08, E09"
+QFA over Best,gain in mean cost (%),physical and trace-driven,"main conditions, both schedules feasible",69,0.0018 to 21.5268,not used,"05_runs/E04, E06, E06B, E07, E08, E09"
+share of the gain of QFA obtained by the best greedy rule,"ratio of mean costs, (A-G)/(A-Q) (%); threshold and share from the mean paired gain",physical and trace-driven,"main conditions, both schedules feasible",51,42.4145 to 99.8480; at least 50% in 48,at least half in 48 of 51,"05_runs/E04, E06, E06B, E07, E08, E09"
+share of the gain of QFA obtained by the best greedy rule,"ratio of mean costs, (A-G)/(A-Q) (%); threshold and share from the gain in mean cost",physical and trace-driven,"main conditions, both schedules feasible",53,43.5605 to 99.9088; at least 50% in 49,44-100; at least half in 49 of 53,"05_runs/E04, E06, E06B, E07, E08, E09"
+"conditions in which the test favors QFA / SA, equal proposals","Wilcoxon signed-rank test, Holm-corrected in the family of each battery, p < 0.05",physical and trace-driven,main conditions,69,21 / 0,21 and 0 of 69,06_analysis/E*_paired.csv
+"conditions in which the test favors QFA / SA, approximately equal run time","Wilcoxon signed-rank test, Holm-corrected in the family of each battery, p < 0.05",physical and trace-driven,main conditions,69,6 / 10,6 and 10 of 69,06_analysis/E*_paired.csv
+run time of SA_t divided by that of QFA,median over the instances of a condition,E01_time,all conditions,48,0.9807 to 1.0308,0.98-1.03,06_analysis/achieved_times.csv
+run time of SA_t divided by that of QFA,"median over the instances of a condition; estimate from another session, scaled to the final number of proposals",E03,start: best greedy schedule,38,0.7147 to 1.2269,0.71-1.23 (estimated),06_analysis/achieved_times.csv
+run time of SA_t divided by that of QFA,median over the instances of a condition,physical and trace-driven,all conditions,69,0.9534 to 1.2652,0.95-1.27,06_analysis/achieved_times.csv
+run time of SA_t divided by that of QFA,not available: the run time of QFA with the repeated draw was not recorded,E03,start: arrival order,0,,stated as not checked,"05_runs/E03_controls, 05_runs/E03_equal_time"
+executed plans in which a task was placed by the third rule,count,E07,all methods,4050,0 (feasible: 0),stated in the section on information,06_analysis/plan_fallbacks.json
+executed plans in which a task was placed by the third rule,count,E08,all methods,3600,27 (feasible: 2),stated in the section on information,06_analysis/plan_fallbacks.json

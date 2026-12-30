@@ -1,0 +1,196 @@
+{
+ "battery": "E06B",
+ "ratio": {
+  "homtasks-homservers": 1.5,
+  "homtasks-hetservers": 1.49,
+  "homtasks-halfsupply": 1.51,
+  "hettasks-homservers": 1.51,
+  "hettasks-hetservers": 1.52,
+  "hettasks-halfsupply": 1.56
+ },
+ "ratio_scan": {
+  "homtasks-homservers": 22.93,
+  "homtasks-hetservers": 23.21,
+  "homtasks-halfsupply": 15.51,
+  "hettasks-homservers": 23.42,
+  "hettasks-hetservers": 23.43,
+  "hettasks-halfsupply": 16.05
+ },
+ "measured": {
+  "homtasks-homservers": [
+   {
+    "seed": 700000,
+    "options_per_task": 333.8125,
+    "sa_ns_per_proposal": 159.23402841306395,
+    "qfa_ns_per_proposal": 239.60347284123094,
+    "qfa_scan_ns_per_proposal": 3651.677082719592,
+    "ratio": 1.5047253104699654,
+    "ratio_scan": 22.932768322904522
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 350.2708333333333,
+    "sa_ns_per_proposal": 156.57430534095815,
+    "qfa_ns_per_proposal": 237.26458392856227,
+    "qfa_scan_ns_per_proposal": 3845.579861566269,
+    "ratio": 1.5153481499527781,
+    "ratio_scan": 24.560733979895915
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 336.2708333333333,
+    "sa_ns_per_proposal": 158.43819387050138,
+    "qfa_ns_per_proposal": 237.927083314086,
+    "qfa_scan_ns_per_proposal": 3604.989582931416,
+    "ratio": 1.501702824942289,
+    "ratio_scan": 22.75328628069274
+   }
+  ],
+  "homtasks-hetservers": [
+   {
+    "seed": 700000,
+    "options_per_task": 332.8333333333333,
+    "sa_ns_per_proposal": 165.70486089525124,
+    "qfa_ns_per_proposal": 242.80416659571023,
+    "qfa_scan_ns_per_proposal": 3803.725695535023,
+    "ratio": 1.4652808932937496,
+    "ratio_scan": 22.95482265869987
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 349.0416666666667,
+    "sa_ns_per_proposal": 164.02361102842002,
+    "qfa_ns_per_proposal": 243.9416671727991,
+    "qfa_scan_ns_per_proposal": 3866.340278667243,
+    "ratio": 1.4872350733122919,
+    "ratio_scan": 23.57185196951511
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 335.125,
+    "sa_ns_per_proposal": 158.4173611869725,
+    "qfa_ns_per_proposal": 237.7597225454843,
+    "qfa_scan_ns_per_proposal": 3677.5069464864728,
+    "ratio": 1.500843851734582,
+    "ratio_scan": 23.21403991918591
+   }
+  ],
+  "homtasks-halfsupply": [
+   {
+    "seed": 700000,
+    "options_per_task": 220.5625,
+    "sa_ns_per_proposal": 160.81041717875956,
+    "qfa_ns_per_proposal": 236.2451389975225,
+    "qfa_scan_ns_per_proposal": 2387.1979162019366,
+    "ratio": 1.4690910150112255,
+    "ratio_scan": 14.844796488204414
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 231.22916666666666,
+    "sa_ns_per_proposal": 149.20486137270927,
+    "qfa_ns_per_proposal": 226.76527765320822,
+    "qfa_scan_ns_per_proposal": 2524.3576399386966,
+    "ratio": 1.519824994755066,
+    "ratio_scan": 16.91873586902056
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 222.10416666666666,
+    "sa_ns_per_proposal": 152.49444469292132,
+    "qfa_ns_per_proposal": 229.9131940364734,
+    "qfa_scan_ns_per_proposal": 2365.7361129557507,
+    "ratio": 1.5076824241004356,
+    "ratio_scan": 15.513588824298768
+   }
+  ],
+  "hettasks-homservers": [
+   {
+    "seed": 700000,
+    "options_per_task": 333.2708333333333,
+    "sa_ns_per_proposal": 155.9902771583034,
+    "qfa_ns_per_proposal": 237.1673609660421,
+    "qfa_scan_ns_per_proposal": 3605.958332223559,
+    "ratio": 1.5203983561447094,
+    "ratio_scan": 23.116558274745096
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 345.6666666666667,
+    "sa_ns_per_proposal": 159.93819478252487,
+    "qfa_ns_per_proposal": 242.19999937081917,
+    "qfa_scan_ns_per_proposal": 3909.0972253082628,
+    "ratio": 1.514334957326168,
+    "ratio_scan": 24.44129890689111
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 336.7916666666667,
+    "sa_ns_per_proposal": 151.60902775177317,
+    "qfa_ns_per_proposal": 228.8756942208339,
+    "qfa_scan_ns_per_proposal": 3550.1423594218472,
+    "ratio": 1.5096442317113732,
+    "ratio_scan": 23.416431145739114
+   }
+  ],
+  "hettasks-hetservers": [
+   {
+    "seed": 700000,
+    "options_per_task": 332.1875,
+    "sa_ns_per_proposal": 156.59374993346216,
+    "qfa_ns_per_proposal": 241.81805525182023,
+    "qfa_scan_ns_per_proposal": 3668.62847537656,
+    "ratio": 1.5442382301628927,
+    "ratio_scan": 23.42768135340898
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 344.5625,
+    "sa_ns_per_proposal": 163.48958322648994,
+    "qfa_ns_per_proposal": 243.23680554516613,
+    "qfa_scan_ns_per_proposal": 3988.96875089526,
+    "ratio": 1.487781672354003,
+    "ratio_scan": 24.398916873921873
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 335.8125,
+    "sa_ns_per_proposal": 154.1013884383978,
+    "qfa_ns_per_proposal": 233.56874994028152,
+    "qfa_scan_ns_per_proposal": 3567.913194678517,
+    "ratio": 1.5156823199789071,
+    "ratio_scan": 23.15302432271591
+   }
+  ],
+  "hettasks-halfsupply": [
+   {
+    "seed": 700000,
+    "options_per_task": 220.10416666666666,
+    "sa_ns_per_proposal": 151.24027736924796,
+    "qfa_ns_per_proposal": 240.97361165331677,
+    "qfa_scan_ns_per_proposal": 2394.1979169548076,
+    "ratio": 1.5933163826788543,
+    "ratio_scan": 15.83042532452817
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 227.66666666666666,
+    "sa_ns_per_proposal": 153.08194431579776,
+    "qfa_ns_per_proposal": 232.75069462316526,
+    "qfa_scan_ns_per_proposal": 2640.8819434840957,
+    "ratio": 1.520432051366007,
+    "ratio_scan": 17.25142671323885
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 222.58333333333334,
+    "sa_ns_per_proposal": 145.66111106735966,
+    "qfa_ns_per_proposal": 226.93750037837566,
+    "qfa_scan_ns_per_proposal": 2337.62152573844,
+    "ratio": 1.5579827636590695,
+    "ratio_scan": 16.048357098260965
+   }
+  ]
+ },
+ "how": "Same settings as the evaluation, incremental scoring, no counters, one process, runs of\n    the methods interleaved, nothing else active.  ``ratio`` is for the draw by rejection that\n    the batteries use; ``ratio_scan`` is for the published listing of all fitting options."
+}

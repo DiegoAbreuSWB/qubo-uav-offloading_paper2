@@ -1,0 +1,345 @@
+{
+ "id": "E06",
+ "frozen_on": "2026-12-23",
+ "question": "Do the comparisons hold with large tasks, short tolerances, three access points and externally moving UAVs?",
+ "label": "scenario parameterised close to the UAV edge-computing studies cited in the paper; not a reproduction of any of them",
+ "origin_checked_later": "2026-12-24: the full text of UTPTR was read; its Table IV (p. 9729) gives task size [5, 15] MB, 200-300 cycles/bit, tolerance 3-5 s, altitude 100 m and maximum speed 30 m/s, as used here. The minimum speed of 10 m/s is ours. No value changed.",
+ "unverified_origin": "task size 5-15 MB, 200-300 cycles/bit and tolerance 3-5 s were taken from a secondary description of Table IV of UTPTR (doi 10.1109/TVT.2025.3540964). The article is closed access and the table could not be opened, so they are treated as assumptions of this study. Altitude 100 m and the 30 m/s limit were read in open sources (Zhang et al. 2023; Mu et al. 2021).",
+ "system": {
+  "dt_s": 0.25,
+  "slots": 120,
+  "uav_ghz": 3.0,
+  "uav_cores": 4,
+  "kappa": 1e-27,
+  "edges": [
+   {
+    "ghz": 20.0,
+    "units": 2,
+    "cores": 8,
+    "ap": 0
+   },
+   {
+    "ghz": 20.0,
+    "units": 2,
+    "cores": 8,
+    "ap": 1
+   },
+   {
+    "ghz": 20.0,
+    "units": 2,
+    "cores": 8,
+    "ap": 2
+   }
+  ],
+  "cloud_ghz": 40.0,
+  "backhaul_mbps": 100.0,
+  "backhaul_delay_s": 0.1,
+  "cloud_aps": [
+   0,
+   1,
+   2
+  ],
+  "tx_power_w": 0.5,
+  "uplink_units": 4,
+  "unit_fraction": 0.25,
+  "weights": {
+   "latency": 1,
+   "wait": 1,
+   "energy": 1,
+   "server_energy": 0,
+   "comm": 1,
+   "late": 1
+  },
+  "refs": {
+   "latency_s": 2.6,
+   "energy_j": 11.25,
+   "server_j": 125.0,
+   "comm_s": 0.4,
+   "late_s": 0.5
+  }
+ },
+ "refs_rule": "nominal task of 80 Mbit and 250 cycles/bit, 50 Mbit/s per upload (200 Mbit/s full channel), 20 GHz server, 3 GHz onboard on four cores; 0.5 s of lateness",
+ "uplink_semantics": "each access point has its own channel split into four units; one upload uses one unit in every slot it spans; cloud traffic uses the same channels",
+ "radio": {
+  "bandwidth_hz": 100000000.0,
+  "tx_power_w": 0.5,
+  "carrier_hz": 3500000000.0,
+  "noise_figure_db": 7.0,
+  "efficiency": 0.5
+ },
+ "access_points_m": [
+  [
+   500.0,
+   500.0,
+   10.0
+  ],
+  [
+   1500.0,
+   500.0,
+   10.0
+  ],
+  [
+   1000.0,
+   1500.0,
+   10.0
+  ]
+ ],
+ "trajectory": {
+  "area_m": 2000.0,
+  "altitude_m": 100.0,
+  "speed_mps": [
+   10.0,
+   30.0
+  ],
+  "hover_s": [
+   2.0,
+   6.0
+  ]
+ },
+ "nominal": {
+  "upload_bps": 50000000.0,
+  "edge_hz": 20000000000.0
+ },
+ "tasks": {
+  "tasks": 24,
+  "critical": 8,
+  "uavs": 6,
+  "size_mb": [
+   5.0,
+   15.0
+  ],
+  "cycles_per_bit": [
+   200,
+   300
+  ],
+  "tolerance_s": [
+   3.0,
+   5.0
+  ],
+  "ordinary_window": [
+   0,
+   48
+  ],
+  "burst_start": [
+   32,
+   48
+  ],
+  "bursts": 1,
+  "burst_slots": 8,
+  "order": "uncorrelated",
+  "slack": {}
+ },
+ "conditions": [
+  {
+   "name": "n24-moving-unc",
+   "group": "mobility",
+   "factors": {
+    "motion": "moving",
+    "order": "uncorrelated",
+    "load": 24
+   },
+   "tasks": {
+    "tasks": 24,
+    "critical": 8,
+    "order": "uncorrelated"
+   },
+   "trajectory": {}
+  },
+  {
+   "name": "n24-hovering-unc",
+   "group": "mobility",
+   "factors": {
+    "motion": "hovering",
+    "order": "uncorrelated",
+    "load": 24
+   },
+   "tasks": {
+    "tasks": 24,
+    "critical": 8,
+    "order": "uncorrelated"
+   },
+   "trajectory": {
+    "speed_mps": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "n24-moving-adv",
+   "group": "order",
+   "factors": {
+    "motion": "moving",
+    "order": "adversarial",
+    "load": 24
+   },
+   "tasks": {
+    "tasks": 24,
+    "critical": 8,
+    "order": "adversarial"
+   },
+   "trajectory": {}
+  },
+  {
+   "name": "n48-moving-unc",
+   "group": "mobility",
+   "factors": {
+    "motion": "moving",
+    "order": "uncorrelated",
+    "load": 48
+   },
+   "tasks": {
+    "tasks": 48,
+    "critical": 16,
+    "order": "uncorrelated"
+   },
+   "trajectory": {}
+  },
+  {
+   "name": "n48-hovering-unc",
+   "group": "mobility",
+   "factors": {
+    "motion": "hovering",
+    "order": "uncorrelated",
+    "load": 48
+   },
+   "tasks": {
+    "tasks": 48,
+    "critical": 16,
+    "order": "uncorrelated"
+   },
+   "trajectory": {
+    "speed_mps": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "n48-moving-adv",
+   "group": "order",
+   "factors": {
+    "motion": "moving",
+    "order": "adversarial",
+    "load": 48
+   },
+   "tasks": {
+    "tasks": 48,
+    "critical": 16,
+    "order": "adversarial"
+   },
+   "trajectory": {}
+  }
+ ],
+ "seeds": 50,
+ "seed_base": 50000,
+ "solver": {
+  "proposals_per_task": 2000,
+  "restarts": 3,
+  "milp_time_limit_s": 300,
+  "pressure_windows": [
+   1,
+   8,
+   16
+  ],
+  "equal_time_arm": "SA_time = SA with (time per proposal of QFA / time per proposal of SA) x the proposals; the ratio is measured per condition on 3 calibration instances with nothing else running and stored in <battery>.time_ratio.json, for the draw by rejection that the batteries use and, for information, for the listing of all fitting options"
+ },
+ "calibration": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature; if none qualifies, the grid is extended before any evaluation"
+ },
+ "information": "releases, sizes, trajectories and link rates of the whole horizon are known to every method",
+ "flight_energy": "identical for every method (external trajectories); reported separately, never in the objective",
+ "statistics": {
+  "family": [],
+  "unit_and_gaps": "Paired unit: the seed (50 per condition). Gaps use certified optima only; the number of uncertified instances is reported. Service levels and components are averaged over feasible schedules.",
+  "tested": "QFA against SA on cost with the same number of proposals, and QFA against SA with the same run time (SA_time): mean difference, 95% bootstrap interval, paired Wilcoxon, rank-biserial effect.",
+  "not_tested": "QFA, SA and the certified optimum cannot be worse than the best greedy schedule, which is the start of both annealers: these pairs are described by the mean difference and the share of improved instances, without a p-value.",
+  "holm": "Holm over the 6 conditions of the battery. The two comparisons (same proposals, same time) are separate families.",
+  "declared_on": "2026-12-23, before the evaluation run of this battery"
+ },
+ "changes_before_evaluation": [
+  {
+   "date": "2026-12-23",
+   "change": "solver.milp_time_limit_s 60 -> 300",
+   "reason": "code review timed evaluation-size instances at up to 16 s alone; parallel workers could push a few of them over 60 s. Set before any evaluation row existed; the calibration does not use this solver."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "communication term = time reserved on the radio channel; the backhaul counts in latency and is reported separately",
+   "reason": "backhaul seconds had been added to radio-channel seconds and priced twice (also in latency). Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "tasks of an instance are listed in random order",
+   "reason": "critical tasks had the highest indices, so arrival order always served ordinary tasks first in ties. Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "one random stream per UAV trajectory",
+   "reason": "hovering and moving conditions did not start at the same places. Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "slot 0.5 s -> 0.25 s, with the same horizon and release windows in seconds",
+   "reason": "rounding to whole slots added 22-26% to latency (12% in E04 at 0.25 s). Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "start temperature chosen on calibration seeds (one value for both annealers) before the penalty scale; it was fixed at the published 30",
+   "reason": "physical costs are about 100 times larger than the normalized ones, and at 30 the annealers often returned the greedy schedule unchanged. Found by an independent code review on calibration seeds; no evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "SA with the run time of QFA added as a second comparison",
+   "reason": "in the published implementation a QFA proposal takes about 8 to 24 times as long as an SA proposal in these instances, so equal proposals are not equal effort (the later change of the draw removes most of this difference)."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "incremental scoring of the candidates",
+   "reason": "same final schedules at a fraction of the time; the published full rescoring is kept where results of the first submission are reproduced."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "proposals per task 1000 -> 2000",
+   "reason": "the slot had been halved to 0.25 s, which doubled the options per task and halved the search budget per option."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "QFA draws its proposal by rejection (uniform draws among the other options until one fits, at most 64, then the published listing); SA_time is measured with this draw and the time ratio of the listing is recorded next to it",
+   "reason": "an independent code review showed that the listing of all fitting options, and not the proposal rule, made a QFA proposal 6 to 50 times as slow as an SA proposal in these instances. Both draws have the same law (tests/test_engine.py), so calibration rows obtained with the listing remain valid. No evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "the MILP leaves out options that no schedule at least as cheap as the best greedy one can use",
+   "reason": "exact reduction: every other task costs at least its cheapest option. Tested against the complete model and against enumeration (batteries/e00_physical.py)."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "reason of the 300-s MILP limit updated",
+   "reason": "the earlier reason quoted timings at the 0.5-s slot. At 0.25 s the complete model of the 48-task instances needed 18 s to more than 60 s; with the column reduction six calibration instances took at most 2.2 s. The limit is kept."
+  }
+ ]
+}

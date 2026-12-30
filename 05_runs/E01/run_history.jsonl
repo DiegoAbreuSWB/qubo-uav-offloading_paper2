@@ -1,0 +1,1 @@
+{"battery": "E01", "planned_jobs": 650, "ok_jobs": 650, "error_jobs": 0, "workers": 8, "last_call_s": 329.41, "last_call_utc": "2026-12-23T22:42:25Z", "code_sha256": "8954921c4a43a27d5ee8bb615672745587311c19512aedc3ef979b0ad16f9c69", "config_sha256": "16dcae59c518ec144ad65c6e0bf5a73ebc1949d078c914b91cb3f54d257f39e5", "python": "3.12.14", "platform": "Windows-11-10.0.26300-SP0"}

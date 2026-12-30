@@ -1,0 +1,50 @@
+{
+ "id": "E02",
+ "frozen_on": "2026-12-23",
+ "question": "How do feasibility, violation, original cost and gap depend on the capacity weights?",
+ "scales": [
+  0.25,
+  0.5,
+  1.0,
+  2.0,
+  4.0,
+  8.0
+ ],
+ "base_weights": {
+  "edge": 900.0,
+  "local": 450.0,
+  "uplink": 900.0
+ },
+ "scenarios": [
+  "tiny_exact",
+  "small_high",
+  "medium_high",
+  "larger_high",
+  "multi_edge_high",
+  "het_small",
+  "het_medium",
+  "het_high",
+  "overload_small",
+  "overload_medium",
+  "overload_multiedge"
+ ],
+ "calibration_offsets": {
+  "tiny_exact": 0,
+  "small_high": 1000,
+  "overload_small": 2000,
+  "overload_medium": 3000,
+  "overload_multiedge": 4000,
+  "medium_high": 5000,
+  "larger_high": 6000,
+  "multi_edge_high": 7000,
+  "het_small": 8000,
+  "het_medium": 9000,
+  "het_high": 10000
+ },
+ "calibration": "30 seeds from 700_000 + offset, one chain, published budget: only used to choose the scale",
+ "evaluation": "50 published evaluation seeds (disjoint from calibration), 10 chains each, published budget and start",
+ "selection_rule": "smallest scale with 100% feasible outputs for both annealers on the calibration seeds",
+ "chains": 10,
+ "repair": "none: the returned state is the lowest-energy state visited; infeasible outputs are reported as infeasible",
+ "note": "One-hot is structural in the heuristics, so its weight is only studied in the explicit QUBO (E00_qubo factors). The bandwidth-active physical scenario is swept in E02_physical."
+}

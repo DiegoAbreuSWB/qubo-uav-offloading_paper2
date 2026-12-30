@@ -1,0 +1,157 @@
+{
+ "ratio": {
+  "unit-adv-base-p1.25-n50": {
+   "Arrival": 1.98,
+   "best": 2.01
+  },
+  "unit-adv-capacity-p1.25-n100": {
+   "Arrival": 1.98,
+   "best": 1.97
+  },
+  "unit-adv-servers-p1.25-n100": {
+   "Arrival": 2.1,
+   "best": 2.29
+  },
+  "unit-adv-capacity-p1.25-n250": {
+   "Arrival": 1.98,
+   "best": 1.95
+  },
+  "unit-adv-servers-p1.25-n250": {
+   "Arrival": 2.48,
+   "best": 2.49
+  },
+  "unit-adv-capacity-p1.25-n500": {
+   "Arrival": 2.04,
+   "best": 2.05
+  },
+  "unit-adv-servers-p1.25-n500": {
+   "Arrival": 2.44,
+   "best": 2.54
+  },
+  "unit-adv-capacity-p1.25-n1000": {
+   "Arrival": 2.01,
+   "best": 1.95
+  },
+  "unit-adv-servers-p1.25-n1000": {
+   "Arrival": 1.91,
+   "best": 1.85
+  },
+  "unit-adv-base-p2.5-n50": {
+   "Arrival": 2.05,
+   "best": 1.96
+  },
+  "unit-adv-capacity-p2.5-n100": {
+   "Arrival": 2.06,
+   "best": 2.04
+  },
+  "unit-adv-servers-p2.5-n100": {
+   "Arrival": 2.26,
+   "best": 2.15
+  },
+  "unit-adv-capacity-p2.5-n250": {
+   "Arrival": 2.06,
+   "best": 2.11
+  },
+  "unit-adv-servers-p2.5-n250": {
+   "Arrival": 2.97,
+   "best": 2.76
+  },
+  "unit-adv-capacity-p2.5-n500": {
+   "Arrival": 2.02,
+   "best": 2.13
+  },
+  "unit-adv-servers-p2.5-n500": {
+   "Arrival": 3.14,
+   "best": 3.06
+  },
+  "unit-adv-capacity-p2.5-n1000": {
+   "Arrival": 2.05,
+   "best": 1.92
+  },
+  "unit-adv-servers-p2.5-n1000": {
+   "Arrival": 2.67,
+   "best": 2.63
+  },
+  "unit-unc-base-p1.25-n50": {
+   "Arrival": 2.01,
+   "best": 2.03
+  },
+  "unit-unc-capacity-p1.25-n250": {
+   "Arrival": 2.03,
+   "best": 2.07
+  },
+  "unit-unc-servers-p1.25-n250": {
+   "Arrival": 2.51,
+   "best": 2.51
+  },
+  "unit-unc-capacity-p1.25-n1000": {
+   "Arrival": 2.06,
+   "best": 2.02
+  },
+  "unit-unc-servers-p1.25-n1000": {
+   "Arrival": 2.03,
+   "best": 2.07
+  },
+  "unit-unc-base-p2.5-n50": {
+   "Arrival": 2.07,
+   "best": 2.08
+  },
+  "unit-unc-capacity-p2.5-n250": {
+   "Arrival": 2.08,
+   "best": 2.1
+  },
+  "unit-unc-servers-p2.5-n250": {
+   "Arrival": 2.92,
+   "best": 2.92
+  },
+  "unit-unc-capacity-p2.5-n1000": {
+   "Arrival": 2.12,
+   "best": 2.1
+  },
+  "unit-unc-servers-p2.5-n1000": {
+   "Arrival": 3.67,
+   "best": 3.71
+  },
+  "het-adv-base-p1.25-n50": {
+   "Arrival": 1.85,
+   "best": 1.83
+  },
+  "het-adv-capacity-p1.25-n250": {
+   "Arrival": 1.85,
+   "best": 1.82
+  },
+  "het-adv-servers-p1.25-n250": {
+   "Arrival": 2.31,
+   "best": 2.28
+  },
+  "het-adv-capacity-p1.25-n1000": {
+   "Arrival": 1.82,
+   "best": 1.84
+  },
+  "het-adv-servers-p1.25-n1000": {
+   "Arrival": 2.71,
+   "best": 2.81
+  },
+  "het-adv-base-p2.5-n50": {
+   "Arrival": 1.83,
+   "best": 1.85
+  },
+  "het-adv-capacity-p2.5-n250": {
+   "Arrival": 1.92,
+   "best": 1.91
+  },
+  "het-adv-servers-p2.5-n250": {
+   "Arrival": 2.41,
+   "best": 2.46
+  },
+  "het-adv-capacity-p2.5-n1000": {
+   "Arrival": 1.83,
+   "best": 1.86
+  },
+  "het-adv-servers-p2.5-n1000": {
+   "Arrival": 2.86,
+   "best": 2.99
+  }
+ },
+ "how": "run time of QFA over that of SA for 1000 proposals per task and three restarts each; median of 3 interleaved runs, then median over 3 calibration instances (one for the two largest configurations); one process, nothing else active"
+}

@@ -1,0 +1,260 @@
+{
+ "dataset": "AERPAW-FlyPaw flight measurements",
+ "doi": "10.5061/dryad.0gb5mkm8d",
+ "used_in": [
+  "E07"
+ ],
+ "licence": "CC0 1.0",
+ "version": "Dryad version 6 (id 345967)",
+ "access_date": "2026-12-23",
+ "source": "https://github.com/FlyNet-NSF/flypaw (repository of the FlyNet project, which produced the dataset), commit 2779ec9267ad75726c92308bd6674fc138713a7a; the Dryad download requires a login",
+ "integrity": "SHA-256 of every file used equals the digest published by Dryad",
+ "files_read_by_the_code": [
+  "2022-01-13_135715_iperfserver_log.txt",
+  "2022-01-13_135723_radio_log.txt",
+  "iperf3_20220113-135727.json",
+  "2022-01-13_135723_vehicleOut.txt",
+  "2022-03-11_12_01_50_iperfserver_log.txt",
+  "2022-03-11_12_02_18_radio_log.txt",
+  "iperf3_20220311-120218.json",
+  "telemetry_20220311-120218.json"
+ ],
+ "direction": "uplink: the iperf3 client runs on the drone and the server at the base station; receiver-side goodput is used",
+ "transformations": [
+  "radio-link failure: from the radio log message until the next 'RRC Connected', with fractions of a second; an idle modem after a normal release is not a failure",
+  "one-second series: the most recent valid receiver-side sample, at most 30 s old, multiplied by the connected share of the second",
+  "failed tests are counted and never turned into zero throughput",
+  "windows of 150 s, consecutive, from the first second in which the drone is airborne and a valid test exists; a block without a valid test ends the flight"
+ ],
+ "code": "02_code/datasets/flypaw.py",
+ "processed": "04_data/processed/flypaw",
+ "files": [
+  {
+   "file": "2022-01-13_135715_iperfserver_log.txt",
+   "github_path": "results/Experiment1_30m_iperf3_SRSRAN/2022-01-13_13:57:15_iperfserver_log.txt",
+   "bytes": 153530,
+   "sha256": "5a0a88f2b3e313c6059cd0296a5894474bf10f2ce6224118e3cad76ec5ce0d82",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-01-13_135715_radio_enb_log.txt",
+   "github_path": "results/Experiment1_30m_iperf3_SRSRAN/2022-01-13_13:57:15_radio_enb_log.txt",
+   "bytes": 56673,
+   "sha256": "5c531e9acf236951809e4703073b8de31b76bb76f70f745284dbaf9df530539c",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-01-13_135715_radio_epc_log.txt",
+   "github_path": "results/Experiment1_30m_iperf3_SRSRAN/2022-01-13_13:57:15_radio_epc_log.txt",
+   "bytes": 25398,
+   "sha256": "70bca0ffba0d7cda8048a15c1b99da4551b0e4aa9d8cce5dbcf9c7e0867d1179",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-01-13_135723_radio_log.txt",
+   "github_path": "results/Experiment1_30m_iperf3_SRSRAN/2022-01-13_13:57:23_radio_log.txt",
+   "bytes": 141405,
+   "sha256": "f9f8c24f76e7fcc8c30cc9e9dede587727dee9f3cb0b4f7a2040f95f1b156627",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-01-13_135723_vehicleOut.txt",
+   "github_path": "results/Experiment1_30m_iperf3_SRSRAN/2022-01-13_13:57:23_vehicleOut.txt",
+   "bytes": 80064,
+   "sha256": "e5906fd9e9734f1ec75926342b6a6b9a0b27a81fa69d836f1e55c6f017b90426",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-01-13_135723_vehicle_log.txt",
+   "github_path": "results/Experiment1_30m_iperf3_SRSRAN/2022-01-13_13:57:23_vehicle_log.txt",
+   "bytes": 1021,
+   "sha256": "0a437a91f07b39851657fbbaf5606de4f9c8c17a588008ae64a1f5a1270f576c",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "iperf3_20220113-135727.json",
+   "github_path": "results/Experiment1_30m_iperf3_SRSRAN/iperf3_20220113-135727.json",
+   "bytes": 13539,
+   "sha256": "ca1f4a4e8ee2dc863b4a65fd325ae1151b49b755dabda005268b20a97d108ac2",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-03-11_11_42_48_radio_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_11_42_48_radio_log.txt",
+   "bytes": 1332,
+   "sha256": "3a0af8c8773a45353818ecc951fe3b4618a7fed30f0bc56c7276c1fc6004738b",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/2022-03-11_11_42_48_radio_log.txt",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "2022-03-11_11_54_23_iperfserver_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_11_54_23_iperfserver_log.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/2022-03-11_11_54_23_iperfserver_log.txt",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "2022-03-11_11_54_23_radio_enb_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_11_54_23_radio_enb_log.txt",
+   "bytes": 1427,
+   "sha256": "cd6922970d051b33847547c9366b630a0382b34808ebf37e39fa6530b3937471",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/2022-03-11_11_54_23_radio_enb_log.txt",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "2022-03-11_11_54_23_radio_epc_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_11_54_23_radio_epc_log.txt",
+   "bytes": 1304,
+   "sha256": "92625eaf2ca161d21d0b812b318d2a0df0a125f5bdf62e7cd730ae46444951a3",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/2022-03-11_11_54_23_radio_epc_log.txt",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "2022-03-11_11_59_21_iperfserver_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_11_59_21_iperfserver_log.txt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/2022-03-11_11_59_21_iperfserver_log.txt",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "2022-03-11_11_59_21_radio_enb_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_11_59_21_radio_enb_log.txt",
+   "bytes": 1427,
+   "sha256": "ea58455f725d81d7d80cc493bad51fad41702ee86c426313ac5a85d99f2ef15f",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/2022-03-11_11_59_21_radio_enb_log.txt",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "2022-03-11_11_59_21_radio_epc_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_11_59_21_radio_epc_log.txt",
+   "bytes": 1304,
+   "sha256": "bc447a69d14bf20610ed8ec1a82864dce4d81edd49fef1f86201c7ceffa65c38",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/2022-03-11_11_59_21_radio_epc_log.txt",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "2022-03-11_12_01_50_iperfserver_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_12_01_50_iperfserver_log.txt",
+   "bytes": 28459,
+   "sha256": "147f57cbdbc30a269f8917c6079cad61a5c1c8456dd14996301a4537cd2a2dfe",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-03-11_12_01_50_radio_enb_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_12_01_50_radio_enb_log.txt",
+   "bytes": 66305,
+   "sha256": "a27b811fbf226ddecdd8cbf06d4610ecee03153a2f123f6bc82b6b4ac9021535",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-03-11_12_01_50_radio_epc_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_12_01_50_radio_epc_log.txt",
+   "bytes": 10248,
+   "sha256": "dcef410b5e9ae0a34c9fb79992956cddcead763bd4e65b93140d6bbb75ad12d6",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "2022-03-11_12_02_18_radio_log.txt",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/2022-03-11_12_02_18_radio_log.txt",
+   "bytes": 66074,
+   "sha256": "ffe75b49866bbc0afbb451039ce16ef439354a58da0af9f7dd7e11c99b2126ee",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "flypawExperiment2.geojson",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/flypawExperiment2.geojson",
+   "bytes": 2930,
+   "sha256": "16246095dc94755f3708f31a6a4a7ab934488434825357a0014075c48a959be6",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/flypawExperiment2.geojson",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "flypawState_20220311-120218.json",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/flypawState_20220311-120218.json",
+   "bytes": 9182,
+   "sha256": "b28784e5b0e2dd696722775504d581dae0d91e5d6de24fe791f83fc87ed8d6bf",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "flypaw_live_experiment_dx_bw.pdf",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/flypaw_live_experiment_dx_bw.pdf",
+   "bytes": 9779,
+   "sha256": "09d0976c9bbe0c14ddbf16a10c1abdf97ec96aba6e43b1aec56e194e6902603e",
+   "in_dryad_v6": false,
+   "sha256_matches_dryad": false,
+   "present_and_verified": true,
+   "location": "04_data/raw/dryad_flypaw/github_only/Experiment2_flypaw_tcp_iperf/flypaw_live_experiment_dx_bw.pdf",
+   "note": "in the project repository only, not in the Dryad deposit; not read by the code"
+  },
+  {
+   "file": "iperf3_20220311-120218.json",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/iperf3_20220311-120218.json",
+   "bytes": 9140,
+   "sha256": "cdc2e423a4e8aa603be848e4247a99772d65dffa321772432c514335ccb68023",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  },
+  {
+   "file": "telemetry_20220311-120218.json",
+   "github_path": "results/Experiment2_flypaw_tcp_iperf/telemetry_20220311-120218.json",
+   "bytes": 9117,
+   "sha256": "9d6a11c65e513f9c3684486b454b721536ae2db4d5750dbf6637a248a1db3e85",
+   "in_dryad_v6": true,
+   "sha256_matches_dryad": true,
+   "present_and_verified": true
+  }
+ ],
+ "windows": "04_data/processed/flypaw/windows.json: one window of the January flight, two of the March flight. In March the tests were made only at waypoints, so the values between them are held.",
+ "changed_before_the_evaluation": "2026-12-23: the first import (04_data/processed/_superseded/flypaw_first_import) started the January window on the ground, kept a second January window without any valid test and counted normal releases of the modem as disconnections; corrected after a code review and before any evaluation run"
+}

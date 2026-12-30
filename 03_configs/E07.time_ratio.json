@@ -1,0 +1,568 @@
+{
+ "battery": "E07",
+ "ratio": {
+  "2022-01-13_w1-n30-measured": 1.7,
+  "2022-01-13_w1-n50-measured": 1.74,
+  "2022-01-13_w1-n70-measured": 1.98,
+  "2022-01-13_w1-n30-constant_mean": 1.68,
+  "2022-01-13_w1-n50-constant_mean": 1.6,
+  "2022-01-13_w1-n70-constant_mean": 1.62,
+  "2022-03-11_w1-n30-measured": 1.77,
+  "2022-03-11_w1-n50-measured": 1.66,
+  "2022-03-11_w1-n70-measured": 1.6,
+  "2022-03-11_w1-n30-constant_mean": 1.78,
+  "2022-03-11_w1-n50-constant_mean": 1.7,
+  "2022-03-11_w1-n70-constant_mean": 1.66,
+  "2022-03-11_w2-n30-measured": 1.66,
+  "2022-03-11_w2-n50-measured": 1.58,
+  "2022-03-11_w2-n70-measured": 1.59,
+  "2022-03-11_w2-n30-constant_mean": 1.65,
+  "2022-03-11_w2-n50-constant_mean": 1.62,
+  "2022-03-11_w2-n70-constant_mean": 1.61
+ },
+ "ratio_scan": {
+  "2022-01-13_w1-n30-measured": 12.23,
+  "2022-01-13_w1-n50-measured": 10.72,
+  "2022-01-13_w1-n70-measured": 9.82,
+  "2022-01-13_w1-n30-constant_mean": 14.66,
+  "2022-01-13_w1-n50-constant_mean": 11.55,
+  "2022-01-13_w1-n70-constant_mean": 10.36,
+  "2022-03-11_w1-n30-measured": 14.42,
+  "2022-03-11_w1-n50-measured": 13.85,
+  "2022-03-11_w1-n70-measured": 12.6,
+  "2022-03-11_w1-n30-constant_mean": 13.7,
+  "2022-03-11_w1-n50-constant_mean": 12.29,
+  "2022-03-11_w1-n70-constant_mean": 12.14,
+  "2022-03-11_w2-n30-measured": 16.35,
+  "2022-03-11_w2-n50-measured": 14.51,
+  "2022-03-11_w2-n70-measured": 9.59,
+  "2022-03-11_w2-n30-constant_mean": 13.96,
+  "2022-03-11_w2-n50-constant_mean": 11.47,
+  "2022-03-11_w2-n70-constant_mean": 10.29
+ },
+ "measured": {
+  "2022-01-13_w1-n30-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 149.36666666666667,
+    "sa_ns_per_proposal": 119.07666662914886,
+    "qfa_ns_per_proposal": 183.81666547308365,
+    "qfa_scan_ns_per_proposal": 1594.96110993334,
+    "ratio": 1.5436833317274525,
+    "ratio_scan": 13.39440509281865
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 125.03333333333333,
+    "sa_ns_per_proposal": 111.55888981496294,
+    "qfa_ns_per_proposal": 190.0988889651166,
+    "qfa_scan_ns_per_proposal": 1363.9833325416678,
+    "ratio": 1.7040227747015408,
+    "ratio_scan": 12.22657678652089
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 119.46666666666667,
+    "sa_ns_per_proposal": 104.19000043637223,
+    "qfa_ns_per_proposal": 179.61444488416114,
+    "qfa_scan_ns_per_proposal": 1131.7222249797649,
+    "ratio": 1.7239125072645514,
+    "ratio_scan": 10.862100203856858
+   }
+  ],
+  "2022-01-13_w1-n50-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 133.4,
+    "sa_ns_per_proposal": 122.59799987077713,
+    "qfa_ns_per_proposal": 217.10533338288465,
+    "qfa_scan_ns_per_proposal": 1413.8433306167524,
+    "ratio": 1.770871740254505,
+    "ratio_scan": 11.532352339410071
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 145.46,
+    "sa_ns_per_proposal": 126.94199957574408,
+    "qfa_ns_per_proposal": 217.5393335831662,
+    "qfa_scan_ns_per_proposal": 1360.7766673279305,
+    "ratio": 1.713690774607377,
+    "ratio_scan": 10.71967254238798
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 126.34,
+    "sa_ns_per_proposal": 116.80733334893982,
+    "qfa_ns_per_proposal": 203.56200014551482,
+    "qfa_scan_ns_per_proposal": 1224.676667091747,
+    "ratio": 1.7427159263829082,
+    "ratio_scan": 10.4845871571544
+   }
+  ],
+  "2022-01-13_w1-n70-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 118.6,
+    "sa_ns_per_proposal": 132.14047621226027,
+    "qfa_ns_per_proposal": 299.27952370295924,
+    "qfa_scan_ns_per_proposal": 1153.4119035959952,
+    "ratio": 2.2648588251053345,
+    "ratio_scan": 8.728679785770133
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 154.24285714285713,
+    "sa_ns_per_proposal": 141.32571439923984,
+    "qfa_ns_per_proposal": 280.51714290909115,
+    "qfa_scan_ns_per_proposal": 1450.1857166622012,
+    "ratio": 1.9848981064878308,
+    "ratio_scan": 10.261301156882752
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 159.84285714285716,
+    "sa_ns_per_proposal": 346.20809490748104,
+    "qfa_ns_per_proposal": 500.4428571001405,
+    "qfa_scan_ns_per_proposal": 3400.0142865503826,
+    "ratio": 1.445497273060228,
+    "ratio_scan": 9.820724404087045
+   }
+  ],
+  "2022-01-13_w1-n30-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 242.33333333333334,
+    "sa_ns_per_proposal": 218.01555477496652,
+    "qfa_ns_per_proposal": 379.7100003187855,
+    "qfa_scan_ns_per_proposal": 4114.622217861728,
+    "ratio": 1.7416647207155398,
+    "ratio_scan": 18.873067208937456
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 219.46666666666667,
+    "sa_ns_per_proposal": 120.77777775832348,
+    "qfa_ns_per_proposal": 193.4377774078813,
+    "qfa_scan_ns_per_proposal": 1770.5222190771665,
+    "ratio": 1.6016007331659188,
+    "ratio_scan": 14.659337602816176
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 210.76666666666668,
+    "sa_ns_per_proposal": 110.96444472463594,
+    "qfa_ns_per_proposal": 185.9799997570614,
+    "qfa_scan_ns_per_proposal": 1555.8277825928396,
+    "ratio": 1.676032356297375,
+    "ratio_scan": 14.020957672105759
+   }
+  ],
+  "2022-01-13_w1-n50-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 224.42,
+    "sa_ns_per_proposal": 133.3159999921918,
+    "qfa_ns_per_proposal": 212.69266726449132,
+    "qfa_scan_ns_per_proposal": 1531.3933331829805,
+    "ratio": 1.59540240689001,
+    "ratio_scan": 11.48694330217433
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 241.46,
+    "sa_ns_per_proposal": 135.14333326990405,
+    "qfa_ns_per_proposal": 217.27199976642927,
+    "qfa_scan_ns_per_proposal": 1752.2899977241952,
+    "ratio": 1.6077152643001664,
+    "ratio_scan": 12.966159375576273
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 221.96,
+    "sa_ns_per_proposal": 132.1539996812741,
+    "qfa_ns_per_proposal": 210.83399963875613,
+    "qfa_scan_ns_per_proposal": 1525.9733307175338,
+    "ratio": 1.5953660134936558,
+    "ratio_scan": 11.54693262707024
+   }
+  ],
+  "2022-01-13_w1-n70-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 208.28571428571428,
+    "sa_ns_per_proposal": 149.48047631021058,
+    "qfa_ns_per_proposal": 258.2261904275843,
+    "qfa_scan_ns_per_proposal": 1275.2404769084283,
+    "ratio": 1.727491086472713,
+    "ratio_scan": 8.53115074547913
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 250.28571428571428,
+    "sa_ns_per_proposal": 156.55761928341929,
+    "qfa_ns_per_proposal": 253.86142854889235,
+    "qfa_scan_ns_per_proposal": 1621.2523831719798,
+    "ratio": 1.621520751981557,
+    "ratio_scan": 10.355627471806374
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 257.34285714285716,
+    "sa_ns_per_proposal": 151.66904777288437,
+    "qfa_ns_per_proposal": 242.3828567511269,
+    "qfa_scan_ns_per_proposal": 1646.8261906300627,
+    "ratio": 1.5981036362414645,
+    "ratio_scan": 10.858024196842653
+   }
+  ],
+  "2022-03-11_w1-n30-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 247.06666666666666,
+    "sa_ns_per_proposal": 98.67333315519824,
+    "qfa_ns_per_proposal": 174.22222170150943,
+    "qfa_scan_ns_per_proposal": 1508.7055508047342,
+    "ratio": 1.7656464632393052,
+    "ratio_scan": 15.289901562682276
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.03333333333333,
+    "sa_ns_per_proposal": 99.95777832551136,
+    "qfa_ns_per_proposal": 174.55111050771342,
+    "qfa_scan_ns_per_proposal": 1440.9666699874733,
+    "ratio": 1.7462484003925112,
+    "ratio_scan": 14.415753272296449
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 215.63333333333333,
+    "sa_ns_per_proposal": 97.82666650911172,
+    "qfa_ns_per_proposal": 172.72444545394845,
+    "qfa_scan_ns_per_proposal": 1275.783333565212,
+    "ratio": 1.7656172045672294,
+    "ratio_scan": 13.041263482553436
+   }
+  ],
+  "2022-03-11_w1-n50-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 229.72,
+    "sa_ns_per_proposal": 110.962000520279,
+    "qfa_ns_per_proposal": 184.1913334404429,
+    "qfa_scan_ns_per_proposal": 1351.7699980487425,
+    "ratio": 1.6599496456156695,
+    "ratio_scan": 12.182278543200004
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 246.88,
+    "sa_ns_per_proposal": 110.14133381346862,
+    "qfa_ns_per_proposal": 183.89399939527115,
+    "qfa_scan_ns_per_proposal": 1525.396667420864,
+    "ratio": 1.6696184168852302,
+    "ratio_scan": 13.849447928460906
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 227.12,
+    "sa_ns_per_proposal": 227.48199990019202,
+    "qfa_ns_per_proposal": 341.64799998203915,
+    "qfa_scan_ns_per_proposal": 3167.2933332932494,
+    "ratio": 1.5018682802680545,
+    "ratio_scan": 13.923270125473236
+   }
+  ],
+  "2022-03-11_w1-n70-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 213.4857142857143,
+    "sa_ns_per_proposal": 131.98333326727152,
+    "qfa_ns_per_proposal": 209.86142834382397,
+    "qfa_scan_ns_per_proposal": 1248.797617985734,
+    "ratio": 1.5900600715913593,
+    "ratio_scan": 9.46178268931024
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 255.78571428571428,
+    "sa_ns_per_proposal": 121.44000003380435,
+    "qfa_ns_per_proposal": 194.830000067928,
+    "qfa_scan_ns_per_proposal": 1529.7523793941807,
+    "ratio": 1.604331357161517,
+    "ratio_scan": 12.596775189133357
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 262.6857142857143,
+    "sa_ns_per_proposal": 119.32523810260352,
+    "qfa_ns_per_proposal": 191.66571409663274,
+    "qfa_scan_ns_per_proposal": 1550.9095225882318,
+    "ratio": 1.606246232099082,
+    "ratio_scan": 12.997330214875916
+   }
+  ],
+  "2022-03-11_w1-n30-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 249.93333333333334,
+    "sa_ns_per_proposal": 91.31222161360913,
+    "qfa_ns_per_proposal": 162.5444442551169,
+    "qfa_scan_ns_per_proposal": 1320.14444615278,
+    "ratio": 1.7800951656058641,
+    "ratio_scan": 14.457478120935633
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 228.4,
+    "sa_ns_per_proposal": 96.56444502373536,
+    "qfa_ns_per_proposal": 168.78111184471183,
+    "qfa_scan_ns_per_proposal": 1322.5277717639174,
+    "ratio": 1.7478598028832013,
+    "ratio_scan": 13.6958046146161
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 218.63333333333333,
+    "sa_ns_per_proposal": 91.85222184492483,
+    "qfa_ns_per_proposal": 165.1455557698177,
+    "qfa_scan_ns_per_proposal": 1184.888889030036,
+    "ratio": 1.7979484050874117,
+    "ratio_scan": 12.899948038605944
+   }
+  ],
+  "2022-03-11_w1-n50-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 232.78,
+    "sa_ns_per_proposal": 109.18399939934413,
+    "qfa_ns_per_proposal": 180.45600038021803,
+    "qfa_scan_ns_per_proposal": 1261.783333029598,
+    "ratio": 1.652769649151559,
+    "ratio_scan": 11.556485748562693
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 250.26,
+    "sa_ns_per_proposal": 103.71266631409526,
+    "qfa_ns_per_proposal": 176.36333359405398,
+    "qfa_scan_ns_per_proposal": 1393.4300009471674,
+    "ratio": 1.7004994651273853,
+    "ratio_scan": 13.435485273584089
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 230.16,
+    "sa_ns_per_proposal": 102.41599986329675,
+    "qfa_ns_per_proposal": 175.24000024423003,
+    "qfa_scan_ns_per_proposal": 1259.1999994280438,
+    "ratio": 1.7110607764229964,
+    "ratio_scan": 12.294953924277495
+   }
+  ],
+  "2022-03-11_w1-n70-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 216.45714285714286,
+    "sa_ns_per_proposal": 114.55904736760117,
+    "qfa_ns_per_proposal": 191.5314284685467,
+    "qfa_scan_ns_per_proposal": 1195.330951651115,
+    "ratio": 1.671901371996869,
+    "ratio_scan": 10.434190743708736
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 259.0857142857143,
+    "sa_ns_per_proposal": 115.33761918101283,
+    "qfa_ns_per_proposal": 188.92571429855056,
+    "qfa_scan_ns_per_proposal": 1400.1857156732253,
+    "ratio": 1.6380233582075883,
+    "ratio_scan": 12.139887450561554
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 265.85714285714283,
+    "sa_ns_per_proposal": 113.91238076612353,
+    "qfa_ns_per_proposal": 188.98761897747005,
+    "qfa_scan_ns_per_proposal": 1411.2476187403358,
+    "ratio": 1.6590612689018014,
+    "ratio_scan": 12.388887048527279
+   }
+  ],
+  "2022-03-11_w2-n30-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 247.56666666666666,
+    "sa_ns_per_proposal": 112.94666651843323,
+    "qfa_ns_per_proposal": 189.52777867929802,
+    "qfa_scan_ns_per_proposal": 2056.2388882454898,
+    "ratio": 1.6780289717392105,
+    "ratio_scan": 18.20539686233153
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.4,
+    "sa_ns_per_proposal": 118.78666700795293,
+    "qfa_ns_per_proposal": 193.4977778647509,
+    "qfa_scan_ns_per_proposal": 1941.688889120188,
+    "ratio": 1.6289519921608369,
+    "ratio_scan": 16.34601709121268
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 216.3,
+    "sa_ns_per_proposal": 111.70222165269985,
+    "qfa_ns_per_proposal": 185.91555611540875,
+    "qfa_scan_ns_per_proposal": 1685.3444459330703,
+    "ratio": 1.6643854828013187,
+    "ratio_scan": 15.087832820130266
+   }
+  ],
+  "2022-03-11_w2-n50-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 229.96,
+    "sa_ns_per_proposal": 128.6046664851407,
+    "qfa_ns_per_proposal": 205.92999955018362,
+    "qfa_scan_ns_per_proposal": 1865.4333349938195,
+    "ratio": 1.6012638201894271,
+    "ratio_scan": 14.505176102683302
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 247.2,
+    "sa_ns_per_proposal": 136.42799962932864,
+    "qfa_ns_per_proposal": 215.5026669303576,
+    "qfa_scan_ns_per_proposal": 2061.396666492025,
+    "ratio": 1.579607320461143,
+    "ratio_scan": 15.109777113882682
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 227.48,
+    "sa_ns_per_proposal": 128.330000055333,
+    "qfa_ns_per_proposal": 202.26333367948732,
+    "qfa_scan_ns_per_proposal": 1651.573336372773,
+    "ratio": 1.576118862247923,
+    "ratio_scan": 12.869736894417922
+   }
+  ],
+  "2022-03-11_w2-n70-measured": [
+   {
+    "seed": 700000,
+    "options_per_task": 213.74285714285713,
+    "sa_ns_per_proposal": 152.76809544524266,
+    "qfa_ns_per_proposal": 256.9133332664413,
+    "qfa_scan_ns_per_proposal": 1464.5595247635529,
+    "ratio": 1.6817211245428394,
+    "ratio_scan": 9.586815365440629
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 256.1142857142857,
+    "sa_ns_per_proposal": 159.04999981146483,
+    "qfa_ns_per_proposal": 253.02285683296975,
+    "qfa_scan_ns_per_proposal": 1644.183332765741,
+    "ratio": 1.5908384604394765,
+    "ratio_scan": 10.337524896037271
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 263.0,
+    "sa_ns_per_proposal": 211.3704763663312,
+    "qfa_ns_per_proposal": 237.96428549325182,
+    "qfa_scan_ns_per_proposal": 1873.9547619285684,
+    "ratio": 1.1258161006404237,
+    "ratio_scan": 8.865735622797068
+   }
+  ],
+  "2022-03-11_w2-n30-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 245.0,
+    "sa_ns_per_proposal": 109.11111150764756,
+    "qfa_ns_per_proposal": 180.0033328537312,
+    "qfa_scan_ns_per_proposal": 1642.8166677037048,
+    "ratio": 1.6497250405254538,
+    "ratio_scan": 15.056364516904038
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 222.6,
+    "sa_ns_per_proposal": 115.49444429369436,
+    "qfa_ns_per_proposal": 186.69888894591065,
+    "qfa_scan_ns_per_proposal": 1611.9666720947457,
+    "ratio": 1.6165183536547294,
+    "ratio_scan": 13.957092758467466
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 213.5,
+    "sa_ns_per_proposal": 107.97111058814659,
+    "qfa_ns_per_proposal": 179.73888898268342,
+    "qfa_scan_ns_per_proposal": 1437.1222221396035,
+    "ratio": 1.6646942687131694,
+    "ratio_scan": 13.31024766079766
+   }
+  ],
+  "2022-03-11_w2-n50-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 227.34,
+    "sa_ns_per_proposal": 128.950000119706,
+    "qfa_ns_per_proposal": 209.02599984159073,
+    "qfa_scan_ns_per_proposal": 1445.6233358941972,
+    "ratio": 1.6209848751263987,
+    "ratio_scan": 11.210727681676664
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 244.38,
+    "sa_ns_per_proposal": 128.82199992115298,
+    "qfa_ns_per_proposal": 206.5006666816771,
+    "qfa_scan_ns_per_proposal": 1654.8066632822156,
+    "ratio": 1.6029922436235136,
+    "ratio_scan": 12.845683689859335
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 224.8,
+    "sa_ns_per_proposal": 126.31400022655725,
+    "qfa_ns_per_proposal": 204.54266651843986,
+    "qfa_scan_ns_per_proposal": 1448.2766661482553,
+    "ratio": 1.6193190473864447,
+    "ratio_scan": 11.465686016994322
+   }
+  ],
+  "2022-03-11_w2-n70-constant_mean": [
+   {
+    "seed": 700000,
+    "options_per_task": 211.0857142857143,
+    "sa_ns_per_proposal": 142.65571454805988,
+    "qfa_ns_per_proposal": 237.79000011494472,
+    "qfa_scan_ns_per_proposal": 1247.3999993831274,
+    "ratio": 1.6668802989650628,
+    "ratio_scan": 8.744129201798541
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 253.25714285714287,
+    "sa_ns_per_proposal": 150.46761892292471,
+    "qfa_ns_per_proposal": 236.44380992101063,
+    "qfa_scan_ns_per_proposal": 1548.6738106812395,
+    "ratio": 1.5713933111557126,
+    "ratio_scan": 10.29240591276007
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 260.2857142857143,
+    "sa_ns_per_proposal": 142.07285740191028,
+    "qfa_ns_per_proposal": 228.48333354063686,
+    "qfa_scan_ns_per_proposal": 1590.0571431432452,
+    "ratio": 1.608212418043228,
+    "ratio_scan": 11.191843200880575
+   }
+  ]
+ },
+ "how": "Same settings as the evaluation, incremental scoring, no counters, one process, runs of\n    the methods interleaved, nothing else active.  ``ratio`` is for the draw by rejection that\n    the batteries use; ``ratio_scan`` is for the published listing of all fitting options."
+}

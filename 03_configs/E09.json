@@ -1,0 +1,345 @@
+{
+ "id": "E09",
+ "frozen_on": "2026-12-23",
+ "question": "Does the comparison hold under arrival patterns and demands taken from a production cluster?",
+ "from_trace": [
+  "submission times",
+  "CPU request",
+  "priority",
+  "scheduling class"
+ ],
+ "modelled": [
+  "input sizes",
+  "conversion of a CPU request into cycles",
+  "deadline factors",
+  "time compression",
+  "UAV of each task",
+  "trajectories, link and processors"
+ ],
+ "system": {
+  "dt_s": 0.5,
+  "slots": 140,
+  "uav_ghz": 1.0,
+  "kappa": 1e-27,
+  "edges": [
+   {
+    "ghz": 5.0,
+    "units": 1,
+    "cores": 4
+   },
+   {
+    "ghz": 5.0,
+    "units": 1,
+    "cores": 4
+   }
+  ],
+  "cloud_ghz": 20.0,
+  "backhaul_mbps": 20.0,
+  "backhaul_delay_s": 0.2,
+  "tx_power_w": 0.2,
+  "uplink_units": 4,
+  "unit_fraction": 0.25,
+  "weights": {
+   "latency": 1,
+   "wait": 1,
+   "energy": 1,
+   "server_energy": 0,
+   "comm": 1,
+   "late": 1
+  },
+  "refs": {
+   "latency_s": 1.7,
+   "energy_j": 2.5,
+   "server_j": 3.90625,
+   "comm_s": 0.3,
+   "late_s": 0.5
+  }
+ },
+ "refs_rule": "as E04",
+ "radio": {
+  "bandwidth_hz": 10000000.0,
+  "tx_power_w": 0.2,
+  "carrier_hz": 3500000000.0,
+  "noise_figure_db": 7.0,
+  "efficiency": 0.5
+ },
+ "access_points_m": [
+  [
+   750.0,
+   750.0,
+   10.0
+  ]
+ ],
+ "trajectory": {
+  "area_m": 1500.0,
+  "altitude_m": 100.0,
+  "speed_mps": [
+   5.0,
+   15.0
+  ],
+  "hover_s": [
+   2.0,
+   6.0
+  ]
+ },
+ "nominal": {
+  "upload_bps": 8500000.0,
+  "edge_hz": 5000000000.0
+ },
+ "mapping": {
+  "time_compression": 60,
+  "time_note": "one trace minute becomes one second; 60 s of arrivals plus a 10-s tail",
+  "critical_priority": 9,
+  "free_priority_max": 1,
+  "priority_bands": "production 9-11, middle 2-8, gratis 0-1 (Reiss et al., SoCC 2012)",
+  "weights": "production U(8,11), middle 2, gratis 1",
+  "slack_by_scheduling_class": {
+   "0": 4.0,
+   "1": 3.0,
+   "2": 2.5,
+   "3": 2.0
+  },
+  "critical_share": 0.2,
+  "critical_share_note": "production tasks are 0.1-1.3% of the arrivals of these windows; stratified thinning raises them to 20%. The proportional control keeps the natural share.",
+  "mean_gcycles": 2.5,
+  "size_mb": [
+   0.5,
+   2.0
+  ],
+  "uavs": 4,
+  "cycles_rule": "cycles = mean_gcycles x request / expected request of a sampled task in the condition, so every condition has the same expected work; differences between tasks of a window are those of the trace",
+  "class_note": "classes are relative to the 16 complete hours: stable = the two least variable, burst = the two with the highest peak-to-mean ratio, fluctuating = the two closest to the median variability; even the stable ones are far from a constant rate"
+ },
+ "conditions": [
+  {
+   "name": "w5-n40-stratified",
+   "window": 5,
+   "class": "stable",
+   "tasks": 40,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w5-n80-stratified",
+   "window": 5,
+   "class": "stable",
+   "tasks": 80,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w6-n40-stratified",
+   "window": 6,
+   "class": "stable",
+   "tasks": 40,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w6-n80-stratified",
+   "window": 6,
+   "class": "stable",
+   "tasks": 80,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w0-n40-stratified",
+   "window": 0,
+   "class": "fluctuating",
+   "tasks": 40,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w0-n80-stratified",
+   "window": 0,
+   "class": "fluctuating",
+   "tasks": 80,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w12-n40-stratified",
+   "window": 12,
+   "class": "fluctuating",
+   "tasks": 40,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w12-n80-stratified",
+   "window": 12,
+   "class": "fluctuating",
+   "tasks": 80,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w8-n40-stratified",
+   "window": 8,
+   "class": "burst",
+   "tasks": 40,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w8-n80-stratified",
+   "window": 8,
+   "class": "burst",
+   "tasks": 80,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w10-n40-stratified",
+   "window": 10,
+   "class": "burst",
+   "tasks": 40,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w10-n80-stratified",
+   "window": 10,
+   "class": "burst",
+   "tasks": 80,
+   "thinning": "stratified"
+  },
+  {
+   "name": "w5-n80-proportional",
+   "window": 5,
+   "class": "stable",
+   "tasks": 80,
+   "thinning": "proportional"
+  },
+  {
+   "name": "w6-n80-proportional",
+   "window": 6,
+   "class": "stable",
+   "tasks": 80,
+   "thinning": "proportional"
+  },
+  {
+   "name": "w0-n80-proportional",
+   "window": 0,
+   "class": "fluctuating",
+   "tasks": 80,
+   "thinning": "proportional"
+  },
+  {
+   "name": "w12-n80-proportional",
+   "window": 12,
+   "class": "fluctuating",
+   "tasks": 80,
+   "thinning": "proportional"
+  },
+  {
+   "name": "w8-n80-proportional",
+   "window": 8,
+   "class": "burst",
+   "tasks": 80,
+   "thinning": "proportional"
+  },
+  {
+   "name": "w10-n80-proportional",
+   "window": 10,
+   "class": "burst",
+   "tasks": 80,
+   "thinning": "proportional"
+  }
+ ],
+ "seeds": 50,
+ "seed_base": 90000,
+ "solver": {
+  "proposals_per_task": 1000,
+  "restarts": 3,
+  "milp_time_limit_s": 300,
+  "pressure_windows": [
+   1,
+   8,
+   16
+  ],
+  "equal_time_arm": "SA_time = SA with (time per proposal of QFA / time per proposal of SA) x the proposals; the ratio is measured per condition on 3 calibration instances with nothing else running and stored in <battery>.time_ratio.json, for the draw by rejection that the batteries use and, for information, for the listing of all fitting options"
+ },
+ "calibration": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature; if none qualifies, the grid is extended before any evaluation"
+ },
+ "information": "releases, sizes, trajectories and link rates of the whole horizon are known to every method",
+ "replication": "6 one-hour windows of one cluster. Seeds redraw the thinning and the modelled attributes of the same window; they are not independent traces.",
+ "statistics": {
+  "family": [],
+  "unit_and_gaps": "Paired unit: the seed (50 per condition). Gaps use certified optima only; the number of uncertified instances is reported. Service levels and components are averaged over feasible schedules.",
+  "tested": "QFA against SA on cost with the same number of proposals, and QFA against SA with the same run time (SA_time): mean difference, 95% bootstrap interval, paired Wilcoxon, rank-biserial effect.",
+  "not_tested": "QFA, SA and the certified optimum cannot be worse than the best greedy schedule, which is the start of both annealers: these pairs are described by the mean difference and the share of improved instances, without a p-value.",
+  "holm": "Holm over the 18 conditions of the battery. The two comparisons (same proposals, same time) are separate families.",
+  "declared_on": "2026-12-23, before the evaluation run of this battery"
+ },
+ "changes_before_evaluation": [
+  {
+   "date": "2026-12-23",
+   "change": "solver.milp_time_limit_s 60 -> 300",
+   "reason": "code review timed evaluation-size instances at up to 16 s alone; parallel workers could push a few of them over 60 s. Set before any evaluation row existed; the calibration does not use this solver."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "communication term = time reserved on the radio channel; the backhaul counts in latency and is reported separately",
+   "reason": "backhaul seconds had been added to radio-channel seconds and priced twice (also in latency). Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "one random stream per UAV trajectory",
+   "reason": "hovering and moving conditions did not start at the same places. Found by an independent code review on instances and optima only; no evaluation run existed. Calibration repeated."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "CPU requests are scaled per condition instead of with one constant for all windows",
+   "reason": "burst windows carried about 28% more work than fluctuating ones (64% in the proportional control), so classes differed in load as well as in arrival pattern. Found by an independent review of the data import; no evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "penalty grid extended from 16 to 128; the fallback for a grid without a qualifying scale was removed from the code",
+   "reason": "same grid as E07, whose earlier calibration did not qualify at 16."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "start temperature chosen on calibration seeds (one value for both annealers) before the penalty scale; it was fixed at the published 30",
+   "reason": "physical costs are about 100 times larger than the normalized ones, and at 30 the annealers often returned the greedy schedule unchanged. Found by an independent code review on calibration seeds; no evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "SA with the run time of QFA added as a second comparison",
+   "reason": "in the published implementation a QFA proposal takes about 8 to 24 times as long as an SA proposal in these instances, so equal proposals are not equal effort (the later change of the draw removes most of this difference)."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "incremental scoring of the candidates",
+   "reason": "same final schedules at a fraction of the time; the published full rescoring is kept where results of the first submission are reproduced."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "QFA draws its proposal by rejection (uniform draws among the other options until one fits, at most 64, then the published listing); SA_time is measured with this draw and the time ratio of the listing is recorded next to it",
+   "reason": "an independent code review showed that the listing of all fitting options, and not the proposal rule, made a QFA proposal 6 to 50 times as slow as an SA proposal in these instances. Both draws have the same law (tests/test_engine.py), so calibration rows obtained with the listing remain valid. No evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "the MILP leaves out options that no schedule at least as cheap as the best greedy one can use",
+   "reason": "exact reduction: every other task costs at least its cheapest option. Tested against the complete model and against enumeration (batteries/e00_physical.py)."
+  }
+ ],
+ "slot_note": "slot of 0.5 s kept: the horizon is 70 s, and 0.25 s would double a model that is already the largest of the physical batteries. Rounding to whole slots adds about 18-24% to the latency of the best greedy schedules on calibration seeds; the share in the optimal schedules is reported with the results. Every method and the exact model use the same rounded durations.",
+ "critical_work_note": "the scaling equalises the expected work of a condition, not its split: critical tasks carry a larger share of the work in windows 0, 6 and 12 than in windows 5, 8 and 10. The share is reported per condition and no conclusion is drawn from differences between classes.",
+ "pool_note": "production tasks without a CPU request are left out (30 of 68, 30 of 65 and 30 of 56 in windows 0, 6 and 12; 31 of 318, 31 of 179 and 29 of 204 in windows 5, 8 and 10); in the first three windows the pools of critical tasks are 38, 35 and 26, so the draws overlap and the intervals are conditional on these pools"
+}

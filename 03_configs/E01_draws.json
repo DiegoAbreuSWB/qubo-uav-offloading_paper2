@@ -1,0 +1,12 @@
+{
+ "id": "E01_draws",
+ "frozen_on": "2026-12-23",
+ "added_because": "The code review of 2026-12-23 showed that in the main and overload scenarios of E01 every seed describes the same task set (06_analysis/distinct_instances.csv): the seed changes the task order, the priorities of critical tasks and the chains. Those rows compare the proposal rules on one workload per scenario. The six non-adversarial published scenarios draw a new task set for every seed, as the three heterogeneous ones already in E01 do, and are added so that the comparison also rests on independent instances. Decided before any result of this set was seen.",
+ "design": "identical to E01.json in every respect: methods, budgets, starts, chains, restarts, temperatures and stopping rule",
+ "scenarios": ["nonadv_small", "nonadv_medium", "uniform_small", "uniform_medium", "mixed_small", "mixed_medium"],
+ "instances_per_scenario": 50,
+ "instance_seeds": "published seed_start + 0..49",
+ "first_index": 2000,
+ "chain_seed": "40_000_000 + 1_000*instance_index_global + chain, with instance_index_global = 2000 + 100*scenario + k",
+ "statistics": "as E01; Holm within the 6 scenarios of each (budget, start) family"
+}

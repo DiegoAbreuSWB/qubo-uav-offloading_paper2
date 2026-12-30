@@ -1,0 +1,810 @@
+{
+"values": {
+"synthetic/80000/MILP": [
+"995fb84e7daba30e",
+130.0,
+true
+],
+"synthetic/80000/Arrival": [
+"995fb84e7daba30e",
+536.0,
+true
+],
+"synthetic/80000/Cost": [
+"995fb84e7daba30e",
+269.5,
+true
+],
+"synthetic/80000/EDF": [
+"995fb84e7daba30e",
+259.0,
+true
+],
+"synthetic/80000/Priority": [
+"995fb84e7daba30e",
+143.5,
+true
+],
+"synthetic/80000/Local": [
+"995fb84e7daba30e",
+143.5,
+true
+],
+"synthetic/80000/SA": [
+"995fb84e7daba30e",
+130.0,
+true
+],
+"synthetic/80000/QFA": [
+"995fb84e7daba30e",
+141.0,
+true
+],
+"synthetic/80001/MILP": [
+"baad8cb05fb589df",
+130.0,
+true
+],
+"synthetic/80001/Arrival": [
+"baad8cb05fb589df",
+536.0,
+true
+],
+"synthetic/80001/Cost": [
+"baad8cb05fb589df",
+269.5,
+true
+],
+"synthetic/80001/EDF": [
+"baad8cb05fb589df",
+259.0,
+true
+],
+"synthetic/80001/Priority": [
+"baad8cb05fb589df",
+141.0,
+true
+],
+"synthetic/80001/Local": [
+"baad8cb05fb589df",
+141.0,
+true
+],
+"synthetic/80001/SA": [
+"baad8cb05fb589df",
+132.5,
+true
+],
+"synthetic/80001/QFA": [
+"baad8cb05fb589df",
+141.0,
+true
+],
+"synthetic/80002/MILP": [
+"c42959f562797cf1",
+130.0,
+true
+],
+"synthetic/80002/Arrival": [
+"c42959f562797cf1",
+536.0,
+true
+],
+"synthetic/80002/Cost": [
+"c42959f562797cf1",
+269.5,
+true
+],
+"synthetic/80002/EDF": [
+"c42959f562797cf1",
+259.0,
+true
+],
+"synthetic/80002/Priority": [
+"c42959f562797cf1",
+143.5,
+true
+],
+"synthetic/80002/Local": [
+"c42959f562797cf1",
+143.5,
+true
+],
+"synthetic/80002/SA": [
+"c42959f562797cf1",
+132.5,
+true
+],
+"synthetic/80002/QFA": [
+"c42959f562797cf1",
+130.0,
+true
+],
+"synthetic/80003/MILP": [
+"87dbde7c1b4a03f7",
+130.0,
+true
+],
+"synthetic/80003/Arrival": [
+"87dbde7c1b4a03f7",
+536.0,
+true
+],
+"synthetic/80003/Cost": [
+"87dbde7c1b4a03f7",
+269.5,
+true
+],
+"synthetic/80003/EDF": [
+"87dbde7c1b4a03f7",
+259.0,
+true
+],
+"synthetic/80003/Priority": [
+"87dbde7c1b4a03f7",
+143.5,
+true
+],
+"synthetic/80003/Local": [
+"87dbde7c1b4a03f7",
+143.5,
+true
+],
+"synthetic/80003/SA": [
+"87dbde7c1b4a03f7",
+141.0,
+true
+],
+"synthetic/80003/QFA": [
+"87dbde7c1b4a03f7",
+130.0,
+true
+],
+"synthetic/80004/MILP": [
+"9014142718a42e61",
+130.0,
+true
+],
+"synthetic/80004/Arrival": [
+"9014142718a42e61",
+407.0,
+true
+],
+"synthetic/80004/Cost": [
+"9014142718a42e61",
+267.0,
+true
+],
+"synthetic/80004/EDF": [
+"9014142718a42e61",
+259.0,
+true
+],
+"synthetic/80004/Priority": [
+"9014142718a42e61",
+141.0,
+true
+],
+"synthetic/80004/Local": [
+"9014142718a42e61",
+141.0,
+true
+],
+"synthetic/80004/SA": [
+"9014142718a42e61",
+130.0,
+true
+],
+"synthetic/80004/QFA": [
+"9014142718a42e61",
+141.0,
+true
+],
+"physical model/40000/MILP": [
+"3adef89a330fd830",
+6117.056149184525,
+true
+],
+"physical model/40000/Arrival": [
+"3adef89a330fd830",
+12510.66331183724,
+true
+],
+"physical model/40000/Cost": [
+"3adef89a330fd830",
+10180.985102959197,
+true
+],
+"physical model/40000/EDF": [
+"3adef89a330fd830",
+7155.261521453366,
+true
+],
+"physical model/40000/Priority": [
+"3adef89a330fd830",
+7252.161511380627,
+true
+],
+"physical model/40000/Local": [
+"3adef89a330fd830",
+7136.556234248933,
+true
+],
+"physical model/40000/SA": [
+"3adef89a330fd830",
+7155.261521453366,
+true
+],
+"physical model/40000/QFA": [
+"3adef89a330fd830",
+7155.261521453366,
+true
+],
+"physical model/40001/MILP": [
+"731243370051f26b",
+5383.484333422942,
+true
+],
+"physical model/40001/Arrival": [
+"731243370051f26b",
+5574.910961491813,
+true
+],
+"physical model/40001/Cost": [
+"731243370051f26b",
+5678.116396834768,
+true
+],
+"physical model/40001/EDF": [
+"731243370051f26b",
+5714.9408312201795,
+true
+],
+"physical model/40001/Priority": [
+"731243370051f26b",
+5594.601673620765,
+true
+],
+"physical model/40001/Local": [
+"731243370051f26b",
+5574.910961491813,
+true
+],
+"physical model/40001/SA": [
+"731243370051f26b",
+5574.910961491813,
+true
+],
+"physical model/40001/QFA": [
+"731243370051f26b",
+5574.910961491813,
+true
+],
+"physical model/40002/MILP": [
+"6e23f612bd185fd3",
+4635.476088025283,
+true
+],
+"physical model/40002/Arrival": [
+"6e23f612bd185fd3",
+4802.019646287624,
+true
+],
+"physical model/40002/Cost": [
+"6e23f612bd185fd3",
+5032.094271366403,
+true
+],
+"physical model/40002/EDF": [
+"6e23f612bd185fd3",
+5036.6748055543885,
+true
+],
+"physical model/40002/Priority": [
+"6e23f612bd185fd3",
+5550.410649312274,
+true
+],
+"physical model/40002/Local": [
+"6e23f612bd185fd3",
+4802.019646287624,
+true
+],
+"physical model/40002/SA": [
+"6e23f612bd185fd3",
+4802.019646287624,
+true
+],
+"physical model/40002/QFA": [
+"6e23f612bd185fd3",
+4802.019646287624,
+true
+],
+"physical model/40003/MILP": [
+"4b0d94cec233ace5",
+5235.5819067645025,
+true
+],
+"physical model/40003/Arrival": [
+"4b0d94cec233ace5",
+5656.421505751196,
+true
+],
+"physical model/40003/Cost": [
+"4b0d94cec233ace5",
+7090.345377501525,
+true
+],
+"physical model/40003/EDF": [
+"4b0d94cec233ace5",
+6357.170277426538,
+true
+],
+"physical model/40003/Priority": [
+"4b0d94cec233ace5",
+6065.9406688747085,
+true
+],
+"physical model/40003/Local": [
+"4b0d94cec233ace5",
+5656.421505751196,
+true
+],
+"physical model/40003/SA": [
+"4b0d94cec233ace5",
+5656.421505751196,
+true
+],
+"physical model/40003/QFA": [
+"4b0d94cec233ace5",
+5656.421505751196,
+true
+],
+"physical model/40004/MILP": [
+"2a48c7fc6b04fe15",
+6698.947480325654,
+true
+],
+"physical model/40004/Arrival": [
+"2a48c7fc6b04fe15",
+7299.0467266473315,
+true
+],
+"physical model/40004/Cost": [
+"2a48c7fc6b04fe15",
+12266.7084110323,
+true
+],
+"physical model/40004/EDF": [
+"2a48c7fc6b04fe15",
+12155.314042757273,
+true
+],
+"physical model/40004/Priority": [
+"2a48c7fc6b04fe15",
+12136.268834353175,
+true
+],
+"physical model/40004/Local": [
+"2a48c7fc6b04fe15",
+7299.0467266473315,
+true
+],
+"physical model/40004/SA": [
+"2a48c7fc6b04fe15",
+7299.0467266473315,
+true
+],
+"physical model/40004/QFA": [
+"2a48c7fc6b04fe15",
+7299.0467266473315,
+true
+],
+"measured link/70000/MILP": [
+"505eaaad689652ba",
+17485.931303530986,
+true
+],
+"measured link/70000/Arrival": [
+"505eaaad689652ba",
+19093.099084883936,
+true
+],
+"measured link/70000/Cost": [
+"505eaaad689652ba",
+32103.001053402266,
+true
+],
+"measured link/70000/EDF": [
+"505eaaad689652ba",
+22868.142742143726,
+true
+],
+"measured link/70000/Priority": [
+"505eaaad689652ba",
+24663.114757476873,
+true
+],
+"measured link/70000/Local": [
+"505eaaad689652ba",
+19093.099084883936,
+true
+],
+"measured link/70000/SA": [
+"505eaaad689652ba",
+19093.099084883936,
+true
+],
+"measured link/70000/QFA": [
+"505eaaad689652ba",
+19093.099084883936,
+true
+],
+"measured link/70001/MILP": [
+"7daec6a9ce9d729a",
+7333.070695025712,
+true
+],
+"measured link/70001/Arrival": [
+"7daec6a9ce9d729a",
+7333.070695025712,
+true
+],
+"measured link/70001/Cost": [
+"7daec6a9ce9d729a",
+7418.890371653534,
+true
+],
+"measured link/70001/EDF": [
+"7daec6a9ce9d729a",
+8943.817850027457,
+true
+],
+"measured link/70001/Priority": [
+"7daec6a9ce9d729a",
+7418.890371653534,
+true
+],
+"measured link/70001/Local": [
+"7daec6a9ce9d729a",
+7333.070695025712,
+true
+],
+"measured link/70001/SA": [
+"7daec6a9ce9d729a",
+7333.070695025712,
+true
+],
+"measured link/70001/QFA": [
+"7daec6a9ce9d729a",
+7333.070695025712,
+true
+],
+"measured link/70002/MILP": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70002/Arrival": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70002/Cost": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70002/EDF": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70002/Priority": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70002/Local": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70002/SA": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70002/QFA": [
+"c68bfd24662bb4da",
+6951.9946023229795,
+true
+],
+"measured link/70003/MILP": [
+"0fc402768738c3f1",
+7055.837805849932,
+true
+],
+"measured link/70003/Arrival": [
+"0fc402768738c3f1",
+12252.37481895481,
+true
+],
+"measured link/70003/Cost": [
+"0fc402768738c3f1",
+7223.463747151454,
+true
+],
+"measured link/70003/EDF": [
+"0fc402768738c3f1",
+8011.751314154708,
+true
+],
+"measured link/70003/Priority": [
+"0fc402768738c3f1",
+9042.597882362388,
+true
+],
+"measured link/70003/Local": [
+"0fc402768738c3f1",
+7223.463747151454,
+true
+],
+"measured link/70003/SA": [
+"0fc402768738c3f1",
+7223.463747151454,
+true
+],
+"measured link/70003/QFA": [
+"0fc402768738c3f1",
+7223.463747151454,
+true
+],
+"measured link/70004/MILP": [
+"050f3e37fd5c3261",
+7911.194589591509,
+true
+],
+"measured link/70004/Arrival": [
+"050f3e37fd5c3261",
+11204.365602491105,
+true
+],
+"measured link/70004/Cost": [
+"050f3e37fd5c3261",
+18434.48445232464,
+true
+],
+"measured link/70004/EDF": [
+"050f3e37fd5c3261",
+51354.30429989621,
+true
+],
+"measured link/70004/Priority": [
+"050f3e37fd5c3261",
+10557.602720730763,
+true
+],
+"measured link/70004/Local": [
+"050f3e37fd5c3261",
+10557.602720730763,
+true
+],
+"measured link/70004/SA": [
+"050f3e37fd5c3261",
+10557.602720730763,
+true
+],
+"measured link/70004/QFA": [
+"050f3e37fd5c3261",
+10557.602720730763,
+true
+],
+"cluster trace/90000/MILP": [
+"3f738b539509bae7",
+7329.372334250593,
+true
+],
+"cluster trace/90000/Arrival": [
+"3f738b539509bae7",
+7593.253211749081,
+true
+],
+"cluster trace/90000/Cost": [
+"3f738b539509bae7",
+7786.844298807582,
+true
+],
+"cluster trace/90000/EDF": [
+"3f738b539509bae7",
+8765.168143648549,
+true
+],
+"cluster trace/90000/Priority": [
+"3f738b539509bae7",
+7612.151887224152,
+true
+],
+"cluster trace/90000/Local": [
+"3f738b539509bae7",
+7593.253211749081,
+true
+],
+"cluster trace/90000/SA": [
+"3f738b539509bae7",
+7593.253211749081,
+true
+],
+"cluster trace/90000/QFA": [
+"3f738b539509bae7",
+7593.253211749081,
+true
+],
+"cluster trace/90001/MILP": [
+"93fc47156cbd9ba2",
+9259.327428176055,
+true
+],
+"cluster trace/90001/Arrival": [
+"93fc47156cbd9ba2",
+9933.042139779855,
+true
+],
+"cluster trace/90001/Cost": [
+"93fc47156cbd9ba2",
+9509.020596875245,
+true
+],
+"cluster trace/90001/EDF": [
+"93fc47156cbd9ba2",
+9937.028273013022,
+true
+],
+"cluster trace/90001/Priority": [
+"93fc47156cbd9ba2",
+9646.985013783782,
+true
+],
+"cluster trace/90001/Local": [
+"93fc47156cbd9ba2",
+9509.020596875245,
+true
+],
+"cluster trace/90001/SA": [
+"93fc47156cbd9ba2",
+9509.020596875245,
+true
+],
+"cluster trace/90001/QFA": [
+"93fc47156cbd9ba2",
+9509.020596875245,
+true
+],
+"cluster trace/90002/MILP": [
+"eddc6c3a18a21a91",
+8267.864352049726,
+true
+],
+"cluster trace/90002/Arrival": [
+"eddc6c3a18a21a91",
+8656.094710529258,
+true
+],
+"cluster trace/90002/Cost": [
+"eddc6c3a18a21a91",
+8377.38926234759,
+true
+],
+"cluster trace/90002/EDF": [
+"eddc6c3a18a21a91",
+8979.506983499823,
+true
+],
+"cluster trace/90002/Priority": [
+"eddc6c3a18a21a91",
+8391.45510751848,
+true
+],
+"cluster trace/90002/Local": [
+"eddc6c3a18a21a91",
+8377.38926234759,
+true
+],
+"cluster trace/90002/SA": [
+"eddc6c3a18a21a91",
+8377.38926234759,
+true
+],
+"cluster trace/90002/QFA": [
+"eddc6c3a18a21a91",
+8377.38926234759,
+true
+],
+"cluster trace/90003/MILP": [
+"1d091bdc018849a5",
+9368.010282245965,
+true
+],
+"cluster trace/90003/Arrival": [
+"1d091bdc018849a5",
+10014.789497628251,
+true
+],
+"cluster trace/90003/Cost": [
+"1d091bdc018849a5",
+9549.980387432019,
+true
+],
+"cluster trace/90003/EDF": [
+"1d091bdc018849a5",
+10890.844780831974,
+true
+],
+"cluster trace/90003/Priority": [
+"1d091bdc018849a5",
+9663.451851275127,
+true
+],
+"cluster trace/90003/Local": [
+"1d091bdc018849a5",
+9549.980387432019,
+true
+],
+"cluster trace/90003/SA": [
+"1d091bdc018849a5",
+9549.980387432019,
+true
+],
+"cluster trace/90003/QFA": [
+"1d091bdc018849a5",
+9549.980387432019,
+true
+],
+"cluster trace/90004/MILP": [
+"869d60e4c579e9cf",
+8915.608372982773,
+true
+],
+"cluster trace/90004/Arrival": [
+"869d60e4c579e9cf",
+9389.704662390432,
+true
+],
+"cluster trace/90004/Cost": [
+"869d60e4c579e9cf",
+9191.443146032254,
+true
+],
+"cluster trace/90004/EDF": [
+"869d60e4c579e9cf",
+9487.264892685891,
+true
+],
+"cluster trace/90004/Priority": [
+"869d60e4c579e9cf",
+9098.790909244279,
+true
+],
+"cluster trace/90004/Local": [
+"869d60e4c579e9cf",
+9098.790909244279,
+true
+],
+"cluster trace/90004/SA": [
+"869d60e4c579e9cf",
+9098.790909244279,
+true
+],
+"cluster trace/90004/QFA": [
+"869d60e4c579e9cf",
+9098.790909244279,
+true
+]
+},
+"circuit": {
+"qubits": 6,
+"success": 0.5471426599329676,
+"sampled_success": 0.53515625,
+"uniform_success": 0.015625
+}
+}

@@ -1,0 +1,49 @@
+{
+ "id": "E03_controls",
+ "declared_on": "2026-12-23, after the results of E03 had been seen and an independent review of the solver code had pointed out three confounders. Follow-up analysis; it does not replace any row of E03.",
+ "question": "How much of the behavior of the annealers at large N comes from the temperature of the warm start, from a budget that does not follow the number of options, and from comparing at equal proposals instead of equal time?",
+ "instances": "configurations and seeds of E03 (groups core, order and heterogeneous)",
+ "proposals_per_task": 1000,
+ "warm": {
+  "temperatures": [
+   0.3,
+   1,
+   2,
+   3,
+   5,
+   10,
+   30
+  ],
+  "seeds": 3,
+  "calibration_seeds": "30_000_000 + 100_000*config_index + k, never used in E03",
+  "rule": "lowest mean cost relative to the best greedy schedule over both annealers and all configurations with pressure above 1; one value for both annealers; end temperature = start/1000"
+ },
+ "per_option": {
+  "configs": [
+   "unit-adv-servers-p1.25-n100",
+   "unit-adv-servers-p1.25-n250",
+   "unit-adv-servers-p1.25-n500",
+   "unit-adv-servers-p1.25-n1000",
+   "unit-adv-servers-p2.5-n100",
+   "unit-adv-servers-p2.5-n250",
+   "unit-adv-servers-p2.5-n500",
+   "unit-adv-servers-p2.5-n1000"
+  ],
+  "reference_options": 36,
+  "rule": "proposals per task = 1000 x options per task / 36; 36 is the number of options per task with two servers"
+ },
+ "same_time": "SA with (run time of QFA / run time of SA at equal proposals) x 1000 proposals per task; ratio measured per configuration",
+ "statistics": "QFA against SA with the same run time: paired Wilcoxon, Holm within the configurations of each group, separately for each start. Improvement over the best greedy schedule is described by the mean change and the share of improved instances, without a p-value, because the start cannot be made worse. The per_option arm is described by gaps to the certified optimum.",
+ "changes_before_the_run": [
+  {
+   "date": "2026-12-23",
+   "change": "QFA draws its proposal by rejection (uniform draws among the other options until one fits, at most 64, then the published listing); SA_time is measured with this draw and the time ratio of the listing is recorded next to it",
+   "reason": "an independent code review showed that the listing of all fitting options, and not the proposal rule, made a QFA proposal 6 to 50 times as slow as an SA proposal in these instances. Both draws have the same law (tests/test_engine.py), so calibration rows obtained with the listing remain valid. No evaluation run existed."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "temperatures 2 and 5 added to the calibration grid of the warm start",
+   "reason": "the independent check found that the useful window is narrow (between 2 and 5 at N=250)"
+  }
+ ]
+}

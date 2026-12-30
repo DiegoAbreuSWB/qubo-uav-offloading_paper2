@@ -1,0 +1,147 @@
+{
+ "dataset": "Google cluster-usage traces 2011 (clusterdata-2011-2, format v2.1)",
+ "used_in": [
+  "E09"
+ ],
+ "source": "https://storage.googleapis.com/clusterdata-2011-2/ (public bucket named in the official documentation, https://github.com/google/cluster-data)",
+ "version": "trace generated 2014-11-18 09:58Z (README of the bucket)",
+ "access_date": "2026-12-23",
+ "licence": "CC BY 4.0 (statement in docs/ClusterData2011_2.md)",
+ "integrity": "SHA-256 compared with the SHA256SUM file of the bucket",
+ "subset": "12 of 500 task_events shards (part-00000 to part-00011); about the first 16.9 h of the trace",
+ "fields_used": [
+  "time",
+  "job ID",
+  "task index",
+  "event type",
+  "scheduling class",
+  "priority",
+  "CPU request"
+ ],
+ "transformations": [
+  "one record per task from its first SUBMIT; resubmissions are not new arrivals",
+  "tasks submitted before the start of the trace (time < 600 s) removed",
+  "tasks without a positive CPU request removed: at most 0.75% of the ordinary tasks; of the production tasks, 30 of 68, 30 of 65 and 30 of 56 in windows 0, 6 and 12, and 31 of 318, 31 of 179 and 29 of 204 in windows 5, 8 and 10",
+  "last recorded event of the 137434 tasks kept in the selected windows: 110788 finished, 24283 killed, 1245 evicted, 87 failed, 1031 without a terminal event in the 12 files (censored); outcomes are only described and are not used to filter or to set durations",
+  "one-hour windows; six selected by a rule on arrivals only",
+  "CPU requests scaled per condition so that the expected work is 2.5 Gcycles per sampled task (03_configs/E09.json, cycles_rule)"
+ ],
+ "code": "02_code/datasets/google2011.py",
+ "processed": "04_data/processed/google2011",
+ "files": [
+  {
+   "file": "README",
+   "bytes": 407,
+   "sha256": "34ed43fef528d8c972b0559790d9c149755c8acc683b764cc5e2fdf5e77d4008",
+   "official_sha256_match": true
+  },
+  {
+   "file": "SHA256SUM",
+   "bytes": 211870,
+   "sha256": "b68993eefffd34d42f2fc6613187048112602d185ffe61992292bacf2c2e9940",
+   "official_sha256_match": null
+  },
+  {
+   "file": "docs/ClusterData2011_2.md",
+   "bytes": 4146,
+   "sha256": "e189e6d6716603855707238eab489f54163620310f46683ff521a5c1922050a1",
+   "official_sha256_match": null
+  },
+  {
+   "file": "docs/schema_v2.1.pdf",
+   "bytes": 395752,
+   "sha256": "a1bd9dffe09157873c321a942bbcd66e50c454c22db6bac4316af3f6bdcab1a5",
+   "official_sha256_match": null
+  },
+  {
+   "file": "docs/schema_v2.1.txt",
+   "bytes": 38519,
+   "sha256": "cdef359b8d7d9e6691acc1cc949a9511c484324bd41fb6191961ad2af5526a7b",
+   "official_sha256_match": null
+  },
+  {
+   "file": "expected.txt",
+   "bytes": 1337,
+   "sha256": "5d875fff44950d6b9125b7dfdf1549a4c7b86982da72b5f97b53e89cc5f5549f",
+   "official_sha256_match": null
+  },
+  {
+   "file": "schema.csv",
+   "bytes": 3963,
+   "sha256": "b3490ab5ad8806ef30eb5bdf432b662bc4e280abdec549bb3c3edb4b1ab6baeb",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00000-of-00500.csv.gz",
+   "bytes": 4139742,
+   "sha256": "eae977d521bc6ed5d8deef56f1e06009d41844d4eb9a7e308e610d68e1b10f18",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00001-of-00500.csv.gz",
+   "bytes": 924634,
+   "sha256": "c122f250cf1f9817dc722a5b7457eb5caf122619accfada078de66d40f311501",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00002-of-00500.csv.gz",
+   "bytes": 1821031,
+   "sha256": "3534b71a7c6a3952f192485c4726119ff8d904fc2d7b828b8d96987db4aab767",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00003-of-00500.csv.gz",
+   "bytes": 1335641,
+   "sha256": "23b3df1b0e6c06d56c0cb28359635931bd0bbb7e584423537e23104580c56740",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00004-of-00500.csv.gz",
+   "bytes": 1367039,
+   "sha256": "84f2198e7a083021294ce9c764ba4dcbed6baad30746f257b3580874f802e88e",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00005-of-00500.csv.gz",
+   "bytes": 1849244,
+   "sha256": "44dc8e710448bc35a1cb51bbb0b34a8cdf58284606b6038d6e4a016aeee03cfa",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00006-of-00500.csv.gz",
+   "bytes": 1798429,
+   "sha256": "39de1a6b85a1f6709b254f94aa46b3c9c2e06c0c6400ec33ce58a66877932cb3",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00007-of-00500.csv.gz",
+   "bytes": 2229020,
+   "sha256": "cb64ab984d45ed03f79acca56acfa86f9e0c9a65d145c360187870e0431c8707",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00008-of-00500.csv.gz",
+   "bytes": 1717774,
+   "sha256": "a053ab15fb99bd756659214c524e797095465be22193ab552ac6fefb67013733",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00009-of-00500.csv.gz",
+   "bytes": 3044219,
+   "sha256": "76641e0bb26bcc102e97b3831f3e2af848c3972eea9b7817d52fef7b5e2c0fa6",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00010-of-00500.csv.gz",
+   "bytes": 2598263,
+   "sha256": "36349d2955c59aca87d15e720d0b65f86215125d8dfba43621ed8c5490b571c1",
+   "official_sha256_match": true
+  },
+  {
+   "file": "task_events/part-00011-of-00500.csv.gz",
+   "bytes": 1874673,
+   "sha256": "bc212ae79591d733255edc3dd729d66a2ae0294eb4d84e4ee0cc7fcef3f026eb",
+   "official_sha256_match": true
+  }
+ ]
+}

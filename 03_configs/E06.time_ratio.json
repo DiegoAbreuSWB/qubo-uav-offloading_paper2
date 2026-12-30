@@ -1,0 +1,196 @@
+{
+ "battery": "E06",
+ "ratio": {
+  "n24-moving-unc": 1.49,
+  "n24-hovering-unc": 1.46,
+  "n24-moving-adv": 1.44,
+  "n48-moving-unc": 1.42,
+  "n48-hovering-unc": 1.44,
+  "n48-moving-adv": 1.42
+ },
+ "ratio_scan": {
+  "n24-moving-unc": 48.49,
+  "n24-hovering-unc": 45.92,
+  "n24-moving-adv": 45.79,
+  "n48-moving-unc": 41.28,
+  "n48-hovering-unc": 41.09,
+  "n48-moving-adv": 40.18
+ },
+ "measured": {
+  "n24-moving-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 551.5833333333334,
+    "sa_ns_per_proposal": 176.96666731757836,
+    "qfa_ns_per_proposal": 260.4145839642216,
+    "qfa_scan_ns_per_proposal": 8581.236110735012,
+    "ratio": 1.471545957843521,
+    "ratio_scan": 48.490691726343115
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 531.0,
+    "sa_ns_per_proposal": 175.71041664470815,
+    "qfa_ns_per_proposal": 261.8666662278378,
+    "qfa_scan_ns_per_proposal": 8459.329862186376,
+    "ratio": 1.4903309162218894,
+    "ratio_scan": 48.143587749219215
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 521.4583333333334,
+    "sa_ns_per_proposal": 170.45277814354955,
+    "qfa_ns_per_proposal": 256.815972938461,
+    "qfa_scan_ns_per_proposal": 9516.857640442646,
+    "ratio": 1.5066693293915066,
+    "ratio_scan": 55.83281037770983
+   }
+  ],
+  "n24-hovering-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 550.1666666666666,
+    "sa_ns_per_proposal": 410.09236075397996,
+    "qfa_ns_per_proposal": 681.9708327788653,
+    "qfa_scan_ns_per_proposal": 18105.38888902455,
+    "ratio": 1.6629688773646505,
+    "ratio_scan": 44.14953952260092
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 528.125,
+    "sa_ns_per_proposal": 180.0708333677095,
+    "qfa_ns_per_proposal": 260.57430578576816,
+    "qfa_scan_ns_per_proposal": 8944.888892680563,
+    "ratio": 1.4470655847616833,
+    "ratio_scan": 49.674279423224846
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 516.5833333333334,
+    "sa_ns_per_proposal": 173.38888816690692,
+    "qfa_ns_per_proposal": 253.58611067834622,
+    "qfa_scan_ns_per_proposal": 7961.31944500505,
+    "ratio": 1.462528039479901,
+    "ratio_scan": 45.9159726391541
+   }
+  ],
+  "n24-moving-adv": [
+   {
+    "seed": 700000,
+    "options_per_task": 551.5833333333334,
+    "sa_ns_per_proposal": 181.60347260871075,
+    "qfa_ns_per_proposal": 260.9194448773956,
+    "qfa_scan_ns_per_proposal": 8448.461808762255,
+    "ratio": 1.4367536101007379,
+    "ratio_scan": 46.521477190943415
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 531.0,
+    "sa_ns_per_proposal": 420.54305554807394,
+    "qfa_ns_per_proposal": 520.7548609986487,
+    "qfa_scan_ns_per_proposal": 17700.42013959028,
+    "ratio": 1.2382914284958848,
+    "ratio_scan": 42.08943628024521
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 521.4583333333334,
+    "sa_ns_per_proposal": 170.3631941280845,
+    "qfa_ns_per_proposal": 248.8451387358105,
+    "qfa_scan_ns_per_proposal": 7800.656247935775,
+    "ratio": 1.4606742965192396,
+    "ratio_scan": 45.78838925778177
+   }
+  ],
+  "n48-moving-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 518.4583333333334,
+    "sa_ns_per_proposal": 202.93229156070285,
+    "qfa_ns_per_proposal": 285.17430554428654,
+    "qfa_scan_ns_per_proposal": 8045.958333645508,
+    "ratio": 1.4052682466209807,
+    "ratio_scan": 39.64848704839432
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 544.8333333333334,
+    "sa_ns_per_proposal": 216.81875013099568,
+    "qfa_ns_per_proposal": 307.7236110079361,
+    "qfa_scan_ns_per_proposal": 9245.576390336888,
+    "ratio": 1.4192666031974555,
+    "ratio_scan": 42.64195963103272
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 524.5833333333334,
+    "sa_ns_per_proposal": 191.55625017851384,
+    "qfa_ns_per_proposal": 276.33715257656553,
+    "qfa_scan_ns_per_proposal": 7906.666665399421,
+    "ratio": 1.4425901129252803,
+    "ratio_scan": 41.275952405787294
+   }
+  ],
+  "n48-hovering-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 517.6041666666666,
+    "sa_ns_per_proposal": 211.60312503020072,
+    "qfa_ns_per_proposal": 300.5815973059119,
+    "qfa_scan_ns_per_proposal": 8081.467013754364,
+    "ratio": 1.4204969669659269,
+    "ratio_scan": 38.19162411992238
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 541.0625,
+    "sa_ns_per_proposal": 200.57395805553017,
+    "qfa_ns_per_proposal": 288.0767359682876,
+    "qfa_scan_ns_per_proposal": 8821.107637939147,
+    "ratio": 1.4362619093777458,
+    "ratio_scan": 43.979326745384206
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 520.375,
+    "sa_ns_per_proposal": 195.45937539078295,
+    "qfa_ns_per_proposal": 283.78437491483055,
+    "qfa_scan_ns_per_proposal": 8031.022569209907,
+    "ratio": 1.4518841797558135,
+    "ratio_scan": 41.087937343263484
+   }
+  ],
+  "n48-moving-adv": [
+   {
+    "seed": 700000,
+    "options_per_task": 518.4583333333334,
+    "sa_ns_per_proposal": 201.69131918616281,
+    "qfa_ns_per_proposal": 286.815277730865,
+    "qfa_scan_ns_per_proposal": 8035.4861125265925,
+    "ratio": 1.4220506806548874,
+    "ratio_scan": 39.840515422033455
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 544.8333333333334,
+    "sa_ns_per_proposal": 195.13055586786425,
+    "qfa_ns_per_proposal": 283.8149307030512,
+    "qfa_scan_ns_per_proposal": 8589.31250048853,
+    "ratio": 1.4544873786719543,
+    "ratio_scan": 44.01828541043526
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 524.5833333333334,
+    "sa_ns_per_proposal": 192.87326399029956,
+    "qfa_ns_per_proposal": 271.1625000099755,
+    "qfa_scan_ns_per_proposal": 7749.8003479882345,
+    "ratio": 1.4059102562997712,
+    "ratio_scan": 40.1807911975711
+   }
+  ]
+ },
+ "how": "Same settings as the evaluation, incremental scoring, no counters, one process, runs of\n    the methods interleaved, nothing else active.  ``ratio`` is for the draw by rejection that\n    the batteries use; ``ratio_scan`` is for the published listing of all fitting options."
+}

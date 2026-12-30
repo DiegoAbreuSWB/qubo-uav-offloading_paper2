@@ -1,0 +1,145 @@
+{
+ "2022-01-13": {
+  "tests_on_server": 53,
+  "valid_receiver_samples": 52,
+  "client_records": 104,
+  "client_status": {
+   "ok": 52,
+   "unable to receive control message: Connection reset by peer": 50,
+   "unable to connect to server: Connection refused": 1,
+   "unable to receive control message: Connection timed out": 1
+  },
+  "receiver_mbps_min_median_max": [
+   0.665,
+   15.4,
+   19.9
+  ],
+  "server_minus_client_stamp_s_median": 1.8612765073776245,
+  "server_minus_client_stamp_s_range": [
+   1.3043429851531982,
+   2.6347179412841797
+  ],
+  "sender_to_receiver_ratio_median": 1.4791167067632243,
+  "seconds_printed_disconnected": 440,
+  "of_these_after_a_radio_link_failure": 440,
+  "radio_link_failures": [
+   {
+    "start": "2022-01-13T13:58:37.727472",
+    "duration_s": 0.34
+   },
+   {
+    "start": "2022-01-13T13:58:42.832818",
+    "duration_s": 0.222
+   },
+   {
+    "start": "2022-01-13T13:58:45.246130",
+    "duration_s": 0.069
+   },
+   {
+    "start": "2022-01-13T13:58:58.390743",
+    "duration_s": 0.052
+   },
+   {
+    "start": "2022-01-13T13:59:00.294049",
+    "duration_s": 0.08
+   },
+   {
+    "start": "2022-01-13T13:59:17.019126",
+    "duration_s": 31.999
+   },
+   {
+    "start": "2022-01-13T13:59:59.045382",
+    "duration_s": 1.792
+   },
+   {
+    "start": "2022-01-13T14:00:09.370552",
+    "duration_s": 0.834
+   },
+   {
+    "start": "2022-01-13T14:00:10.521526",
+    "duration_s": 3.761
+   },
+   {
+    "start": "2022-01-13T14:00:14.493621",
+    "duration_s": 392.218
+   },
+   {
+    "start": "2022-01-13T14:07:07.374117",
+    "duration_s": 0.123
+   },
+   {
+    "start": "2022-01-13T14:07:18.458156",
+    "duration_s": 5.107
+   },
+   {
+    "start": "2022-01-13T14:07:24.914136",
+    "duration_s": 2.322
+   },
+   {
+    "start": "2022-01-13T14:07:33.061164",
+    "duration_s": 1.086
+   },
+   {
+    "start": "2022-01-13T14:07:36.438291",
+    "duration_s": 0.865
+   },
+   {
+    "start": "2022-01-13T14:07:37.703219",
+    "duration_s": 0.073
+   },
+   {
+    "start": "2022-01-13T14:07:38.023238",
+    "duration_s": 1.143
+   },
+   {
+    "start": "2022-01-13T14:07:43.576179",
+    "duration_s": 4.026
+   }
+  ],
+  "airborne_from": "2022-01-13T13:58:34",
+  "first_sample": "2022-01-13T13:57:29.104300",
+  "last_sample": "2022-01-13T14:00:07.268074"
+ },
+ "2022-03-11": {
+  "tests_on_server": 27,
+  "valid_receiver_samples": 27,
+  "client_records": 27,
+  "client_status": {
+   "ok": 27
+  },
+  "receiver_mbps_min_median_max": [
+   1.04,
+   11.0,
+   36.8
+  ],
+  "server_minus_client_stamp_s_median": 0.05666685104370117,
+  "server_minus_client_stamp_s_range": [
+   0.049234867095947266,
+   0.11739015579223633
+  ],
+  "sender_to_receiver_ratio_median": 1.388087979719922,
+  "seconds_printed_disconnected": 120,
+  "of_these_after_a_radio_link_failure": 7,
+  "radio_link_failures": [
+   {
+    "start": "2022-03-11T12:04:31.094031",
+    "duration_s": 0.601
+   },
+   {
+    "start": "2022-03-11T12:06:47.305869",
+    "duration_s": 7.135
+   },
+   {
+    "start": "2022-03-11T12:07:39.809756",
+    "duration_s": 0.419
+   },
+   {
+    "start": "2022-03-11T12:07:40.513899",
+    "duration_s": 0.115
+   }
+  ],
+  "airborne_from": "2022-03-11T12:03:40",
+  "first_sample": "2022-03-11T12:03:42.080221",
+  "last_sample": "2022-03-11T12:08:50.321780"
+ }
+}

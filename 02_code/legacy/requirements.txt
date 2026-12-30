@@ -1,0 +1,49 @@
+# Pinned dependency versions for the QUBO UAV offloading project.
+# Generated from `.venv_qiskit` via `python -m pip freeze` on 2026-08-10.
+# Python 3.12.13, Windows 11.
+#
+# Install: python -m venv .venv_qiskit && .venv_qiskit\Scripts\pip install -r requirements.txt
+#
+# stdlib-only modules (run_article_extended_experiments.py, additional_experiments.py's
+# non-MILP paths, statistics utilities) need only numpy/scipy below; qiskit* packages
+# are required only for run_qiskit_*.py / compact_conflict_qubo.py's QAOA scripts.
+
+annotated-types==0.7.0
+certifi==2026.6.17
+cffi==2.0.0
+charset-normalizer==3.4.7
+cryptography==49.0.0
+dill==0.4.1
+ibm-cloud-sdk-core==3.25.0
+ibm-platform-services==0.76.0
+ibm-quantum-schemas==0.9.20260612
+idna==3.18
+numpy==2.5.0
+orjson==3.11.9
+psutil==7.2.2
+pybase64==1.4.3
+pycparser==3.0
+pydantic==2.13.4
+pydantic_core==2.46.4
+PyJWT==2.13.0
+pyspnego==0.12.1
+python-dateutil==2.9.0.post0
+qiskit==2.4.2
+qiskit-aer==0.17.2
+qiskit-algorithms==0.4.0
+qiskit-ibm-runtime==0.47.0
+requests==2.34.2
+requests_ntlm==1.3.0
+rustworkx==0.18.0
+samplomatic==0.20.0
+scipy==1.18.0
+six==1.17.0
+sspilib==0.5.0
+stevedore==5.8.0
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+urllib3==2.7.0
+
+# Explicitly NOT installed and not required by anything in this
+# repository: pandas, matplotlib, pytest, scikit-learn, OR-Tools, PuLP,
+# Gurobi, CPLEX.

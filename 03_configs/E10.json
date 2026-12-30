@@ -1,0 +1,243 @@
+{
+ "id": "E10",
+ "frozen_on": "2026-12-23 (second design; the first one and the reasons for replacing it are in 05_runs/_superseded/E10_first_design)",
+ "question": "Do deeper circuits (r=2,3) improve sampling at 6 and 8 qubits, once every depth is optimised over the full angle range with the same effort?",
+ "instances": [
+  [
+   "tiny_exact",
+   50000
+  ],
+  [
+   "tiny_exact",
+   50001
+  ],
+  [
+   "tiny_exact",
+   50002
+  ],
+  [
+   "tiny_exact",
+   50004
+  ],
+  [
+   "tiny_exact",
+   50005
+  ],
+  [
+   "small_medium",
+   60000
+  ],
+  [
+   "small_medium",
+   60001
+  ],
+  [
+   "small_medium",
+   60002
+  ],
+  [
+   "small_medium",
+   60003
+  ],
+  [
+   "small_medium",
+   60004
+  ],
+  [
+   "small_high",
+   70000
+  ],
+  [
+   "small_high",
+   70001
+  ],
+  [
+   "small_high",
+   70002
+  ],
+  [
+   "small_high",
+   70003
+  ],
+  [
+   "small_high",
+   70004
+  ],
+  [
+   "medium_high",
+   80000
+  ],
+  [
+   "medium_high",
+   80001
+  ],
+  [
+   "medium_high",
+   80002
+  ],
+  [
+   "medium_high",
+   80003
+  ],
+  [
+   "medium_high",
+   80004
+  ],
+  [
+   "larger_high",
+   90000
+  ],
+  [
+   "larger_high",
+   90001
+  ],
+  [
+   "larger_high",
+   90002
+  ],
+  [
+   "larger_high",
+   90003
+  ],
+  [
+   "larger_high",
+   90004
+  ],
+  [
+   "multi_edge_medium",
+   100000
+  ],
+  [
+   "multi_edge_medium",
+   100001
+  ],
+  [
+   "multi_edge_medium",
+   100002
+  ],
+  [
+   "multi_edge_medium",
+   100003
+  ],
+  [
+   "multi_edge_medium",
+   100004
+  ],
+  [
+   "multi_edge_high",
+   110000
+  ],
+  [
+   "multi_edge_high",
+   110001
+  ],
+  [
+   "multi_edge_high",
+   110002
+  ],
+  [
+   "multi_edge_high",
+   110003
+  ],
+  [
+   "multi_edge_high",
+   110004
+  ]
+ ],
+ "instance_rule": "published: first five seeds per main scenario whose arrival-order schedule contains at least one conflict pair; unchanged",
+ "unit": "distinct Hamiltonian: instances whose pairs have the same coefficients (h0, h1, J), whatever the pair order, are one problem. At 6 and 8 qubits the noise-free values are reported per Hamiltonian, without p-values.",
+ "depths": [
+  1,
+  2,
+  3
+ ],
+ "angle_ranges": {
+  "note": "The cost has linear terms, so the r=1 landscape has period pi in beta and [0, pi/2] is only half of it. The phase is normalised by the largest coefficient, |J| = gain + M_conf >= 1.5 M_conf for the pair with the largest gain, while the optimum of a pair lies at most M_conf/2 below the greedy assignment, so a relative phase of pi needs gamma >= 3 pi: this locates the first useful region. gamma has no common period here, and 4 pi is a declared limit, not the complete range; range_check shows what longer angles give at r=1.",
+  "gamma_max_pi": 4,
+  "beta_max_pi": 1
+ },
+ "protocols": {
+  "full_range": "used for every conclusion. COBYLA from the same random starts, with the same cap on evaluations, for r=1,2,3; starts uniform over gamma in [0, 4 pi] and beta in [0, pi] in every layer. The same starts are used for all instances.",
+  "first_submission": "procedure of the first submission, unchanged code (optimize_qaoa_depth): r=1 by a 19x19 grid over gamma in [0, 2 pi], beta in [0, pi/2]; r=2,3 by one COBYLA run with every layer started at the r=1 grid optimum. Noise-free only; kept to show what the restricted range does."
+ },
+ "full_range": {
+  "optimiser": "COBYLA",
+  "starts": 50,
+  "evaluations_per_start": 1000,
+  "rhobeg": 0.3,
+  "start_seed": 70000000,
+  "extra_starts": {
+   "rule": "when fewer than 3 of the 50 starts end within 1% of the cost range from the best one, blocks of 50 new starts are added until at least 3 do",
+   "cases": [
+    {
+     "hamiltonian": "16,24,4|24,24,12",
+     "r": 3,
+     "blocks": 3
+    }
+   ]
+  }
+ },
+ "range_check": {
+  "depth": 1,
+  "spacing": "pi/9 in gamma and pi/36 in beta, as in the first submission",
+  "boxes_pi": [
+   [
+    2,
+    0.5
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    16,
+    1
+   ]
+  ],
+  "purpose": "best r=1 grid point in boxes of increasing size, noise-free, plus a local refinement from the best point"
+ },
+ "objective": "noise-free expected surrogate cost; angles are never tuned on a noise model or on success probability",
+ "shots": 2048,
+ "sampling_seeds": [
+  11,
+  12,
+  13
+ ],
+ "backends": [
+  "ideal",
+  "FakeJakartaV2",
+  "FakeGuadalupeV2",
+  "FakeSherbrooke",
+  "FakeBrisbane",
+  "FakeKyoto"
+ ],
+ "transpiler": {
+  "optimization_level": 3,
+  "seed": "equal to the sampling seed",
+  "rule": "no coupler with two-qubit error >= 0.5 may be used; FakeKyoto is exempt because all its couplers are above that value"
+ },
+ "backend_note": "FakeJakartaV2 (7 qubits) cannot hold 8-qubit circuits: recorded as not compatible. FakeGuadalupeV2 (16 qubits) gives a second small-topology snapshot that holds 8 qubits. FakeKyoto, used in the first submission, has error 1.0 on its two-qubit gates: it is kept only as a control of complete depolarisation. FakeBrisbane replaces it because it has the fewest invalid couplers (1 of 144) among the installed Eagle snapshots.",
+ "uniform": "exact uniform distribution as reference; sampled uniform with the same shots, one set of draws per instance, seed [sampling seed, instance index]",
+ "decoding": "the surrogate optimum of each instance is decoded into a full schedule and evaluated with the published evaluator (feasibility and real cost change)",
+ "primary_endpoint": "exact success probability and normalised gap at 6 and 8 qubits for r=1,2,3 under full_range, per distinct Hamiltonian, against uniform sampling",
+ "changes_before_evaluation": [
+  {
+   "date": "2026-12-23",
+   "change": "range_check box 16 pi added; note on gamma corrected; two-qubit gates of the ideal circuit are counted (rzz)",
+   "reason": "independent check: on larger_high_90000 the best r=1 success is 0.431 for gamma up to 4 pi and 8 pi but 0.739 at 9.9 pi. Changed before the instance pass; the angle optimisation does not use this entry."
+  },
+  {
+   "date": "2026-12-23",
+   "change": "three blocks of 50 additional starts for one of the 60 angle searches (r=3, pairs 16,24,4 and 24,24,12)",
+   "reason": "only 1 of its 50 starts reached the best value; decided on the expected cost of the starts, before the instance pass."
+  }
+ ]
+}

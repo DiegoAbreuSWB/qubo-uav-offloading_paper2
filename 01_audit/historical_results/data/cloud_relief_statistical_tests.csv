@@ -1,0 +1,7 @@
+scenario,comparison,baseline_method,n,mean_cost_qubo,mean_cost_baseline,mean_diff_qubo_minus_baseline,ci95_low,ci95_high,shapiro_p,wilcoxon_p_raw,paired_t_p_raw,wilcoxon_p_corrected,effect_size,winner
+cloud_relief_small,QUBO vs Classical SA unrestricted,Classical SA unrestricted,50,313.12,313.32,-0.2,-0.4,0.0,4.702362135193764e-12,0.125,0.057965611536397836,0.25,-0.7142857142857143,No statistically significant difference
+cloud_relief_small,QUBO vs Local search,Local search,50,313.12,313.68,-0.56,-0.8,-0.32,5.5938463717123057e-11,0.0001828106329818348,6.545888105558897e-05,0.0007312425319273392,-1.0,QUBO significantly better
+cloud_relief_medium,QUBO vs Classical SA unrestricted,Classical SA unrestricted,50,507.82,513.18,-5.36,-9.88,-1.34,1.0944061404740537e-08,0.04239413847551409,0.017762778630147965,0.12718241542654227,-0.4034090909090909,No statistically significant difference
+cloud_relief_medium,QUBO vs Local search,Local search,50,507.82,516.98,-9.16,-13.48,-5.34,1.7350883300386127e-10,1.6030876453797797e-07,6.174649800103035e-05,9.618525872278679e-07,-1.0,QUBO significantly better
+cloud_relief_multiedge,QUBO vs Classical SA unrestricted,Classical SA unrestricted,50,394.8,393.62,1.18,-3.2,5.44,3.144349319868734e-05,0.7570470605316407,0.5889076497001214,0.7570470605316407,0.06236559139784946,No statistically significant difference
+cloud_relief_multiedge,QUBO vs Local search,Local search,50,394.8,405.0,-10.2,-13.12,-7.28,1.452722859644706e-09,2.192254330027101e-06,2.5722095861801712e-08,1.0961271650135506e-05,-1.0,QUBO significantly better

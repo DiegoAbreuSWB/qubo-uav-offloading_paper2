@@ -1,0 +1,1595 @@
+{
+ "validation of the physical models": {
+  "instances": 166,
+  "options_checked": 1996310,
+  "option_mismatches": 0,
+  "assignments_checked": 6640,
+  "assignments_violating": 6172,
+  "assignment_mismatches": 0,
+  "largest relative error of a cost": 1.4432899320127035e-14,
+  "same optimum by enumeration, MILP and branch and bound": 166
+ },
+ "E01": {
+  "scenarios": 19,
+  "chains with a feasible result (%)": 100.0,
+  "accepted proposals without overload (%)": {
+   "SA": [
+    3.77,
+    7.15
+   ],
+   "QFA": [
+    5.19,
+    9.54
+   ]
+  },
+  "accepted proposals under overload (%)": {
+   "SA": [
+    0.74,
+    1.44
+   ],
+   "QFA": [
+    0.75,
+    1.5
+   ]
+  },
+  "infeasible proposals of SA that are accepted (%)": [
+   0.018,
+   0.185
+  ],
+  "units above the capacity per infeasible proposal of SA": {
+   "unit demand": [
+    1.0,
+    1.08
+   ],
+   "heterogeneous": [
+    1.59,
+    1.62
+   ]
+  }
+ },
+ "E03": {
+  "unit scenarios: schedules in which every deadline is met": "15520 of 15520",
+  "unit configurations with scarce capacity": 28,
+  "use of the edge: arrival order minus optimum (percentage points)": [
+   -2.5,
+   2.4
+  ],
+  "critical tasks processed at the edge (%)": {
+   "adversarial": {
+    "arrival order": [
+     10.0,
+     14.0
+    ],
+    "MILP": [
+     100.0,
+     100.0
+    ],
+    "best greedy rule": [
+     100.0,
+     100.0
+    ],
+    "QFA from the best greedy schedule": [
+     100.0,
+     100.0
+    ]
+   },
+   "independent": {
+    "arrival order": [
+     55.0,
+     92.0
+    ],
+    "MILP": [
+     99.6,
+     100.0
+    ],
+    "best greedy rule": [
+     95.6,
+     100.0
+    ],
+    "QFA from the best greedy schedule": [
+     99.6,
+     100.0
+    ]
+   },
+   "heterogeneous": {
+    "arrival order": [
+     6.0,
+     35.1
+    ],
+    "MILP": [
+     94.0,
+     100.0
+    ],
+    "best greedy rule": [
+     91.6,
+     100.0
+    ],
+    "QFA from the best greedy schedule": [
+     91.6,
+     100.0
+    ]
+   }
+  },
+  "heterogeneous, scarce capacity: critical deadlines met (%)": {
+   "arrival order": [
+    89.7,
+    94.0
+   ],
+   "MILP": [
+    99.3,
+    100.0
+   ],
+   "best greedy rule": [
+    99.4,
+    100.0
+   ],
+   "QFA from the best greedy schedule": [
+    99.6,
+    100.0
+   ]
+  },
+  "heterogeneous: ordinary deadlines met (%)": [
+   100.0,
+   100.0
+  ]
+ },
+ "E04": {
+  "slot length": {
+   "0.5": {
+    "instances": 20,
+    "optimum against 0.25 s (%)": 13.7,
+    "gap (%)": {
+     "Arrival": 60.7,
+     "Cost": 54.1,
+     "EDF": 24.6,
+     "Local": 14.2,
+     "Priority": 46.0,
+     "QFA": 5.7,
+     "SA": 8.2,
+     "SA_time": 6.5
+    },
+    "rounding share of latency (%)": 13.3
+   },
+   "0.25": {
+    "instances": 20,
+    "optimum against 0.25 s (%)": 0.0,
+    "gap (%)": {
+     "Arrival": 26.5,
+     "Cost": 44.1,
+     "EDF": 20.3,
+     "Local": 8.1,
+     "MILP_ignoring_uplink": -9.7,
+     "Priority": 31.6,
+     "QFA": 4.8,
+     "SA": 5.7,
+     "SA_time": 4.8
+    },
+    "rounding share of latency (%)": 8.6
+   },
+   "0.125": {
+    "instances": 20,
+    "optimum against 0.25 s (%)": -4.3,
+    "gap (%)": {
+     "Arrival": 21.6,
+     "Cost": 31.8,
+     "EDF": 17.9,
+     "Local": 8.8,
+     "Priority": 34.9,
+     "QFA": 3.9,
+     "SA": 5.4,
+     "SA_time": 4.4
+    },
+    "rounding share of latency (%)": 4.7
+   }
+  },
+  "propulsion of the fleet (kJ)": 10.5,
+  "UAV energy per instance, optimum with two shares (J)": 23.6,
+  "instances in which the optimum without the uplink limit exceeds it": {
+   "uplink1-adv": 50,
+   "uplink1-unc": 50,
+   "uplink2-adv": 50,
+   "uplink2-unc": 50,
+   "uplink24-adv": 0,
+   "uplink24-unc": 0,
+   "uplink4-adv": 46,
+   "uplink4-unc": 48
+  },
+  "mean waiting per task without latency and waiting terms (s)": {
+   "uplink24-no_latency": 2.59,
+   "uplink2-no_latency": 2.08
+  }
+ },
+ "E06": {
+  "moving against hovering, independent releases": {
+   "n24": {
+    "instances": 50,
+    "change_of_mean_pct": -4.03,
+    "lower_in": 40
+   },
+   "n48": {
+    "instances": 50,
+    "change_of_mean_pct": -4.46,
+    "lower_in": 41
+   }
+  },
+  "mean link rate (Mbit/s)": {
+   "n24-hovering-unc": 211.0,
+   "n24-moving-adv": 225.0,
+   "n24-moving-unc": 225.0,
+   "n48-hovering-unc": 211.0,
+   "n48-moving-adv": 225.0,
+   "n48-moving-unc": 225.0
+  },
+  "propulsion of the fleet (kJ)": {
+   "n24-hovering-unc": 30.3,
+   "n24-moving-adv": 35.0,
+   "n24-moving-unc": 35.0,
+   "n48-hovering-unc": 30.3,
+   "n48-moving-adv": 35.0,
+   "n48-moving-unc": 35.0
+  },
+  "onboard tasks in the optimal schedules": 16,
+  "tasks": 10800
+ },
+ "E06B": {
+  "homtasks": {
+   "unequal servers": {
+    "instances": 50,
+    "change_of_mean_pct": -1.93,
+    "lower_in": 50
+   },
+   "half supply": {
+    "instances": 50,
+    "change_of_mean_pct": 5.4,
+    "lower_in": 0
+   },
+   "server energy, unequal against equal (%)": 46.2
+  },
+  "hettasks": {
+   "unequal servers": {
+    "instances": 50,
+    "change_of_mean_pct": -1.98,
+    "lower_in": 50
+   },
+   "half supply": {
+    "instances": 50,
+    "change_of_mean_pct": 3.51,
+    "lower_in": 0
+   },
+   "server energy, unequal against equal (%)": 50.3
+  }
+ },
+ "E07": {
+  "executed plans: QFA cheaper than arrival order by (%)": [
+   3.8,
+   35.8
+  ],
+  "largest corrected p": 0.008,
+  "rows": 9,
+  "gap of arrival order with the known link (%)": {
+   "2022-01-13_w1-n30": 15.6,
+   "2022-01-13_w1-n50": 91.4,
+   "2022-01-13_w1-n70": 147.5,
+   "2022-03-11_w1-n30": 2.2,
+   "2022-03-11_w1-n50": 21.0,
+   "2022-03-11_w1-n70": 41.2,
+   "2022-03-11_w2-n30": 24.3,
+   "2022-03-11_w2-n50": 104.1,
+   "2022-03-11_w2-n70": 143.7
+  },
+  "gap of the EDF plan of the mean rate, executed (%)": {
+   "2022-01-13_w1-n30": 129.1,
+   "2022-01-13_w1-n50": 185.0,
+   "2022-01-13_w1-n70": 188.2,
+   "2022-03-11_w1-n30": 18.9,
+   "2022-03-11_w1-n50": 43.7,
+   "2022-03-11_w1-n70": 73.9,
+   "2022-03-11_w2-n30": 149.3,
+   "2022-03-11_w2-n50": 236.9,
+   "2022-03-11_w2-n70": 189.1
+  },
+  "QFA with the known link beats the optimal plan of the mean rate in": 9,
+  "controller that knows only the past: change of the mean cost (%)": {
+   "MILP": [
+    -17.4,
+    13.8
+   ],
+   "QFA": [
+    -23.1,
+    7.1
+   ]
+  },
+  "controller that knows only the past: gap of the optimal plan (%)": [
+   4.5,
+   96.6
+  ],
+  "instances without a feasible schedule, proved by the MILP": {
+   "2022-01-13_w1-n70-executed": 2,
+   "2022-01-13_w1-n70-measured": 2
+  },
+  "optimum with the measured against the constant link (%)": {
+   "2022-01-13_w1-n30": -0.75,
+   "2022-01-13_w1-n50": 4.02,
+   "2022-01-13_w1-n70": 3.96,
+   "2022-03-11_w1-n30": -4.39,
+   "2022-03-11_w1-n50": -2.27,
+   "2022-03-11_w1-n70": 6.43,
+   "2022-03-11_w2-n30": 3.0,
+   "2022-03-11_w2-n50": 16.13,
+   "2022-03-11_w2-n70": 30.27
+  }
+ },
+ "E08": {
+  "instances without a feasible schedule, proved by the MILP": {},
+  "MILP status": {
+   "yaw315-data-n25": {
+    "optimal": 50
+   },
+   "yaw315-data-n25-downlink": {
+    "optimal": 50
+   },
+   "yaw315-data-n25-x0.5": {
+    "optimal": 50
+   },
+   "yaw315-data-n25-x2": {
+    "optimal": 50
+   },
+   "yaw315-data-n40": {
+    "optimal": 50
+   },
+   "yaw315-data-n40-downlink": {
+    "optimal": 50
+   },
+   "yaw315-work-n25": {
+    "optimal": 50
+   },
+   "yaw315-work-n40": {
+    "optimal": 50
+   },
+   "yaw45-data-n25": {
+    "optimal": 50
+   },
+   "yaw45-data-n25-downlink": {
+    "optimal": 50
+   },
+   "yaw45-data-n25-x0.5": {
+    "optimal": 50
+   },
+   "yaw45-data-n25-x2": {
+    "optimal": 50
+   },
+   "yaw45-data-n40": {
+    "optimal": 50
+   },
+   "yaw45-data-n40-downlink": {
+    "optimal": 50
+   },
+   "yaw45-work-n25": {
+    "optimal": 50
+   },
+   "yaw45-work-n40": {
+    "optimal": 50
+   }
+  },
+  "status without a limit": {
+   "uplink": {
+    "optimal": 800
+   },
+   "edge": {
+    "optimal": 800
+   }
+  },
+  "optimal cost saved without the limit (%)": {
+   "uplink": {
+    "yaw315-data-n25": 14.3,
+    "yaw315-data-n25-downlink": 0.0,
+    "yaw315-data-n25-x0.5": 24.2,
+    "yaw315-data-n25-x2": 5.4,
+    "yaw315-data-n40": 38.8,
+    "yaw315-data-n40-downlink": 0.0,
+    "yaw315-work-n25": 0.8,
+    "yaw315-work-n40": 2.7,
+    "yaw45-data-n25": 7.1,
+    "yaw45-data-n25-downlink": 0.0,
+    "yaw45-data-n25-x0.5": 22.2,
+    "yaw45-data-n25-x2": 2.0,
+    "yaw45-data-n40": 27.4,
+    "yaw45-data-n40-downlink": 0.0,
+    "yaw45-work-n25": 0.3,
+    "yaw45-work-n40": 2.7
+   },
+   "edge": {
+    "yaw315-data-n25": 0.9,
+    "yaw315-data-n25-downlink": 14.7,
+    "yaw315-data-n25-x0.5": 0.2,
+    "yaw315-data-n25-x2": 4.0,
+    "yaw315-data-n40": 2.7,
+    "yaw315-data-n40-downlink": 29.3,
+    "yaw315-work-n25": 22.3,
+    "yaw315-work-n40": 39.8,
+    "yaw45-data-n25": 1.5,
+    "yaw45-data-n25-downlink": 14.9,
+    "yaw45-data-n25-x0.5": 0.2,
+    "yaw45-data-n25-x2": 4.9,
+    "yaw45-data-n40": 3.9,
+    "yaw45-data-n40-downlink": 29.3,
+    "yaw45-work-n25": 21.5,
+    "yaw45-work-n40": 43.5
+   }
+  },
+  "optimum with the measured downlink used as uplink, against the derived uplink (%)": {
+   "yaw315-data-n25": -70.03,
+   "yaw315-data-n40": -77.47,
+   "yaw45-data-n25": -62.87,
+   "yaw45-data-n40": -69.35
+  },
+  "optimum with the derived rate halved and doubled (%)": {
+   "yaw315-data-n25": {
+    "x0.5": 89.06,
+    "x2": -40.62
+   },
+   "yaw45-data-n25": {
+    "x0.5": 86.63,
+    "x2": -34.87
+   }
+  },
+  "eight times the data for the same work, change of the optimum (%)": {
+   "yaw315-data-n25": 160.54,
+   "yaw315-data-n40": 203.73,
+   "yaw45-data-n25": 128.84,
+   "yaw45-data-n40": 136.75
+  },
+  "mean rate per window (Mbit/s)": {
+   "yaw315-data-n25": [
+    22.1,
+    23.2,
+    32.7,
+    28.1,
+    25.3,
+    36.3,
+    27.6,
+    24.3,
+    34.1,
+    37.0
+   ],
+   "yaw45-data-n25": [
+    21.9,
+    25.2,
+    29.9,
+    26.7,
+    31.2,
+    36.4,
+    33.3,
+    33.8,
+    32.8,
+    33.2
+   ]
+  },
+  "gap of the executed optimal plan (%)": {
+   "window mean": {
+    "yaw315-data-n25": 23.4,
+    "yaw315-data-n40": 37.0,
+    "yaw45-data-n25": 13.3,
+    "yaw45-data-n40": 22.8
+   },
+   "other flight": {
+    "yaw315-data-n25": 31.3,
+    "yaw315-data-n40": 50.7,
+    "yaw45-data-n25": 30.9,
+    "yaw45-data-n40": 56.8
+   }
+  },
+  "gap with the known link (%)": {
+   "yaw315-data-n25": {
+    "Arrival": 33.5,
+    "Cost": 83.9,
+    "EDF": 73.6,
+    "Priority": 15.3,
+    "BestGreedy": 10.9,
+    "Local": 10.6,
+    "SA": 9.7,
+    "SA_time": 9.2,
+    "QFA": 8.6
+   },
+   "yaw315-data-n40": {
+    "Arrival": 91.4,
+    "Cost": 212.0,
+    "EDF": 133.7,
+    "Priority": 36.4,
+    "BestGreedy": 34.0,
+    "Local": 32.0,
+    "SA": 29.2,
+    "SA_time": 26.7,
+    "QFA": 26.1
+   },
+   "yaw45-data-n25": {
+    "Arrival": 26.4,
+    "Cost": 63.5,
+    "EDF": 72.0,
+    "Priority": 15.8,
+    "BestGreedy": 9.9,
+    "Local": 9.3,
+    "SA": 7.9,
+    "SA_time": 6.2,
+    "QFA": 6.1
+   },
+   "yaw45-data-n40": {
+    "Arrival": 99.1,
+    "Cost": 212.1,
+    "EDF": 128.8,
+    "Priority": 39.8,
+    "BestGreedy": 37.9,
+    "Local": 37.2,
+    "SA": 32.8,
+    "SA_time": 31.1,
+    "QFA": 25.9
+   }
+  },
+  "gap of the executed plans of the rules (%)": {
+   "window mean": {
+    "yaw315-data-n25": {
+     "Arrival": 40.9,
+     "BestGreedy": 25.5,
+     "SA": 25.7,
+     "QFA": 22.1,
+     "MILP": 23.4
+    },
+    "yaw315-data-n40": {
+     "Arrival": 105.1,
+     "BestGreedy": 53.7,
+     "SA": 52.9,
+     "QFA": 51.6,
+     "MILP": 37.0
+    },
+    "yaw45-data-n25": {
+     "Arrival": 31.6,
+     "BestGreedy": 17.6,
+     "SA": 15.7,
+     "QFA": 15.9,
+     "MILP": 13.3
+    },
+    "yaw45-data-n40": {
+     "Arrival": 86.7,
+     "BestGreedy": 39.9,
+     "SA": 37.5,
+     "QFA": 34.8,
+     "MILP": 22.8
+    }
+   },
+   "other flight": {
+    "yaw315-data-n25": {
+     "Arrival": 58.2,
+     "BestGreedy": 36.3,
+     "SA": 33.3,
+     "QFA": 34.5,
+     "MILP": 31.3
+    },
+    "yaw315-data-n40": {
+     "Arrival": 150.0,
+     "BestGreedy": 73.1,
+     "SA": 69.0,
+     "QFA": 67.6,
+     "MILP": 50.7
+    },
+    "yaw45-data-n25": {
+     "Arrival": 83.4,
+     "BestGreedy": 47.0,
+     "SA": 45.5,
+     "QFA": 42.8,
+     "MILP": 30.9
+    },
+    "yaw45-data-n40": {
+     "Arrival": 189.0,
+     "BestGreedy": 96.5,
+     "SA": 88.9,
+     "QFA": 85.4,
+     "MILP": 56.8
+    }
+   }
+  },
+  "executed plans: QFA against arrival order, gain (%) and corrected p": {
+   "yaw315-data-n25-window_mean": [
+    16.2,
+    3.6e-06
+   ],
+   "yaw315-data-n25-other_flight": [
+    15.8,
+    3.5e-06
+   ],
+   "yaw315-data-n40-window_mean": [
+    24.1,
+    3e-10
+   ],
+   "yaw315-data-n40-other_flight": [
+    30.2,
+    1.1e-12
+   ],
+   "yaw45-data-n25-window_mean": [
+    13.7,
+    1.3e-06
+   ],
+   "yaw45-data-n25-other_flight": [
+    22.0,
+    4.7e-11
+   ],
+   "yaw45-data-n40-window_mean": [
+    28.3,
+    9.1e-12
+   ],
+   "yaw45-data-n40-other_flight": [
+    35.8,
+    3.8e-11
+   ]
+  },
+  "executed plans: QFA against SA, corrected p": {
+   "yaw315-data-n25-window_mean": 0.21,
+   "yaw315-data-n25-other_flight": 0.89,
+   "yaw315-data-n40-window_mean": 0.32,
+   "yaw315-data-n40-other_flight": 0.89,
+   "yaw45-data-n25-window_mean": 0.32,
+   "yaw45-data-n25-other_flight": 0.59,
+   "yaw45-data-n40-window_mean": 0.32,
+   "yaw45-data-n40-other_flight": 0.042
+  },
+  "late critical tasks in the optimum (%)": {
+   "yaw315-data-n25": 14.8,
+   "yaw315-data-n25-window_mean": 22.0,
+   "yaw315-data-n25-other_flight": 26.0,
+   "yaw315-data-n40": 32.0,
+   "yaw315-data-n40-window_mean": 43.8,
+   "yaw315-data-n40-other_flight": 49.7,
+   "yaw45-data-n25": 6.0,
+   "yaw45-data-n25-window_mean": 14.4,
+   "yaw45-data-n25-other_flight": 20.4,
+   "yaw45-data-n40": 21.8,
+   "yaw45-data-n40-window_mean": 38.0,
+   "yaw45-data-n40-other_flight": 45.3,
+   "yaw315-work-n25": 16.0,
+   "yaw315-work-n40": 37.0,
+   "yaw45-work-n25": 12.4,
+   "yaw45-work-n40": 35.8,
+   "yaw315-data-n25-downlink": 0.0,
+   "yaw315-data-n40-downlink": 1.2,
+   "yaw45-data-n25-downlink": 0.0,
+   "yaw45-data-n40-downlink": 1.2,
+   "yaw315-data-n25-x0.5": 37.2,
+   "yaw315-data-n25-x2": 4.0,
+   "yaw45-data-n25-x0.5": 36.0,
+   "yaw45-data-n25-x2": 1.2
+  }
+ },
+ "E09": {
+  "QFA against the best greedy rule: gain (%)": {
+   "w5-n40-stratified": 0.08,
+   "w5-n80-stratified": 0.26,
+   "w6-n40-stratified": 0.03,
+   "w6-n80-stratified": 0.19,
+   "w0-n40-stratified": 0.27,
+   "w0-n80-stratified": 0.43,
+   "w12-n40-stratified": 0.27,
+   "w12-n80-stratified": 0.82,
+   "w8-n40-stratified": 1.0,
+   "w8-n80-stratified": 3.87,
+   "w10-n40-stratified": 0.39,
+   "w10-n80-stratified": 0.28,
+   "w5-n80-proportional": 0.23,
+   "w6-n80-proportional": 0.31,
+   "w0-n80-proportional": 0.5,
+   "w12-n80-proportional": 0.92,
+   "w8-n80-proportional": 1.83,
+   "w10-n80-proportional": 0.47
+  },
+  "improved (%)": {
+   "w5-n40-stratified": 14.0,
+   "w5-n80-stratified": 44.0,
+   "w6-n40-stratified": 8.0,
+   "w6-n80-stratified": 32.0,
+   "w0-n40-stratified": 40.0,
+   "w0-n80-stratified": 58.0,
+   "w12-n40-stratified": 48.0,
+   "w12-n80-stratified": 86.0,
+   "w8-n40-stratified": 78.0,
+   "w8-n80-stratified": 96.0,
+   "w10-n40-stratified": 52.0,
+   "w10-n80-stratified": 50.0,
+   "w5-n80-proportional": 44.0,
+   "w6-n80-proportional": 50.0,
+   "w0-n80-proportional": 66.0,
+   "w12-n80-proportional": 72.0,
+   "w8-n80-proportional": 82.0,
+   "w10-n80-proportional": 70.0
+  }
+ },
+ "QFA against SA": {
+  "equal proposals": {
+   "E04 main": {
+    "conditions": 22,
+    "favors QFA": 11,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     0.6,
+     6.51
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E06 main": {
+    "conditions": 6,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E06B main": {
+    "conditions": 6,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E07 constant_mean": {
+    "conditions": 9,
+    "favors QFA": 4,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     1.19,
+     7.6
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E07 executed": {
+    "conditions": 9,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E07 main": {
+    "conditions": 9,
+    "favors QFA": 3,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     3.68,
+     7.65
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E08 downlink": {
+    "conditions": 4,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E08 main": {
+    "conditions": 8,
+    "favors QFA": 4,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     1.71,
+     4.58
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E08 other_flight": {
+    "conditions": 4,
+    "favors QFA": 1,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     3.04,
+     3.04
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E08 window_mean": {
+    "conditions": 4,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E08 x0.5": {
+    "conditions": 2,
+    "favors QFA": 2,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     2.06,
+     2.65
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E08 x2": {
+    "conditions": 2,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E09 main": {
+    "conditions": 18,
+    "favors QFA": 3,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     0.29,
+     0.78
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "all physical and trace-driven conditions": {
+    "conditions": 69,
+    "favors QFA": 21,
+    "favors SA": 0
+   }
+  },
+  "equal time": {
+   "E04 main": {
+    "conditions": 22,
+    "favors QFA": 2,
+    "favors SA": 2,
+    "gain where QFA is favored (%)": [
+     2.1,
+     5.24
+    ],
+    "loss where SA is favored (%)": [
+     0.07,
+     0.15
+    ]
+   },
+   "E06 main": {
+    "conditions": 6,
+    "favors QFA": 0,
+    "favors SA": 4,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": [
+     0.1,
+     1.26
+    ]
+   },
+   "E06B main": {
+    "conditions": 6,
+    "favors QFA": 0,
+    "favors SA": 2,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": [
+     0.13,
+     0.22
+    ]
+   },
+   "E07 constant_mean": {
+    "conditions": 9,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E07 executed": {
+    "conditions": 9,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E07 main": {
+    "conditions": 9,
+    "favors QFA": 2,
+    "favors SA": 1,
+    "gain where QFA is favored (%)": [
+     1.59,
+     4.67
+    ],
+    "loss where SA is favored (%)": [
+     0.65,
+     0.65
+    ]
+   },
+   "E08 downlink": {
+    "conditions": 4,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E08 main": {
+    "conditions": 8,
+    "favors QFA": 2,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     1.96,
+     3.55
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E08 other_flight": {
+    "conditions": 4,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E08 window_mean": {
+    "conditions": 4,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E08 x0.5": {
+    "conditions": 2,
+    "favors QFA": 2,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": [
+     1.98,
+     2.04
+    ],
+    "loss where SA is favored (%)": null
+   },
+   "E08 x2": {
+    "conditions": 2,
+    "favors QFA": 0,
+    "favors SA": 0,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": null
+   },
+   "E09 main": {
+    "conditions": 18,
+    "favors QFA": 0,
+    "favors SA": 1,
+    "gain where QFA is favored (%)": null,
+    "loss where SA is favored (%)": [
+     0.25,
+     0.25
+    ]
+   },
+   "all physical and trace-driven conditions": {
+    "conditions": 69,
+    "favors QFA": 6,
+    "favors SA": 10
+   }
+  }
+ },
+ "greedy rules against QFA": {
+  "no_preference, cloud_relief": {
+   "conditions": 3,
+   "lower than arrival order (%)": {
+    "Priority": [
+     38.8,
+     57.1
+    ],
+    "best": [
+     38.9,
+     57.1
+    ],
+    "QFA": [
+     39.4,
+     57.6
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 3,
+    "range": [
+     98.8,
+     100.0
+    ],
+    "median": 99.0,
+    "at least half in": 3
+   }
+  },
+  "no_preference, heterogeneous": {
+   "conditions": 3,
+   "lower than arrival order (%)": {
+    "Priority": [
+     74.9,
+     78.7
+    ],
+    "best": [
+     76.7,
+     79.2
+    ],
+    "QFA": [
+     79.0,
+     79.9
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 3,
+    "range": [
+     98.3,
+     99.4
+    ],
+    "median": 99.1,
+    "at least half in": 3
+   }
+  },
+  "no_preference, main": {
+   "conditions": 7,
+   "lower than arrival order (%)": {
+    "Priority": [
+     73.5,
+     83.9
+    ],
+    "best": [
+     73.5,
+     83.9
+    ],
+    "QFA": [
+     73.6,
+     83.9
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 7,
+    "range": [
+     97.6,
+     100.0
+    ],
+    "median": 99.8,
+    "at least half in": 7
+   }
+  },
+  "no_preference, non_adversarial": {
+   "conditions": 6,
+   "lower than arrival order (%)": {
+    "Priority": [
+     42.7,
+     60.8
+    ],
+    "best": [
+     45.4,
+     60.9
+    ],
+    "QFA": [
+     48.5,
+     62.2
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 6,
+    "range": [
+     92.0,
+     99.1
+    ],
+    "median": 97.0,
+    "at least half in": 6
+   }
+  },
+  "no_preference, overload": {
+   "conditions": 3,
+   "lower than arrival order (%)": {
+    "Priority": [
+     61.2,
+     98.2
+    ],
+    "best": [
+     63.9,
+     98.2
+    ],
+    "QFA": [
+     64.0,
+     98.2
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 3,
+    "range": [
+     99.8,
+     100.0
+    ],
+    "median": 100.0,
+    "at least half in": 3
+   }
+  },
+  "no_preference, sweep": {
+   "conditions": 8,
+   "lower than arrival order (%)": {
+    "Priority": [
+     58.3,
+     60.8
+    ],
+    "best": [
+     58.3,
+     60.8
+    ],
+    "QFA": [
+     58.3,
+     60.8
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 8,
+    "range": [
+     100.0,
+     100.0
+    ],
+    "median": 100.0,
+    "at least half in": 8
+   }
+  },
+  "published, cloud_relief": {
+   "conditions": 3,
+   "lower than arrival order (%)": {
+    "Priority": [
+     24.9,
+     47.8
+    ],
+    "best": [
+     25.0,
+     47.8
+    ],
+    "QFA": [
+     26.4,
+     49.2
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 3,
+    "range": [
+     95.0,
+     99.6
+    ],
+    "median": 97.3,
+    "at least half in": 3
+   }
+  },
+  "published, heterogeneous": {
+   "conditions": 3,
+   "lower than arrival order (%)": {
+    "Priority": [
+     53.3,
+     59.3
+    ],
+    "best": [
+     53.7,
+     59.3
+    ],
+    "QFA": [
+     56.0,
+     61.5
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 3,
+    "range": [
+     96.8,
+     98.4
+    ],
+    "median": 98.0,
+    "at least half in": 3
+   }
+  },
+  "published, main": {
+   "conditions": 7,
+   "lower than arrival order (%)": {
+    "Priority": [
+     48.8,
+     81.1
+    ],
+    "best": [
+     61.3,
+     81.1
+    ],
+    "QFA": [
+     61.3,
+     81.7
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 7,
+    "range": [
+     94.2,
+     100.0
+    ],
+    "median": 99.3,
+    "at least half in": 7
+   }
+  },
+  "published, non_adversarial": {
+   "conditions": 6,
+   "lower than arrival order (%)": {
+    "Priority": [
+     30.3,
+     43.9
+    ],
+    "best": [
+     32.3,
+     47.0
+    ],
+    "QFA": [
+     36.2,
+     51.4
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 6,
+    "range": [
+     86.7,
+     92.1
+    ],
+    "median": 89.9,
+    "at least half in": 6
+   }
+  },
+  "published, overload": {
+   "conditions": 3,
+   "lower than arrival order (%)": {
+    "Priority": [
+     56.8,
+     95.9
+    ],
+    "best": [
+     60.0,
+     95.9
+    ],
+    "QFA": [
+     60.1,
+     95.9
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 3,
+    "range": [
+     99.9,
+     100.0
+    ],
+    "median": 100.0,
+    "at least half in": 3
+   }
+  },
+  "published, sweep": {
+   "conditions": 8,
+   "lower than arrival order (%)": {
+    "Priority": [
+     53.2,
+     68.1
+    ],
+    "best": [
+     53.2,
+     68.1
+    ],
+    "QFA": [
+     53.3,
+     68.5
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 8,
+    "range": [
+     99.5,
+     100.0
+    ],
+    "median": 100.0,
+    "at least half in": 8
+   }
+  },
+  "E04, main conditions": {
+   "conditions": 22,
+   "lower than arrival order (%)": {
+    "Priority": [
+     -17.1,
+     62.3
+    ],
+    "best": [
+     0.2,
+     66.5
+    ],
+    "QFA": [
+     0.3,
+     68.5
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 14,
+    "range": [
+     45.3,
+     97.8
+    ],
+    "median": 83.4,
+    "at least half in": 12
+   }
+  },
+  "E06, main conditions": {
+   "conditions": 6,
+   "lower than arrival order (%)": {
+    "Priority": [
+     -2.0,
+     0.4
+    ],
+    "best": [
+     0.7,
+     3.0
+    ],
+    "QFA": [
+     0.9,
+     6.2
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 6,
+    "range": [
+     43.7,
+     88.1
+    ],
+    "median": 64.9,
+    "at least half in": 5
+   }
+  },
+  "E06B, main conditions": {
+   "conditions": 6,
+   "lower than arrival order (%)": {
+    "Priority": [
+     -0.8,
+     0.7
+    ],
+    "best": [
+     0.1,
+     1.5
+    ],
+    "QFA": [
+     0.3,
+     2.4
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 2,
+    "range": [
+     53.7,
+     64.9
+    ],
+    "median": 59.3,
+    "at least half in": 2
+   }
+  },
+  "E07, main conditions": {
+   "conditions": 9,
+   "lower than arrival order (%)": {
+    "Priority": [
+     -0.7,
+     29.3
+    ],
+    "best": [
+     1.1,
+     32.5
+    ],
+    "QFA": [
+     1.1,
+     42.8
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 9,
+    "range": [
+     74.5,
+     99.9
+    ],
+    "median": 83.7,
+    "at least half in": 9
+   }
+  },
+  "E08, main conditions": {
+   "conditions": 8,
+   "lower than arrival order (%)": {
+    "Priority": [
+     1.1,
+     25.8
+    ],
+    "best": [
+     9.3,
+     27.7
+    ],
+    "QFA": [
+     12.0,
+     33.5
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 8,
+    "range": [
+     75.2,
+     92.5
+    ],
+    "median": 86.5,
+    "at least half in": 8
+   }
+  },
+  "E09, main conditions": {
+   "conditions": 18,
+   "lower than arrival order (%)": {
+    "Priority": [
+     -1.2,
+     35.3
+    ],
+    "best": [
+     0.4,
+     35.6
+    ],
+    "QFA": [
+     0.4,
+     37.9
+    ]
+   },
+   "best greedy rule, share of the gain of QFA (%), where this gain exceeds 1%": {
+    "conditions": 14,
+    "range": [
+     43.6,
+     98.4
+    ],
+    "median": 80.1,
+    "at least half in": 13
+   }
+  }
+ },
+ "run time and search (batteries run in parallel)": {
+  "E04": {
+   "MILP median per condition (s)": [
+    0.047,
+    3.725
+   ],
+   "MILP longest (s)": 14.0,
+   "SA median per condition (s)": [
+    0.016,
+    0.12
+   ],
+   "QFA median per condition (s)": [
+    0.024,
+    0.177
+   ],
+   "draws per QFA proposal": [
+    1.15,
+    3.82
+   ],
+   "infeasible SA proposals (%)": [
+    12.7,
+    65.9
+   ],
+   "rounding share of latency (%)": [
+    4.7,
+    13.3
+   ],
+   "certified": 1040,
+   "instances": 1040
+  },
+  "E06": {
+   "MILP median per condition (s)": [
+    0.044,
+    1.032
+   ],
+   "MILP longest (s)": 10.0,
+   "SA median per condition (s)": [
+    0.116,
+    0.32
+   ],
+   "QFA median per condition (s)": [
+    0.152,
+    0.428
+   ],
+   "draws per QFA proposal": [
+    1.04,
+    1.15
+   ],
+   "infeasible SA proposals (%)": [
+    3.5,
+    12.4
+   ],
+   "rounding share of latency (%)": [
+    9.4,
+    10.2
+   ],
+   "certified": 300,
+   "instances": 300
+  },
+  "E06B": {
+   "MILP median per condition (s)": [
+    0.745,
+    1.296
+   ],
+   "MILP longest (s)": 4.1,
+   "SA median per condition (s)": [
+    0.089,
+    0.102
+   ],
+   "QFA median per condition (s)": [
+    0.129,
+    0.144
+   ],
+   "draws per QFA proposal": [
+    1.22,
+    1.27
+   ],
+   "infeasible SA proposals (%)": [
+    17.4,
+    20.6
+   ],
+   "rounding share of latency (%)": [
+    8.6,
+    11.5
+   ],
+   "certified": 300,
+   "instances": 300
+  },
+  "E07": {
+   "MILP median per condition (s)": [
+    0.015,
+    4.131
+   ],
+   "MILP longest (s)": 22.5,
+   "SA median per condition (s)": [
+    0.033,
+    0.143
+   ],
+   "QFA median per condition (s)": [
+    0.062,
+    0.241
+   ],
+   "draws per QFA proposal": [
+    1.16,
+    5.9
+   ],
+   "infeasible SA proposals (%)": [
+    13.6,
+    64.7
+   ],
+   "rounding share of latency (%)": [
+    15.6,
+    20.3
+   ],
+   "certified": 898,
+   "instances": 898
+  },
+  "E08": {
+   "MILP median per condition (s)": [
+    0.11,
+    16.672
+   ],
+   "MILP longest (s)": 87.2,
+   "SA median per condition (s)": [
+    0.031,
+    0.114
+   ],
+   "QFA median per condition (s)": [
+    0.047,
+    0.178
+   ],
+   "draws per QFA proposal": [
+    1.21,
+    12.78
+   ],
+   "infeasible SA proposals (%)": [
+    16.9,
+    76.7
+   ],
+   "rounding share of latency (%)": [
+    4.4,
+    21.2
+   ],
+   "certified": 800,
+   "instances": 800
+  },
+  "E09": {
+   "MILP median per condition (s)": [
+    0.042,
+    6.593
+   ],
+   "MILP longest (s)": 21.6,
+   "SA median per condition (s)": [
+    0.055,
+    0.151
+   ],
+   "QFA median per condition (s)": [
+    0.08,
+    0.247
+   ],
+   "draws per QFA proposal": [
+    1.08,
+    2.17
+   ],
+   "infeasible SA proposals (%)": [
+    6.9,
+    50.2
+   ],
+   "rounding share of latency (%)": [
+    11.2,
+    25.5
+   ],
+   "certified": 900,
+   "instances": 900
+  }
+ }
+}

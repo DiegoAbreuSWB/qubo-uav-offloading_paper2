@@ -1,0 +1,110 @@
+{
+ "battery": "E09",
+ "t_start": 100.0,
+ "t_end": 0.1,
+ "penalty_scale": 4,
+ "rule": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature; if none qualifies, the grid is extended before any evaluation"
+ },
+ "mean_cost_relative_to_start": {
+  "30": {
+   "QFA": 0.9937716145976814,
+   "SA": 0.9957246179971998,
+   "both": 0.9947481162974406,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.30277777777777776
+  },
+  "100": {
+   "QFA": 0.9920624429854312,
+   "SA": 0.9941043573370941,
+   "both": 0.9930834001612627,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.5
+  },
+  "300": {
+   "QFA": 0.99308042962598,
+   "SA": 0.9953441863035459,
+   "both": 0.9942123079647629,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.6583333333333333
+  },
+  "1000": {
+   "QFA": 0.9967496399033576,
+   "SA": 0.9979835425684794,
+   "both": 0.9973665912359185,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.8388888888888889
+  },
+  "3000": {
+   "QFA": 0.99783094059263,
+   "SA": 0.9988213099422629,
+   "both": 0.9983261252674464,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.9222222222222223
+  },
+  "10000": {
+   "QFA": 0.9983243794245674,
+   "SA": 0.9998073162264254,
+   "both": 0.9990658478254966,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.975
+  }
+ },
+ "feasible_share_by_scale": {
+  "1": {
+   "QFA": 1.0,
+   "SA": 0.9462962962962963
+  },
+  "2": {
+   "QFA": 1.0,
+   "SA": 0.9907407407407407
+  },
+  "4": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "8": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "16": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "32": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "64": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "128": {
+   "QFA": 1.0,
+   "SA": 1.0
+  }
+ }
+}

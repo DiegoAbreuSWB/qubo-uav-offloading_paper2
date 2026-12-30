@@ -1,0 +1,12 @@
+scenario,chosen_scale,evaluation_feasible_pct_SA,evaluation_feasible_pct_QFA
+tiny_exact,0.25,100.0,100.0
+small_high,0.25,100.0,100.0
+medium_high,0.25,100.0,100.0
+larger_high,0.25,100.0,100.0
+multi_edge_high,0.25,100.0,100.0
+het_small,0.25,100.0,100.0
+het_medium,0.25,100.0,100.0
+het_high,0.25,100.0,100.0
+overload_small,4.0,100.0,100.0
+overload_medium,8.0,100.0,100.0
+overload_multiedge,0.25,100.0,100.0

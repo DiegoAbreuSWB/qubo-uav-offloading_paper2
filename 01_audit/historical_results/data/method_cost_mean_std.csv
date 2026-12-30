@@ -1,0 +1,50 @@
+scenario,method,n,mean_cost,std_cost,median_cost,min_cost,max_cost,mean_std_label
+tiny_exact,Greedy arrival,50,113.68,43.986751252101875,133.0,45.0,152.0,113.68 +/- 43.99
+tiny_exact,Greedy cost,50,34.0,0.0,34.0,34.0,34.0,34.00 +/- 0.00
+tiny_exact,EDF,50,88.0,0.0,88.0,88.0,88.0,88.00 +/- 0.00
+tiny_exact,Priority-aware,50,45.0,0.0,45.0,45.0,45.0,45.00 +/- 0.00
+tiny_exact,Local search,50,34.0,0.0,34.0,34.0,34.0,34.00 +/- 0.00
+tiny_exact,Classical SA unrestricted,50,34.0,0.0,34.0,34.0,34.0,34.00 +/- 0.00
+tiny_exact,QUBO feasible annealing,50,34.0,0.0,34.0,34.0,34.0,34.00 +/- 0.00
+small_medium,Greedy arrival,50,240.05,48.776274970522294,278.0,179.0,307.5,240.05 +/- 48.78
+small_medium,Greedy cost,50,187.0,0.0,187.0,187.0,187.0,187.00 +/- 0.00
+small_medium,EDF,50,171.0,0.0,171.0,171.0,171.0,171.00 +/- 0.00
+small_medium,Priority-aware,50,82.75,10.859139853936265,82.75,72.0,93.5,82.75 +/- 10.86
+small_medium,Local search,50,82.75,10.859139853936265,82.75,72.0,93.5,82.75 +/- 10.86
+small_medium,Classical SA unrestricted,50,73.71,4.110824436900755,72.0,72.0,93.5,73.71 +/- 4.11
+small_medium,QUBO feasible annealing,50,73.0,2.505096845250026,72.0,72.0,80.0,73.00 +/- 2.51
+small_high,Greedy arrival,50,286.99,65.46641840497699,342.5,211.0,378.0,286.99 +/- 65.47
+small_high,Greedy cost,50,219.0,0.0,219.0,219.0,219.0,219.00 +/- 0.00
+small_high,EDF,50,155.0,0.0,155.0,155.0,155.0,155.00 +/- 0.00
+small_high,Priority-aware,50,80.84,9.212591206316162,74.0,74.0,93.0,80.84 +/- 9.21
+small_high,Local search,50,80.84,9.212591206316162,74.0,74.0,93.0,80.84 +/- 9.21
+small_high,Classical SA unrestricted,50,74.69,3.055423414994714,74.0,74.0,93.0,74.69 +/- 3.06
+small_high,QUBO feasible annealing,50,74.26,1.3218725123004527,74.0,74.0,82.0,74.26 +/- 1.32
+medium_high,Greedy arrival,50,474.09,66.11629287606398,525.0,396.0,581.0,474.09 +/- 66.12
+medium_high,Greedy cost,50,268.3,1.261680123761121,269.5,267.0,269.5,268.30 +/- 1.26
+medium_high,EDF,50,259.0,0.0,259.0,259.0,259.0,259.00 +/- 0.00
+medium_high,Priority-aware,50,142.5,1.2371791482634837,143.5,141.0,143.5,142.50 +/- 1.24
+medium_high,Local search,50,142.5,1.2371791482634837,143.5,141.0,143.5,142.50 +/- 1.24
+medium_high,Classical SA unrestricted,50,133.42,3.8695040023871012,132.5,130.0,143.5,133.42 +/- 3.87
+medium_high,QUBO feasible annealing,50,132.79,4.025543441574069,131.25,130.0,143.5,132.79 +/- 4.03
+larger_high,Greedy arrival,50,652.0,0.0,652.0,652.0,652.0,652.00 +/- 0.00
+larger_high,Greedy cost,50,159.12,9.588768940584519,150.0,150.0,169.0,159.12 +/- 9.59
+larger_high,EDF,50,330.26,11.248237957247222,332.0,314.0,343.0,330.26 +/- 11.25
+larger_high,Priority-aware,50,123.0,0.0,123.0,123.0,123.0,123.00 +/- 0.00
+larger_high,Local search,50,123.0,0.0,123.0,123.0,123.0,123.00 +/- 0.00
+larger_high,Classical SA unrestricted,50,120.03,4.187456975106413,123.0,112.0,123.0,120.03 +/- 4.19
+larger_high,QUBO feasible annealing,50,119.44,4.651793597470699,123.0,112.0,123.0,119.44 +/- 4.65
+multi_edge_medium,Greedy arrival,50,371.16,47.487639637776766,338.0,337.0,449.0,371.16 +/- 47.49
+multi_edge_medium,Greedy cost,50,148.25,1.2626906806902634,148.25,147.0,149.5,148.25 +/- 1.26
+multi_edge_medium,EDF,50,322.72,18.497699801845194,337.0,300.0,338.0,322.72 +/- 18.50
+multi_edge_medium,Priority-aware,50,107.75,1.1572751247156894,107.0,107.0,109.5,107.75 +/- 1.16
+multi_edge_medium,Local search,50,107.75,1.1572751247156894,107.0,107.0,109.5,107.75 +/- 1.16
+multi_edge_medium,Classical SA unrestricted,50,107.5,0.9313146293146641,107.0,107.0,109.5,107.50 +/- 0.93
+multi_edge_medium,QUBO feasible annealing,50,107.26,0.7088363560031588,107.0,107.0,109.5,107.26 +/- 0.71
+multi_edge_high,Greedy arrival,50,367.2,7.373421657465109,366.0,354.0,378.0,367.20 +/- 7.37
+multi_edge_high,Greedy cost,50,137.58,18.310351705847616,139.0,112.0,189.0,137.58 +/- 18.31
+multi_edge_high,EDF,50,401.36,23.81884008211027,400.0,365.0,443.0,401.36 +/- 23.82
+multi_edge_high,Priority-aware,50,92.0,0.0,92.0,92.0,92.0,92.00 +/- 0.00
+multi_edge_high,Local search,50,92.0,0.0,92.0,92.0,92.0,92.00 +/- 0.00
+multi_edge_high,Classical SA unrestricted,50,91.92,0.565685424949238,92.0,88.0,92.0,91.92 +/- 0.57
+multi_edge_high,QUBO feasible annealing,50,91.6,1.212183053462653,92.0,88.0,92.0,91.60 +/- 1.21

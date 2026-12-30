@@ -1,0 +1,116 @@
+{
+ "battery": "E08",
+ "t_start": 1000.0,
+ "t_end": 1.0,
+ "penalty_scale": 32,
+ "rule": {
+  "seeds": "700000 + k, never used in the evaluation",
+  "temperatures": [
+   30,
+   100,
+   300,
+   1000,
+   3000,
+   10000
+  ],
+  "temperature_scale": 32,
+  "temperature_seeds": 10,
+  "temperature_rule": "lowest mean cost relative to the best greedy schedule, over both annealers and all conditions; an infeasible output counts as the start itself (ratio one); one value for both annealers; end temperature = start/1000, as published",
+  "scales": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "scale_seeds": 30,
+  "scale_rule": "smallest scale with 100% feasible outputs of both annealers over all conditions at the chosen temperature, among the calibration instances that have a feasible schedule; if none qualifies, the grid is extended before any evaluation"
+ },
+ "mean_cost_relative_to_start": {
+  "30": {
+   "QFA": 0.9878863546590928,
+   "SA": 0.990901506572806,
+   "both": 0.9893939306159494,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.628125
+  },
+  "100": {
+   "QFA": 0.980168777423931,
+   "SA": 0.9859760599868446,
+   "both": 0.9830724187053879,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.5
+  },
+  "300": {
+   "QFA": 0.9710539385807122,
+   "SA": 0.9833660880425308,
+   "both": 0.9772100133116215,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.515625
+  },
+  "1000": {
+   "QFA": 0.9642234582731947,
+   "SA": 0.980903084869726,
+   "both": 0.9725632715714603,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.590625
+  },
+  "3000": {
+   "QFA": 0.9634314697857173,
+   "SA": 0.9816951762203298,
+   "both": 0.9725633230030235,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.665625
+  },
+  "10000": {
+   "QFA": 0.9694947582962271,
+   "SA": 0.991177673984463,
+   "both": 0.980336216140345,
+   "feasible_share": 1.0,
+   "start_returned_share": 0.790625
+  }
+ },
+ "feasible_share_by_scale": {
+  "1": {
+   "QFA": 0.9812108559498957,
+   "SA": 0.7098121085594989
+  },
+  "2": {
+   "QFA": 1.0,
+   "SA": 0.9039665970772442
+  },
+  "4": {
+   "QFA": 0.9979123173277662,
+   "SA": 0.9874739039665971
+  },
+  "8": {
+   "QFA": 1.0,
+   "SA": 0.9979123173277662
+  },
+  "16": {
+   "QFA": 1.0,
+   "SA": 0.9979123173277662
+  },
+  "32": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "64": {
+   "QFA": 1.0,
+   "SA": 1.0
+  },
+  "128": {
+   "QFA": 1.0,
+   "SA": 1.0
+  }
+ },
+ "no_feasible_schedule": [
+  {
+   "condition": "yaw315-data-n40",
+   "seed": 700017
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "t_start": 5.0,
+ "rule": {
+  "temperatures": [
+   0.3,
+   1,
+   2,
+   3,
+   5,
+   10,
+   30
+  ],
+  "seeds": 3,
+  "calibration_seeds": "30_000_000 + 100_000*config_index + k, never used in E03",
+  "rule": "lowest mean cost relative to the best greedy schedule over both annealers and all configurations with pressure above 1; one value for both annealers; end temperature = start/1000"
+ },
+ "mean_cost_relative_to_start": {
+  "0.3": 0.9995465035305032,
+  "1": 0.9992159507329481,
+  "2": 0.9968475860944742,
+  "3": 0.9922088814149066,
+  "5": 0.9846885798809113,
+  "10": 0.9866448404060834,
+  "30": 0.9892970087056411
+ }
+}

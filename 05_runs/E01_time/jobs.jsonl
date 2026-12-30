@@ -1,0 +1,8 @@
+{"job": "time/medium_high", "status": "ok", "elapsed_s": 51.80598, "rows": 750}
+{"job": "time/larger_high", "status": "ok", "elapsed_s": 49.340692, "rows": 750}
+{"job": "time/multi_edge_high", "status": "ok", "elapsed_s": 52.523194, "rows": 750}
+{"job": "time/het_medium", "status": "ok", "elapsed_s": 51.393527, "rows": 750}
+{"job": "time/het_high", "status": "ok", "elapsed_s": 52.558358, "rows": 750}
+{"job": "time/overload_medium", "status": "ok", "elapsed_s": 52.215701, "rows": 750}
+{"job": "time/uniform_medium", "status": "ok", "elapsed_s": 52.533858, "rows": 750}
+{"job": "time/mixed_small", "status": "ok", "elapsed_s": 49.714361, "rows": 750}

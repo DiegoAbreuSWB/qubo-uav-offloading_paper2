@@ -1,0 +1,692 @@
+{
+ "battery": "E04",
+ "ratio": {
+  "uplink24-adv": 1.53,
+  "uplink24-unc": 1.54,
+  "uplink4-adv": 1.5,
+  "uplink4-unc": 1.52,
+  "uplink2-adv": 1.49,
+  "uplink2-unc": 1.56,
+  "uplink1-adv": 1.58,
+  "uplink1-unc": 1.57,
+  "uplink24-latency_x3": 1.55,
+  "uplink24-energy_x3": 1.54,
+  "uplink24-comm_x3": 1.49,
+  "uplink24-no_latency": 1.53,
+  "uplink24-no_energy": 1.49,
+  "uplink24-no_comm": 1.57,
+  "uplink2-latency_x3": 1.47,
+  "uplink2-energy_x3": 1.46,
+  "uplink2-comm_x3": 1.44,
+  "uplink2-no_latency": 1.45,
+  "uplink2-no_energy": 1.65,
+  "uplink2-no_comm": 1.43,
+  "uplink2-dt0.5": 1.62,
+  "uplink2-dt0.125": 1.41
+ },
+ "ratio_scan": {
+  "uplink24-adv": 18.17,
+  "uplink24-unc": 17.77,
+  "uplink4-adv": 15.91,
+  "uplink4-unc": 16.3,
+  "uplink2-adv": 12.94,
+  "uplink2-unc": 13.39,
+  "uplink1-adv": 8.96,
+  "uplink1-unc": 10.25,
+  "uplink24-latency_x3": 17.96,
+  "uplink24-energy_x3": 18.21,
+  "uplink24-comm_x3": 16.65,
+  "uplink24-no_latency": 17.94,
+  "uplink24-no_energy": 16.21,
+  "uplink24-no_comm": 19.13,
+  "uplink2-latency_x3": 12.11,
+  "uplink2-energy_x3": 11.85,
+  "uplink2-comm_x3": 12.45,
+  "uplink2-no_latency": 12.03,
+  "uplink2-no_energy": 12.85,
+  "uplink2-no_comm": 11.76,
+  "uplink2-dt0.5": 6.66,
+  "uplink2-dt0.125": 25.31
+ },
+ "measured": {
+  "uplink24-adv": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 134.71805464683308,
+    "qfa_ns_per_proposal": 206.62083342257472,
+    "qfa_scan_ns_per_proposal": 2447.694439777277,
+    "ratio": 1.5337278582609932,
+    "ratio_scan": 18.169015624475666
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 144.56388857474343,
+    "qfa_ns_per_proposal": 221.81944384808756,
+    "qfa_scan_ns_per_proposal": 2675.7916687832526,
+    "ratio": 1.534404241854638,
+    "ratio_scan": 18.50940573862466
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 134.7638899460435,
+    "qfa_ns_per_proposal": 222.75555561969264,
+    "qfa_scan_ns_per_proposal": 2328.1319429063133,
+    "ratio": 1.652932070370476,
+    "ratio_scan": 17.2756362541809
+   }
+  ],
+  "uplink24-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 141.72222290653735,
+    "qfa_ns_per_proposal": 218.29166669502027,
+    "qfa_scan_ns_per_proposal": 2408.638885956154,
+    "ratio": 1.5402783149893067,
+    "ratio_scan": 16.995491861178312
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 143.4944440714187,
+    "qfa_ns_per_proposal": 218.61388813704252,
+    "qfa_scan_ns_per_proposal": 2612.659720600479,
+    "ratio": 1.5235007149700937,
+    "ratio_scan": 18.207392889024543
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 138.71111150365323,
+    "qfa_ns_per_proposal": 217.1222214302462,
+    "qfa_scan_ns_per_proposal": 2464.3263895995915,
+    "ratio": 1.5652835528214182,
+    "ratio_scan": 17.7658902944822
+   }
+  ],
+  "uplink4-adv": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 141.02083352756583,
+    "qfa_ns_per_proposal": 215.37222265679804,
+    "qfa_scan_ns_per_proposal": 2339.548615661139,
+    "ratio": 1.5272369143577533,
+    "ratio_scan": 16.590092095887517
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 155.54166748188436,
+    "qfa_ns_per_proposal": 226.21666559846037,
+    "qfa_scan_ns_per_proposal": 2464.256944626363,
+    "ratio": 1.4543798408539461,
+    "ratio_scan": 15.843066263343037
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 142.73472253181455,
+    "qfa_ns_per_proposal": 214.11527834263526,
+    "qfa_scan_ns_per_proposal": 2270.7083311009533,
+    "ratio": 1.500092441031022,
+    "ratio_scan": 15.908591061959914
+   }
+  ],
+  "uplink4-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 198.57777806464583,
+    "qfa_ns_per_proposal": 331.65277757992345,
+    "qfa_scan_ns_per_proposal": 4097.618059151702,
+    "ratio": 1.6701404397422348,
+    "ratio_scan": 20.634826812382535
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 158.42916521554193,
+    "qfa_ns_per_proposal": 237.65000029622266,
+    "qfa_scan_ns_per_proposal": 2582.3055572497346,
+    "ratio": 1.5000394654159874,
+    "ratio_scan": 16.29943295943347
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 145.59583279252467,
+    "qfa_ns_per_proposal": 220.88194479389736,
+    "qfa_scan_ns_per_proposal": 2280.0347182459923,
+    "ratio": 1.5170897446539977,
+    "ratio_scan": 15.660027313385141
+   }
+  ],
+  "uplink2-adv": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 155.03333351160916,
+    "qfa_ns_per_proposal": 231.6124995963441,
+    "qfa_scan_ns_per_proposal": 2023.7222229803187,
+    "ratio": 1.4939529090303703,
+    "ratio_scan": 13.053465194494956
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 331.30833212958856,
+    "qfa_ns_per_proposal": 471.42222239118485,
+    "qfa_scan_ns_per_proposal": 4288.611105746693,
+    "ratio": 1.4229108557607657,
+    "ratio_scan": 12.9444710254653
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 399.0208335582995,
+    "qfa_ns_per_proposal": 593.0208329421779,
+    "qfa_scan_ns_per_proposal": 4806.263888086606,
+    "ratio": 1.48619015116045,
+    "ratio_scan": 12.045145225191307
+   }
+  ],
+  "uplink2-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 407.63472336240943,
+    "qfa_ns_per_proposal": 637.4499999866304,
+    "qfa_scan_ns_per_proposal": 5717.874996157156,
+    "ratio": 1.563777478838334,
+    "ratio_scan": 14.026957637447522
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 436.4097225738482,
+    "qfa_ns_per_proposal": 562.1361116128456,
+    "qfa_scan_ns_per_proposal": 4466.708325910278,
+    "ratio": 1.288092548207888,
+    "ratio_scan": 10.235125605283535
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 374.65000059455633,
+    "qfa_ns_per_proposal": 583.763889153488,
+    "qfa_scan_ns_per_proposal": 5015.555555777003,
+    "ratio": 1.558157982722742,
+    "ratio_scan": 13.387309616488706
+   }
+  ],
+  "uplink1-adv": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 166.3541657358615,
+    "qfa_ns_per_proposal": 255.3722232631925,
+    "qfa_scan_ns_per_proposal": 1598.1527717991007,
+    "ratio": 1.5351116825572892,
+    "ratio_scan": 9.60692967759317
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 181.31666648615567,
+    "qfa_ns_per_proposal": 291.17777820728304,
+    "qfa_scan_ns_per_proposal": 1508.861112395405,
+    "ratio": 1.605907409672766,
+    "ratio_scan": 8.321690121688913
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 168.1805555967407,
+    "qfa_ns_per_proposal": 265.17083460930735,
+    "qfa_scan_ns_per_proposal": 1506.2708310627688,
+    "ratio": 1.5767032857539585,
+    "ratio_scan": 8.956272178541667
+   }
+  ],
+  "uplink1-unc": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 165.76527883039995,
+    "qfa_ns_per_proposal": 258.93472290287417,
+    "qfa_scan_ns_per_proposal": 1698.6249991330421,
+    "ratio": 1.5620564495161802,
+    "ratio_scan": 10.247170041387031
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 180.72638906435006,
+    "qfa_ns_per_proposal": 304.22222173203613,
+    "qfa_scan_ns_per_proposal": 1446.2916684957843,
+    "ratio": 1.6833303830560886,
+    "ratio_scan": 8.002659024968471
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 170.15138938505618,
+    "qfa_ns_per_proposal": 267.90277883669154,
+    "qfa_scan_ns_per_proposal": 1778.2361101126298,
+    "ratio": 1.5744965692311916,
+    "ratio_scan": 10.450905611404936
+   }
+  ],
+  "uplink24-latency_x3": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 133.56666669197796,
+    "qfa_ns_per_proposal": 206.76249955108182,
+    "qfa_scan_ns_per_proposal": 2399.111116473149,
+    "ratio": 1.5480097293129502,
+    "ratio_scan": 17.961900045059974
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 143.03194378347447,
+    "qfa_ns_per_proposal": 218.68749980866494,
+    "qfa_scan_ns_per_proposal": 2639.20833175588,
+    "ratio": 1.5289416757121044,
+    "ratio_scan": 18.451880481685848
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 136.1972228753277,
+    "qfa_ns_per_proposal": 212.15277795110725,
+    "qfa_scan_ns_per_proposal": 2333.763889813175,
+    "ratio": 1.5576879871134215,
+    "ratio_scan": 17.135179708836333
+   }
+  ],
+  "uplink24-energy_x3": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 135.85972192231566,
+    "qfa_ns_per_proposal": 208.2763902661908,
+    "qfa_scan_ns_per_proposal": 2474.2361064353545,
+    "ratio": 1.5330252949088388,
+    "ratio_scan": 18.21169711984335
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 140.43472280415395,
+    "qfa_ns_per_proposal": 216.13611089479593,
+    "qfa_scan_ns_per_proposal": 2675.291673060403,
+    "ratio": 1.5390503614708795,
+    "ratio_scan": 19.05007265753844
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 131.82638859790234,
+    "qfa_ns_per_proposal": 206.8069443339482,
+    "qfa_scan_ns_per_proposal": 2360.5833363641673,
+    "ratio": 1.5687825975780314,
+    "ratio_scan": 17.90675874133542
+   }
+  ],
+  "uplink24-comm_x3": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 139.9402778285245,
+    "qfa_ns_per_proposal": 212.09444417359515,
+    "qfa_scan_ns_per_proposal": 2329.624993661936,
+    "ratio": 1.515606853614258,
+    "ratio_scan": 16.647280038392783
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 151.0847214376554,
+    "qfa_ns_per_proposal": 222.9513888273181,
+    "qfa_scan_ns_per_proposal": 2517.1597210121236,
+    "ratio": 1.4756713101484473,
+    "ratio_scan": 16.660584187864565
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 141.45972252461232,
+    "qfa_ns_per_proposal": 211.2902778511246,
+    "qfa_scan_ns_per_proposal": 2229.7569456794818,
+    "ratio": 1.4936426714279933,
+    "ratio_scan": 15.762486352194918
+   }
+  ],
+  "uplink24-no_latency": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 133.6930549263747,
+    "qfa_ns_per_proposal": 204.67361092515705,
+    "qfa_scan_ns_per_proposal": 2398.3263882756646,
+    "ratio": 1.5309217897509455,
+    "ratio_scan": 17.939049934915708
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 144.3930555574803,
+    "qfa_ns_per_proposal": 218.14722276758403,
+    "qfa_scan_ns_per_proposal": 2609.5694435449936,
+    "ratio": 1.5107874954605662,
+    "ratio_scan": 18.072679696885913
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 136.34027790329935,
+    "qfa_ns_per_proposal": 212.36111125391392,
+    "qfa_scan_ns_per_proposal": 2317.7916672365327,
+    "ratio": 1.5575816223913892,
+    "ratio_scan": 17.00005092317949
+   }
+  ],
+  "uplink24-no_energy": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 144.74861058665232,
+    "qfa_ns_per_proposal": 212.92638848535717,
+    "qfa_scan_ns_per_proposal": 2345.361111413998,
+    "ratio": 1.4710081680396572,
+    "ratio_scan": 16.202995675802846
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 148.9138893602002,
+    "qfa_ns_per_proposal": 221.17083426564932,
+    "qfa_scan_ns_per_proposal": 2585.1458324015966,
+    "ratio": 1.485226362805356,
+    "ratio_scan": 17.360004788730752
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 140.3361109421692,
+    "qfa_ns_per_proposal": 213.5736107852103,
+    "qfa_scan_ns_per_proposal": 2274.8055521838573,
+    "ratio": 1.5218720923028954,
+    "ratio_scan": 16.20969497381381
+   }
+  ],
+  "uplink24-no_comm": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 131.55416591972528,
+    "qfa_ns_per_proposal": 209.9486106696228,
+    "qfa_scan_ns_per_proposal": 2516.958338674158,
+    "ratio": 1.5959100132012092,
+    "ratio_scan": 19.13248676754192
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 140.60972251981082,
+    "qfa_ns_per_proposal": 220.3888887177325,
+    "qfa_scan_ns_per_proposal": 3035.2777846726694,
+    "ratio": 1.5673801552853601,
+    "ratio_scan": 21.58654273885664
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 137.7805569467859,
+    "qfa_ns_per_proposal": 212.54305546689363,
+    "qfa_scan_ns_per_proposal": 2362.881948809243,
+    "ratio": 1.5426200922455464,
+    "ratio_scan": 17.14960369714461
+   }
+  ],
+  "uplink2-latency_x3": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 153.77500029798182,
+    "qfa_ns_per_proposal": 227.63333335104915,
+    "qfa_scan_ns_per_proposal": 2059.159717949418,
+    "ratio": 1.480301303267412,
+    "ratio_scan": 13.390731353986169
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 172.4750004036145,
+    "qfa_ns_per_proposal": 253.15972096804114,
+    "qfa_scan_ns_per_proposal": 2025.0069469006526,
+    "ratio": 1.4678053072944697,
+    "ratio_scan": 11.740872254888338
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 163.91666657808753,
+    "qfa_ns_per_proposal": 238.73055599526398,
+    "qfa_scan_ns_per_proposal": 1984.8055591056536,
+    "ratio": 1.4564141705598692,
+    "ratio_scan": 12.1086256848697
+   }
+  ],
+  "uplink2-energy_x3": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 156.20833275736206,
+    "qfa_ns_per_proposal": 230.41249854334941,
+    "qfa_scan_ns_per_proposal": 2014.951387536712,
+    "ratio": 1.4750333383382848,
+    "ratio_scan": 12.89912869543605
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 175.3749998493327,
+    "qfa_ns_per_proposal": 254.80138881701149,
+    "qfa_scan_ns_per_proposal": 1947.3750014892883,
+    "ratio": 1.452894591794242,
+    "ratio_scan": 11.104062740768681
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 159.2875002340103,
+    "qfa_ns_per_proposal": 232.05694419124887,
+    "qfa_scan_ns_per_proposal": 1887.8055480955582,
+    "ratio": 1.4568434048518089,
+    "ratio_scan": 11.851561141471683
+   }
+  ],
+  "uplink2-comm_x3": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 155.78333275496132,
+    "qfa_ns_per_proposal": 223.7527773508595,
+    "qfa_scan_ns_per_proposal": 2041.5763881626642,
+    "ratio": 1.4363075522515005,
+    "ratio_scan": 13.105229886010672
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 174.45833267023167,
+    "qfa_ns_per_proposal": 247.98749978395387,
+    "qfa_scan_ns_per_proposal": 2049.7916638204415,
+    "ratio": 1.421471224608744,
+    "ratio_scan": 11.749462650746768
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 157.56527783297417,
+    "qfa_ns_per_proposal": 227.39166646109274,
+    "qfa_scan_ns_per_proposal": 1960.9791666476262,
+    "ratio": 1.443158477479648,
+    "ratio_scan": 12.4455031820294
+   }
+  ],
+  "uplink2-no_latency": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 159.86388866117017,
+    "qfa_ns_per_proposal": 234.41805549535073,
+    "qfa_scan_ns_per_proposal": 2089.215275999676,
+    "ratio": 1.4663602734711234,
+    "ratio_scan": 13.068712975121892
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 175.27500070476285,
+    "qfa_ns_per_proposal": 253.06249962240042,
+    "qfa_scan_ns_per_proposal": 2002.8472257157166,
+    "ratio": 1.4438025879609873,
+    "ratio_scan": 11.426884710668794
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 160.9652778521801,
+    "qfa_ns_per_proposal": 233.09861232216159,
+    "qfa_scan_ns_per_proposal": 1936.319450679649,
+    "ratio": 1.4481297794933388,
+    "ratio_scan": 12.029423217955348
+   }
+  ],
+  "uplink2-no_energy": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 154.20694479770543,
+    "qfa_ns_per_proposal": 231.7638880211032,
+    "qfa_scan_ns_per_proposal": 2048.1041671397784,
+    "ratio": 1.5029406640870806,
+    "ratio_scan": 13.281530023349855
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 180.04722207681172,
+    "qfa_ns_per_proposal": 356.39861178222213,
+    "qfa_scan_ns_per_proposal": 2125.597222604685,
+    "ratio": 1.9794729830942652,
+    "ratio_scan": 11.805776274059165
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 379.38888837945547,
+    "qfa_ns_per_proposal": 624.259722018097,
+    "qfa_scan_ns_per_proposal": 4875.597215787921,
+    "ratio": 1.6454349116143006,
+    "ratio_scan": 12.851186118322657
+   }
+  ],
+  "uplink2-no_comm": [
+   {
+    "seed": 700000,
+    "options_per_task": 233.16666666666666,
+    "sa_ns_per_proposal": 439.6055543717618,
+    "qfa_ns_per_proposal": 668.2263887746053,
+    "qfa_scan_ns_per_proposal": 5820.486112497747,
+    "ratio": 1.520059021386944,
+    "ratio_scan": 13.240246977351722
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 225.875,
+    "sa_ns_per_proposal": 505.18888909007524,
+    "qfa_ns_per_proposal": 523.0458320713499,
+    "qfa_scan_ns_per_proposal": 2186.270834903957,
+    "ratio": 1.035347061993857,
+    "ratio_scan": 4.327630480634234
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 223.66666666666666,
+    "sa_ns_per_proposal": 162.35555651494198,
+    "qfa_ns_per_proposal": 232.6166674417133,
+    "qfa_scan_ns_per_proposal": 1909.784728518894,
+    "ratio": 1.4327607409008205,
+    "ratio_scan": 11.762977316659512
+   }
+  ],
+  "uplink2-dt0.5": [
+   {
+    "seed": 700000,
+    "options_per_task": 115.54166666666667,
+    "sa_ns_per_proposal": 119.87777866630091,
+    "qfa_ns_per_proposal": 195.95833469389214,
+    "qfa_scan_ns_per_proposal": 852.4999915001293,
+    "ratio": 1.6346510326936714,
+    "ratio_scan": 7.1114096455957885
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 112.25,
+    "sa_ns_per_proposal": 131.98333585427866,
+    "qfa_ns_per_proposal": 213.45277653179235,
+    "qfa_scan_ns_per_proposal": 829.5972333548384,
+    "ratio": 1.617270658831227,
+    "ratio_scan": 6.285621044392964
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 110.83333333333333,
+    "sa_ns_per_proposal": 128.83889010279543,
+    "qfa_ns_per_proposal": 207.89166511450378,
+    "qfa_scan_ns_per_proposal": 857.7777771279216,
+    "ratio": 1.6135785161501723,
+    "ratio_scan": 6.657755095868451
+   }
+  ],
+  "uplink2-dt0.125": [
+   {
+    "seed": 700000,
+    "options_per_task": 465.5,
+    "sa_ns_per_proposal": 227.3930553605573,
+    "qfa_ns_per_proposal": 319.93749952461155,
+    "qfa_scan_ns_per_proposal": 6255.3506925016545,
+    "ratio": 1.4069800813279658,
+    "ratio_scan": 27.508978594720453
+   },
+   {
+    "seed": 700001,
+    "options_per_task": 451.3333333333333,
+    "sa_ns_per_proposal": 260.25486133423533,
+    "qfa_ns_per_proposal": 380.1881943622397,
+    "qfa_scan_ns_per_proposal": 6574.055555069612,
+    "ratio": 1.460830327676295,
+    "ratio_scan": 25.260068232219513
+   },
+   {
+    "seed": 700002,
+    "options_per_task": 446.7916666666667,
+    "sa_ns_per_proposal": 233.442360897445,
+    "qfa_ns_per_proposal": 323.31666686028865,
+    "qfa_scan_ns_per_proposal": 5907.802086666277,
+    "ratio": 1.3849957035104132,
+    "ratio_scan": 25.307326673506658
+   }
+  ]
+ },
+ "how": "Same settings as the evaluation, incremental scoring, no counters, one process, runs of\n    the methods interleaved, nothing else active.  ``ratio`` is for the draw by rejection that\n    the batteries use; ``ratio_scan`` is for the published listing of all fitting options."
+}

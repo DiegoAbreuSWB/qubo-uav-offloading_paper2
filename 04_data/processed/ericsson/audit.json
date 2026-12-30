@@ -1,0 +1,200 @@
+{
+ "yaw315": {
+  "direction_line_of_the_raw_log": "Reverse mode, remote host 192.168.94.3 is sending",
+  "goodput_rows": 786,
+  "goodput_rows_that_differ_from_the_raw_log": 0,
+  "radio_rows": 2898,
+  "median_time_between_radio_rows_s": 0.2719998359680176,
+  "cruise_s": 731.0000081062317,
+  "altitude_m_in_windows": [
+   29.6585774,
+   30.4867646
+  ],
+  "distance_to_tower_m": [
+   24.501642023168895,
+   466.54953029007
+  ],
+  "largest_age_of_a_radio_sample_s": 0.4093000888824463,
+  "nr_rsrp_dbm": {
+   "min": -114.0,
+   "p05": -109.0,
+   "median": -101.0,
+   "mean": -100.59954407294833,
+   "p95": -92.0,
+   "max": -86.0
+  },
+  "nr_sinr_db": {
+   "min": 14.0,
+   "p05": 19.0,
+   "median": 24.0,
+   "mean": 24.36512158054711,
+   "p95": 30.0,
+   "max": 34.0
+  },
+  "nr_cells": [
+   1.0
+  ],
+  "downlink_mbps_in_windows": {
+   "min": 101.0,
+   "p05": 255.0,
+   "median": 312.0,
+   "mean": 305.15972222222223,
+   "p95": 329.0,
+   "max": 336.0
+  },
+  "slots_without_nr": 65,
+  "nr_gaps_in_windows": [
+   {
+    "start_s": 53.501,
+    "duration_s": 1.204
+   },
+   {
+    "start_s": 104.429,
+    "duration_s": 2.094
+   },
+   {
+    "start_s": 151.282,
+    "duration_s": 1.505
+   },
+   {
+    "start_s": 211.969,
+    "duration_s": 1.2
+   },
+   {
+    "start_s": 262.086,
+    "duration_s": 1.298
+   },
+   {
+    "start_s": 325.779,
+    "duration_s": 1.574
+   },
+   {
+    "start_s": 374.93,
+    "duration_s": 1.57
+   },
+   {
+    "start_s": 435.608,
+    "duration_s": 1.9
+   },
+   {
+    "start_s": 483.124,
+    "duration_s": 0.954
+   },
+   {
+    "start_s": 547.13,
+    "duration_s": 1.558
+   },
+   {
+    "start_s": 587.781,
+    "duration_s": 1.699
+   }
+  ]
+ },
+ "yaw45": {
+  "direction_line_of_the_raw_log": "Reverse mode, remote host 192.168.94.3 is sending",
+  "goodput_rows": 818,
+  "goodput_rows_that_differ_from_the_raw_log": 0,
+  "radio_rows": 2949,
+  "median_time_between_radio_rows_s": 0.28099989891052246,
+  "cruise_s": 732.000100851059,
+  "altitude_m_in_windows": [
+   29.6695608,
+   30.2365235
+  ],
+  "distance_to_tower_m": [
+   36.196246745492154,
+   466.40468411241744
+  ],
+  "largest_age_of_a_radio_sample_s": 0.37459421157836914,
+  "nr_rsrp_dbm": {
+   "min": -111.0,
+   "p05": -107.0,
+   "median": -100.0,
+   "mean": -99.83656832298136,
+   "p95": -93.0,
+   "max": -88.0
+  },
+  "nr_sinr_db": {
+   "min": 14.0,
+   "p05": 20.0,
+   "median": 25.0,
+   "mean": 24.93555900621118,
+   "p95": 30.0,
+   "max": 34.0
+  },
+  "nr_cells": [
+   1.0
+  ],
+  "downlink_mbps_in_windows": {
+   "min": 28.6,
+   "p05": 260.0,
+   "median": 314.0,
+   "mean": 307.224133148405,
+   "p95": 330.0,
+   "max": 338.0
+  },
+  "slots_without_nr": 78,
+  "nr_gaps_in_windows": [
+   {
+    "start_s": 53.576,
+    "duration_s": 1.71
+   },
+   {
+    "start_s": 103.778,
+    "duration_s": 1.734
+   },
+   {
+    "start_s": 149.926,
+    "duration_s": 1.664
+   },
+   {
+    "start_s": 210.856,
+    "duration_s": 2.3
+   },
+   {
+    "start_s": 262.29,
+    "duration_s": 1.416
+   },
+   {
+    "start_s": 323.002,
+    "duration_s": 1.713
+   },
+   {
+    "start_s": 372.823,
+    "duration_s": 1.448
+   },
+   {
+    "start_s": 434.399,
+    "duration_s": 0.942
+   },
+   {
+    "start_s": 482.184,
+    "duration_s": 1.3
+   },
+   {
+    "start_s": 536.702,
+    "duration_s": 1.523
+   },
+   {
+    "start_s": 586.734,
+    "duration_s": 1.152
+   },
+   {
+    "start_s": 643.629,
+    "duration_s": 1.242
+   },
+   {
+    "start_s": 649.429,
+    "duration_s": 1.357
+   }
+  ]
+ },
+ "distance_between_the_flights_at_the_same_elapsed_time_m": {
+  "min": 0.0777036184505642,
+  "p05": 2.8763110317188163,
+  "median": 10.111650353275756,
+  "mean": 9.578837018528398,
+  "p95": 13.273429960259069,
+  "max": 16.78183097479627
+ }
+}

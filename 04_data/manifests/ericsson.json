@@ -1,0 +1,39 @@
+{
+ "dataset": "Ericsson 5G NSA network RF and throughput measurements on AERPAW network",
+ "doi": "10.5061/dryad.wh70rxx06",
+ "used_in": [
+  "E08"
+ ],
+ "licence": "CC0 1.0",
+ "version": "2025-05-21 (id 365672)",
+ "access_date": "2026-12-23",
+ "source": "https://github.com/Crataeg/UAV_GA_GAN (public third-party repository, not an official mirror), commit b84cb5a9d8676464d1ae23f19b6dee2115ed02a5; the Dryad download requires a login",
+ "integrity": "size and SHA-256 of both files equal the values published by Dryad",
+ "files": [
+  {
+   "file": "Ericsson_Amir.zip",
+   "bytes": 1281890,
+   "sha256": "1e84094c050b5a360e6302ff353b7978c9f48e4bce971cc6f24c7259ef43bd00",
+   "url": "https://datadryad.org/downloads/file_stream/4078259"
+  },
+  {
+   "file": "README.md",
+   "bytes": 12773,
+   "sha256": "458479b889898496e34edd50842d2516e6b7a52e61db919bcc8fddf9243a7ef5",
+   "url": "https://datadryad.org/downloads/file_stream/4078303"
+  }
+ ],
+ "raw_folder": "04_data/raw/dryad_ericsson",
+ "direction": "measured goodput is DOWNLINK (iperf3 in reverse mode, the base station sends); the data set has no uplink throughput. The uplink rate of E08 is derived from the received 5G power and labelled as derived",
+ "transformations": [
+  "radio records at about 0.25 s; every 0.25-s slot holds the most recent record (at most 0.41 s old)",
+  "a slot in which the modem reports no 5G cell has no 5G power and gets rate 0",
+  "cruise: from the first throughput record at 29 m or more, 720 s per flight, as ten consecutive windows of 72 s",
+  "downlink goodput is kept for a control only"
+ ],
+ "processed": [
+  "04_data/processed/ericsson/flights.json",
+  "04_data/processed/ericsson/audit.json"
+ ],
+ "importer": "python -m datasets.ericsson (from 02_code; checks the digests first)"
+}

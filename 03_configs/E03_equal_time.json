@@ -1,0 +1,23 @@
+{
+ "id": "E03_equal_time",
+ "declared_on": "2026-12-24, after the results of E03_controls were known and before any run of this battery. The second independent review had pointed out that the time ratios of E03_controls, measured with a fifth of the budget, are lower than those of full-budget runs in two configurations with a growing number of servers.",
+ "question": "Do the equal-time results of the scalability sweep depend on how the time ratio was measured?",
+ "instances": "configurations and seeds of E03 with pressure above 1 (38 configurations, 940 instances), whatever their first ratio",
+ "proposals_per_task": 1000,
+ "ratio": {
+  "instances": 3,
+  "repeats": 3,
+  "calibration_seeds": "30_000_000 + 100_000*config_index + k, never used in E03",
+  "how": "run time of QFA over that of SA for 1000 proposals per task and three restarts each; median of 3 interleaved runs, then median over 3 calibration instances (one for the two largest configurations); one process, nothing else active",
+  "rule": "the new ratio is used in every configuration, also where it is smaller than the first one"
+ },
+ "statistics": "same tests and Holm families as E03_controls: QFA against SA with the same run time, paired Wilcoxon, Holm within the configurations of each group, separately for each start",
+ "use": "its rows replace the SA_time rows of E03_controls in the paper; the counts with the first ratios are reported as well",
+ "changes": [
+  {
+   "date": "2026-12-24",
+   "change": "the ratios and the runs were first made with a separate check program and then repeated as a battery with the same ratios, seeds and budgets",
+   "reason": "to record the complete rows; the 1880 costs are identical"
+  }
+ ]
+}
